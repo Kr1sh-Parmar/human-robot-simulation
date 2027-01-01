@@ -1,0 +1,350 @@
+{
+  "protocol": "a1_release_park_tail_plus_a2",
+  "seed": 42,
+  "layout": "assembly_human_v2.xml",
+  "timestep_ns": 2000000,
+  "start_tick": 372,
+  "terminal_tick": 20275,
+  "failure": null,
+  "accepted": true,
+  "admission": {
+    "tick": 10768,
+    "wrist": [
+      0.08000000000000002,
+      -0.47482142857142856,
+      1.13375
+    ],
+    "admitted": true,
+    "reason": "A1 released in verified retreat corridor; A2 may begin",
+    "clearance_m": 0.25
+  },
+  "admission_transitions": [
+    {
+      "tick": 372,
+      "admitted": false,
+      "reason": "A1 has not entered final park segment",
+      "clearance_m": null
+    },
+    {
+      "tick": 10648,
+      "admitted": false,
+      "reason": "whole-arm retreat envelope not proven",
+      "clearance_m": 0.25
+    },
+    {
+      "tick": 10768,
+      "admitted": true,
+      "reason": "A1 released in verified retreat corridor; A2 may begin",
+      "clearance_m": 0.25
+    }
+  ],
+  "overlap_ticks": 689,
+  "both_actual_motion_ticks": 43,
+  "both_substantial_motion_ticks": 40,
+  "substantial_motion_thresholds": {
+    "robot_l2_joint_delta_rad": 2e-05,
+    "human_wrist_delta_m": 0.0001
+  },
+  "max_shared_joint_delta_rad": 0.0027948425155548897,
+  "max_shared_wrist_delta_m": 0.0029558830995084465,
+  "first_overlap_tick": 10768,
+  "last_overlap_tick": 11456,
+  "first_both_motion_wrist": [
+    0.08000000000000007,
+    -0.4775,
+    1.1324999999999998
+  ],
+  "minimum_clearance_m": 0.25,
+  "minimum_overlap_clearance_m": 0.25,
+  "overlap_envelope_ticks": 689,
+  "stage_events": [
+    {
+      "tick": 372,
+      "agent": "human",
+      "stage": "approach_ready"
+    },
+    {
+      "tick": 3432,
+      "agent": "human",
+      "stage": "approach"
+    },
+    {
+      "tick": 5402,
+      "agent": "human",
+      "stage": "descend"
+    },
+    {
+      "tick": 6352,
+      "agent": "human",
+      "stage": "secure_grasp"
+    },
+    {
+      "tick": 6377,
+      "agent": "human",
+      "stage": "lift"
+    },
+    {
+      "tick": 7257,
+      "agent": "human",
+      "stage": "carry"
+    },
+    {
+      "tick": 8107,
+      "agent": "human",
+      "stage": "lower"
+    },
+    {
+      "tick": 8837,
+      "agent": "human",
+      "stage": "retreat"
+    },
+    {
+      "tick": 10647,
+      "agent": "human",
+      "stage": "park"
+    },
+    {
+      "tick": 10768,
+      "agent": "robot",
+      "stage": "approach"
+    },
+    {
+      "tick": 11207,
+      "agent": "human",
+      "stage": "settle"
+    },
+    {
+      "tick": 12447,
+      "agent": "robot",
+      "stage": "descend"
+    },
+    {
+      "tick": 13956,
+      "agent": "robot",
+      "stage": "close"
+    },
+    {
+      "tick": 14706,
+      "agent": "robot",
+      "stage": "lift"
+    },
+    {
+      "tick": 16092,
+      "agent": "robot",
+      "stage": "transport"
+    },
+    {
+      "tick": 17775,
+      "agent": "robot",
+      "stage": "lower"
+    },
+    {
+      "tick": 18525,
+      "agent": "robot",
+      "stage": "open"
+    },
+    {
+      "tick": 19025,
+      "agent": "robot",
+      "stage": "retreat"
+    },
+    {
+      "tick": 19775,
+      "agent": "robot",
+      "stage": "settle"
+    }
+  ],
+  "task_statuses": {
+    "A1": "succeeded",
+    "A2": "succeeded",
+    "A3": "pending",
+    "A4": "pending",
+    "A5": "pending",
+    "A6": "pending",
+    "A7": "pending",
+    "A8": "pending"
+  },
+  "safety_events": [],
+  "task_events": [
+    {
+      "tick": 372,
+      "attempt_id": "A1:1",
+      "kind": "dispatch",
+      "detail": "human"
+    },
+    {
+      "tick": 10768,
+      "attempt_id": "A2:1",
+      "kind": "dispatch",
+      "detail": "robot"
+    },
+    {
+      "tick": 11458,
+      "attempt_id": "A1:1",
+      "kind": "execution_done",
+      "detail": "controller acknowledged"
+    },
+    {
+      "tick": 11708,
+      "attempt_id": "A1:1",
+      "kind": "verified_success",
+      "detail": "continuous physical postconditions"
+    },
+    {
+      "tick": 20025,
+      "attempt_id": "A2:1",
+      "kind": "execution_done",
+      "detail": "controller acknowledged"
+    },
+    {
+      "tick": 20275,
+      "attempt_id": "A2:1",
+      "kind": "verified_success",
+      "detail": "continuous physical postconditions"
+    }
+  ],
+  "reservations": {},
+  "final_predicates": {
+    "passed": true,
+    "reasons": []
+  },
+  "controller_statuses": {
+    "human": {
+      "state": "completed",
+      "stage": "settle",
+      "reason": "Human command sequence complete; physical verification required",
+      "tick": 20275,
+      "held_parts": []
+    },
+    "robot": {
+      "state": "completed",
+      "stage": "settle",
+      "tick": 20275,
+      "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+      "left_normal_n": 0.0,
+      "right_normal_n": 0.0,
+      "max_lift_m": 0.07894714473319209,
+      "placement_error_m": 0.0004914252827819433,
+      "placement_angle_rad": 0.00029035650165873286,
+      "stable_ticks": 250
+    }
+  },
+  "runtime": {
+    "mujoco": "3.3.7",
+    "numpy": "2.5.5",
+    "wall_s": 59.29700000002049
+  },
+  "source_sha256_start": {
+    "src\\hrc_studio\\__init__.py": "c38511c171c97445b963648deafb891eee2ca8fc5f2ffe044ecd68ceb3f6a7c2",
+    "src\\hrc_studio\\__main__.py": "7c553ad38c59c5c872b956fb383fbae28a49fc39c16f8d284217fa55d519d96b",
+    "src\\hrc_studio\\cli.py": "b617fbf834cee17a77b637f386fa8fa81712fafd8e8ca312e86f6def16b0312d",
+    "src\\hrc_studio\\collaboration.py": "43073b36b139492c839087bbcefae4b41e7584858ce74845b63b667cae4d96fb",
+    "src\\hrc_studio\\config.py": "34697cc611f81fe5b5c0444128b624dae14d0b9dc95d662654b25472ed7b32a1",
+    "src\\hrc_studio\\core\\__init__.py": "592536205325635ce7ff9d5ac48f852a879fd2547f32cd5859c100fe2b6700c5",
+    "src\\hrc_studio\\core\\clock.py": "419e3a59e8158321cc719f1b2f05ccbb09e151b1c4541dcaa0858cdde3b3f760",
+    "src\\hrc_studio\\core\\codec.py": "b9647f9a7315eab7c8a492744d8f7385747fd116ba54a91323869e73bbe9787c",
+    "src\\hrc_studio\\core\\contracts.py": "a95c4ea20788b880681a0223ed7c6fa30c85191364abc5a4397bdc121b4875a3",
+    "src\\hrc_studio\\core\\events.py": "dcafe5b3b324114b4ccfce34601f8ace163686458827f6c84e59906001d17ebc",
+    "src\\hrc_studio\\core\\observation_gate.py": "13a2ece160a41ae4b9738f11000614435f8ba487483b371f23a37486ee740abb",
+    "src\\hrc_studio\\core\\rng.py": "4ddf98df54f90534104c32a646656f85bc84b74306e2b02737a000c8cb8afbe5",
+    "src\\hrc_studio\\decision\\__init__.py": "3bf9af0c1bc307579a69b070e023fc6b420830894df58067b497b7d13bd72026",
+    "src\\hrc_studio\\decision\\authority.py": "d3b7a1d711578d6675dbdba980771286e2180afe8df10a4286d125656fcda533",
+    "src\\hrc_studio\\decision\\baselines.py": "9bc274a639ce1dcf16d9403a4407f8469628189f2c80347c952cce97fc397415",
+    "src\\hrc_studio\\decision\\risk.py": "f2e4978de2fb4de2383b712f2bebc80287882495838945443ceb7713dde7dfc4",
+    "src\\hrc_studio\\experiments\\__init__.py": "11e0e7766205ed27b45d7c2bdd34216c61352b0410bc847774f5ed27fbc22247",
+    "src\\hrc_studio\\experiments\\matched.py": "a91e4ac349ba8c667d4ea18a9833133a6ddf6904646540b33dcf5126b7fa86a6",
+    "src\\hrc_studio\\human\\__init__.py": "a401e46a2c862d1eae782743940c6a276d8e4eb8853ff1ae0bf55266671af61d",
+    "src\\hrc_studio\\human\\behaviour.py": "160359d17f07224c23c09cbf0737951992fe28ab28d9b51575b33458281c2c09",
+    "src\\hrc_studio\\human\\calibration.py": "bda65a7588b3dbaf5e3d74146477977c84494f34956d7475c72538ecd00ae9d1",
+    "src\\hrc_studio\\human\\execution.py": "957513f09af461bc8f9485b2870959b9ae4a4f8121264bfc76fc4b51c971e17c",
+    "src\\hrc_studio\\human\\inspection.py": "97646aa6b1a8db0d4c3fea190b115552c507f728815a1c104b8e32ab2577b232",
+    "src\\hrc_studio\\human\\motion.py": "82ce1335bc114c649b7ab7279cd6ae8c880e39a123ce0d97584dec4006eca599",
+    "src\\hrc_studio\\human\\physical_behaviour.py": "b60e4cb7b7dcfa5e5f2f4c28c6867ddfca6064008b71bc0b62e4c0faae6b93cb",
+    "src\\hrc_studio\\observation\\__init__.py": "6d959991a1120ceef1e0d5b6fe987289d528b0941d86aa99bf49ec2b7d75eaaf",
+    "src\\hrc_studio\\observation\\performance.py": "bfe21fa7eb65cb1455ecab848e2c14796664661fa9341693ef699de48a5d9f59",
+    "src\\hrc_studio\\physics\\__init__.py": "ad2c02be37ef253285b41c988c0aee8288b76b2643340df5c667ec50afcfa0f0",
+    "src\\hrc_studio\\physics\\mujoco_backend.py": "87d4048ae5820177e739156c3d2fec3552f68331e991a4de8bc2db5eee009b6e",
+    "src\\hrc_studio\\registry.py": "0df70ac116d3e611028bb2d2f3f7adf505146e11e2529ad8f11c762447cf646a",
+    "src\\hrc_studio\\robot\\__init__.py": "b78552b6bddf547f846642be74a632fe67d8c5da0b0d8af614b1de6219fc9830",
+    "src\\hrc_studio\\robot\\execution.py": "d8bd34feba29be2b69dfcbf5dd58f899337f331a3a5d9b4438946e81fa71ef57",
+    "src\\hrc_studio\\robot\\ik.py": "75e2e8b029c0f5687cd1a61454426d22f64c3502e3ede1746d86679c82323ee6",
+    "src\\hrc_studio\\robot\\manipulation.py": "a5afcd182269899096ab503ddf9c5e04d0281bdf20b57c223a989ad915a913ea",
+    "src\\hrc_studio\\robot\\motion.py": "e6cfbecfa9c42b8b5152a06cd94be12341cddd6dac8fc66f3556c36a4bfad4d1",
+    "src\\hrc_studio\\robot\\panda.py": "7873f2871f2dce30b58cd9853b704c7a70f2df21dae5b8f1b91c97cbeb6816a9",
+    "src\\hrc_studio\\robot\\parking.py": "ccc8467dea83df38d3f2b3e6e9ef1b59ccc4861a915c2824212239c669b7babc",
+    "src\\hrc_studio\\session.py": "e458bf90a66c1cf88822da4696d620ed41241c141d76061568808380c73dcce6",
+    "src\\hrc_studio\\task\\__init__.py": "ed631474c8ebface21eb979fa4f7e0ac9648c47b485062ad2ab7bedb42ebaaf0",
+    "src\\hrc_studio\\task\\coordinator.py": "87e609fc698eea2e187b4b30e05ff4ff758a869c2a5db84f103487ba53a24c33",
+    "src\\hrc_studio\\task\\graph.py": "1aa91b13b7be3999a316bab370ee7a328fe3baa04cadc60ae325401039319b13",
+    "src\\hrc_studio\\task\\handover.py": "444572949be24b9af0cf8e91e79a8c647b2a86c02b1b484847bf044560093188",
+    "src\\hrc_studio\\task\\intrusion.py": "b3a6937118907597aff2d0b4701a7df3542bcf89a955f724a863cda91423c510",
+    "src\\hrc_studio\\task\\overlap.py": "a0bbd1a264a040fdd8568b6f5ffce0100cdcf4f2085285f98e9e94c6baf5dcb6",
+    "src\\hrc_studio\\task\\safety.py": "8f6c7c32678b69f5195357078330f6ded6110c1897f3d6a4355c1a34845a4dfb",
+    "src\\hrc_studio\\task\\verification.py": "7addeb0d01c8c7401365e997b5124b7b02fc080560c9acba3818f0ff2580e55c",
+    "src\\hrc_studio\\task\\workspace.py": "0025c418cc67b084c863a731021ed2f1b0e93cbf0b30ec0566b6c56b2e3eee2b",
+    "src\\hrc_studio\\ui\\__init__.py": "2a7e3aac88b574f1670f7331be17352a625d765629dae5b5567f5d28d1cbf149",
+    "src\\hrc_studio\\ui\\viewport.py": "666764f6cd63b0c3e0d3161d3762633c9511cce67dbfeff11f3b20dc8d995965",
+    "src\\hrc_studio\\ui\\window.py": "66a719896c03541834400115fbc22fc3e74c6c97fbf96c96a98780dbc8f793b8",
+    "assets\\workcells\\assembly_human_v2.xml": "65ff0231bf2ff71b2bfbf5103a4a286cda350f1a527d40b3048cfe70c53a3ebf",
+    "assets\\workcells\\assembly_v2.xml": "0262b901cdb31e639cbf7098a7aadaf819c24ec3bfb7bd0896d1e03b2fe0ca5f",
+    "validation\\verify_safe_overlap.py": "f6e95b1cd57384636c9908c98bfdb5058b8d6958f17230ad0c3029266c04ddeb"
+  },
+  "source_sha256_end": {
+    "src\\hrc_studio\\__init__.py": "c38511c171c97445b963648deafb891eee2ca8fc5f2ffe044ecd68ceb3f6a7c2",
+    "src\\hrc_studio\\__main__.py": "7c553ad38c59c5c872b956fb383fbae28a49fc39c16f8d284217fa55d519d96b",
+    "src\\hrc_studio\\cli.py": "b617fbf834cee17a77b637f386fa8fa81712fafd8e8ca312e86f6def16b0312d",
+    "src\\hrc_studio\\collaboration.py": "15eb15b5872b136db242189cb52df336b41695dd0ef6f696d7ca28cfad2babee",
+    "src\\hrc_studio\\config.py": "34697cc611f81fe5b5c0444128b624dae14d0b9dc95d662654b25472ed7b32a1",
+    "src\\hrc_studio\\core\\__init__.py": "592536205325635ce7ff9d5ac48f852a879fd2547f32cd5859c100fe2b6700c5",
+    "src\\hrc_studio\\core\\clock.py": "419e3a59e8158321cc719f1b2f05ccbb09e151b1c4541dcaa0858cdde3b3f760",
+    "src\\hrc_studio\\core\\codec.py": "b9647f9a7315eab7c8a492744d8f7385747fd116ba54a91323869e73bbe9787c",
+    "src\\hrc_studio\\core\\contracts.py": "a95c4ea20788b880681a0223ed7c6fa30c85191364abc5a4397bdc121b4875a3",
+    "src\\hrc_studio\\core\\events.py": "dcafe5b3b324114b4ccfce34601f8ace163686458827f6c84e59906001d17ebc",
+    "src\\hrc_studio\\core\\observation_gate.py": "13a2ece160a41ae4b9738f11000614435f8ba487483b371f23a37486ee740abb",
+    "src\\hrc_studio\\core\\rng.py": "4ddf98df54f90534104c32a646656f85bc84b74306e2b02737a000c8cb8afbe5",
+    "src\\hrc_studio\\decision\\__init__.py": "3bf9af0c1bc307579a69b070e023fc6b420830894df58067b497b7d13bd72026",
+    "src\\hrc_studio\\decision\\authority.py": "d3b7a1d711578d6675dbdba980771286e2180afe8df10a4286d125656fcda533",
+    "src\\hrc_studio\\decision\\baselines.py": "9bc274a639ce1dcf16d9403a4407f8469628189f2c80347c952cce97fc397415",
+    "src\\hrc_studio\\decision\\risk.py": "f2e4978de2fb4de2383b712f2bebc80287882495838945443ceb7713dde7dfc4",
+    "src\\hrc_studio\\experiments\\__init__.py": "11e0e7766205ed27b45d7c2bdd34216c61352b0410bc847774f5ed27fbc22247",
+    "src\\hrc_studio\\experiments\\matched.py": "a91e4ac349ba8c667d4ea18a9833133a6ddf6904646540b33dcf5126b7fa86a6",
+    "src\\hrc_studio\\human\\__init__.py": "a401e46a2c862d1eae782743940c6a276d8e4eb8853ff1ae0bf55266671af61d",
+    "src\\hrc_studio\\human\\behaviour.py": "160359d17f07224c23c09cbf0737951992fe28ab28d9b51575b33458281c2c09",
+    "src\\hrc_studio\\human\\calibration.py": "bda65a7588b3dbaf5e3d74146477977c84494f34956d7475c72538ecd00ae9d1",
+    "src\\hrc_studio\\human\\execution.py": "957513f09af461bc8f9485b2870959b9ae4a4f8121264bfc76fc4b51c971e17c",
+    "src\\hrc_studio\\human\\inspection.py": "97646aa6b1a8db0d4c3fea190b115552c507f728815a1c104b8e32ab2577b232",
+    "src\\hrc_studio\\human\\motion.py": "82ce1335bc114c649b7ab7279cd6ae8c880e39a123ce0d97584dec4006eca599",
+    "src\\hrc_studio\\human\\physical_behaviour.py": "b60e4cb7b7dcfa5e5f2f4c28c6867ddfca6064008b71bc0b62e4c0faae6b93cb",
+    "src\\hrc_studio\\observation\\__init__.py": "6d959991a1120ceef1e0d5b6fe987289d528b0941d86aa99bf49ec2b7d75eaaf",
+    "src\\hrc_studio\\observation\\performance.py": "bfe21fa7eb65cb1455ecab848e2c14796664661fa9341693ef699de48a5d9f59",
+    "src\\hrc_studio\\physics\\__init__.py": "ad2c02be37ef253285b41c988c0aee8288b76b2643340df5c667ec50afcfa0f0",
+    "src\\hrc_studio\\physics\\mujoco_backend.py": "87d4048ae5820177e739156c3d2fec3552f68331e991a4de8bc2db5eee009b6e",
+    "src\\hrc_studio\\registry.py": "0df70ac116d3e611028bb2d2f3f7adf505146e11e2529ad8f11c762447cf646a",
+    "src\\hrc_studio\\robot\\__init__.py": "b78552b6bddf547f846642be74a632fe67d8c5da0b0d8af614b1de6219fc9830",
+    "src\\hrc_studio\\robot\\execution.py": "d8bd34feba29be2b69dfcbf5dd58f899337f331a3a5d9b4438946e81fa71ef57",
+    "src\\hrc_studio\\robot\\ik.py": "75e2e8b029c0f5687cd1a61454426d22f64c3502e3ede1746d86679c82323ee6",
+    "src\\hrc_studio\\robot\\manipulation.py": "a5afcd182269899096ab503ddf9c5e04d0281bdf20b57c223a989ad915a913ea",
+    "src\\hrc_studio\\robot\\motion.py": "e6cfbecfa9c42b8b5152a06cd94be12341cddd6dac8fc66f3556c36a4bfad4d1",
+    "src\\hrc_studio\\robot\\panda.py": "7873f2871f2dce30b58cd9853b704c7a70f2df21dae5b8f1b91c97cbeb6816a9",
+    "src\\hrc_studio\\robot\\parking.py": "ccc8467dea83df38d3f2b3e6e9ef1b59ccc4861a915c2824212239c669b7babc",
+    "src\\hrc_studio\\session.py": "e458bf90a66c1cf88822da4696d620ed41241c141d76061568808380c73dcce6",
+    "src\\hrc_studio\\task\\__init__.py": "ed631474c8ebface21eb979fa4f7e0ac9648c47b485062ad2ab7bedb42ebaaf0",
+    "src\\hrc_studio\\task\\coordinator.py": "87e609fc698eea2e187b4b30e05ff4ff758a869c2a5db84f103487ba53a24c33",
+    "src\\hrc_studio\\task\\graph.py": "1aa91b13b7be3999a316bab370ee7a328fe3baa04cadc60ae325401039319b13",
+    "src\\hrc_studio\\task\\handover.py": "444572949be24b9af0cf8e91e79a8c647b2a86c02b1b484847bf044560093188",
+    "src\\hrc_studio\\task\\intrusion.py": "b3a6937118907597aff2d0b4701a7df3542bcf89a955f724a863cda91423c510",
+    "src\\hrc_studio\\task\\overlap.py": "a0bbd1a264a040fdd8568b6f5ffce0100cdcf4f2085285f98e9e94c6baf5dcb6",
+    "src\\hrc_studio\\task\\safety.py": "8f6c7c32678b69f5195357078330f6ded6110c1897f3d6a4355c1a34845a4dfb",
+    "src\\hrc_studio\\task\\verification.py": "7addeb0d01c8c7401365e997b5124b7b02fc080560c9acba3818f0ff2580e55c",
+    "src\\hrc_studio\\task\\workspace.py": "0025c418cc67b084c863a731021ed2f1b0e93cbf0b30ec0566b6c56b2e3eee2b",
+    "src\\hrc_studio\\ui\\__init__.py": "2a7e3aac88b574f1670f7331be17352a625d765629dae5b5567f5d28d1cbf149",
+    "src\\hrc_studio\\ui\\viewport.py": "666764f6cd63b0c3e0d3161d3762633c9511cce67dbfeff11f3b20dc8d995965",
+    "src\\hrc_studio\\ui\\window.py": "66a719896c03541834400115fbc22fc3e74c6c97fbf96c96a98780dbc8f793b8",
+    "assets\\workcells\\assembly_human_v2.xml": "65ff0231bf2ff71b2bfbf5103a4a286cda350f1a527d40b3048cfe70c53a3ebf",
+    "assets\\workcells\\assembly_v2.xml": "0262b901cdb31e639cbf7098a7aadaf819c24ec3bfb7bd0896d1e03b2fe0ca5f",
+    "validation\\verify_safe_overlap.py": "f6e95b1cd57384636c9908c98bfdb5058b8d6958f17230ad0c3029266c04ddeb"
+  },
+  "source_changed_paths": [
+    "src\\hrc_studio\\collaboration.py"
+  ]
+}

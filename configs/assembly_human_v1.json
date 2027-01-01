@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "name": "Assembly workcell - articulated human surrogate",
+  "seed": 42,
+  "physics": {"backend": "mujoco", "timestep_ns": 2000000, "max_steps": 10000},
+  "scene": {"id": "assembly_human_v1", "parameters": {}},
+  "models": {}
+}

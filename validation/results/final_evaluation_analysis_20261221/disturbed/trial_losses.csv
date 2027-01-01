@@ -1,0 +1,9 @@
+trial_id,condition,seed,status,scope_complete,elapsed_s,loss_s,failed_attempts,protective_stops,authority_transfers,minimum_clearance_m,reservations_remaining
+adaptive_risk--916703,adaptive_risk,916703,executed,True,112.704,122.704,1,0,1,0.2414708424102437,0
+adaptive_risk--916729,adaptive_risk,916729,executed,True,147.154,157.154,1,0,1,0.2414708811429805,0
+fixed_mean--916703,fixed_mean,916703,executed,True,112.704,122.704,1,0,1,0.2414708424102437,0
+fixed_mean--916729,fixed_mean,916729,executed,True,147.154,157.154,1,0,1,0.2414708811429805,0
+fixed_priority--916703,fixed_priority,916703,executed,True,109.454,119.454,1,0,1,0.23807398646687172,0
+fixed_priority--916729,fixed_priority,916729,executed,True,109.454,119.454,1,0,1,0.23807401424148517,0
+fixed_risk--916703,fixed_risk,916703,executed,True,112.704,122.704,1,0,1,0.2414708424102437,0
+fixed_risk--916729,fixed_risk,916729,executed,True,147.154,157.154,1,0,1,0.2414708811429805,0

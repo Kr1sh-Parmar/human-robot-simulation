@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "source_manifest_sha256": "be27bcbcfba6c6cb63c47cd346ab5d9cd2365e0a91514540625e5cb2b2b3630d",
+  "source_trials": {
+    "adaptive_risk--916703": "b1b0f384a8cb988054c26c5bd994b98568f7e1db33a036cd2c6531857ffc6efd",
+    "fixed_mean--916703": "5b5e5700ddebbdb7d773726e4d97523baa765472bf9069bb92760de02ae30f24",
+    "fixed_priority--916703": "5843104441405b3480f1d9be835d0c94bbf0055baab5f95c4c575394e6770fa1",
+    "fixed_risk--916703": "ce74cfa35693c248b10fd1dbfcc426609750a7fba4a57678aa03ce6ec8c4322a",
+    "adaptive_risk--916729": "9ae1899e123dda3c0915402d8534cda8b6f406dc4b04556e280ba227ecfc0522",
+    "fixed_mean--916729": "43f9368df56e7d119f5ee473df95626b6e672e82e490c032e6d9395acab74e2b",
+    "fixed_priority--916729": "1cb1b2f54627de4255c05d8db27c56c8528e33ac7b829d5b3caea920085a496a",
+    "fixed_risk--916729": "59be0ea3e2ed64720a522e3d8c2d979b12bf1b182ebcacf89641276c060f92bf"
+  },
+  "files": {
+    "analysis.html": "823d3ba933645231dc6a5726d3266318b979496ac4a5809abaac3c89c51fb1f2",
+    "analysis.json": "0259a982c5ecc5ae7abcdf61fd2f156546ef8c03dfa9f0be57bcc1766edd2bb3",
+    "trial_losses.csv": "76013884f4faf6d8c04c6b43ea4d05e8b6bd10d186c3eeba297ad5603485e1c8"
+  }
+}

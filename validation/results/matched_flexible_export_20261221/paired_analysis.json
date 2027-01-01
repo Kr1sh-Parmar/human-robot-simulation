@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "unit": "matched simulation seed, not human subject",
+  "contrast": "B minus A",
+  "time_rule": "Only pairs with both supported scopes complete; no imputation. Technical/missing pairs counted separately.",
+  "bootstrap": {
+    "seed": 20261221,
+    "draws": 2000,
+    "method": "paired seed resampling percentile, descriptive only"
+  },
+  "comparisons": [
+    {
+      "a": "adaptive_risk",
+      "b": "fixed_robot_risk",
+      "planned_pairs": 1,
+      "executed_pairs": 1,
+      "both_scope_complete_pairs": 1,
+      "pairs": [
+        {
+          "seed": 42,
+          "a_status": "executed",
+          "b_status": "executed",
+          "scope_completion_delta": 0,
+          "completion_time_delta_s": 0.0
+        }
+      ],
+      "scope_completion_delta": {
+        "n": 1,
+        "mean": 0.0,
+        "median": 0,
+        "sample_sd": null,
+        "bootstrap_95_interval": null
+      },
+      "completion_time_delta_s": {
+        "n": 1,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": null,
+        "bootstrap_95_interval": null
+      },
+      "protective_stop_delta": {
+        "n": 1,
+        "mean": 0.0,
+        "median": 0,
+        "sample_sd": null,
+        "bootstrap_95_interval": null
+      },
+      "authority_transfer_delta": {
+        "n": 1,
+        "mean": 1.0,
+        "median": 1,
+        "sample_sd": null,
+        "bootstrap_95_interval": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Scoped release-reference acceptance (2026-12-21)
+
+Machine-readable artifact: results/reference_matrix_20261221.json. Rebuild only into a new filename with validation/consolidate_reference_matrix.py. It checks measured numerical targets, pytest JUnit results, previous frozen native evidence and SHA-256 identities of each input. This is Phase 11A engineering reference acceptance, not the final release, not evidence that all prior experiments used one final software revision, and not real-world certification.
+
+| Requirement area | Measured reference result | Evidence / limit |
+|---|---|---|
+| P02-P05 physical reference | 2/1/0.5 ms free-fall displacement error 0.8/0.4/0.2%; sliding deceleration error <0.19%; support penetration 0.108 mm | physics_validation.json; independent analytical fixture and fresh reference suite; no general contact calibration |
+| R01 kinematics | maximum independent FK position norm error 6.93e-16 m, rotation Frobenius 4.94e-8 | robot_model_metrics.json; 20 non-singular poses |
+| R02-R04 collision and control | 48 real segments; four audit cases pass; invalid paths rejected | task_paths_*_20261221.json; fixture prerequisites explicitly pre-seated |
+| R05 physical manipulation | 100/100 fixed cover transfers; >=95/100 target met | cover_transfer_matrix_current_20261221_00_99.json; not whole-assembly reliability |
+| K02/K03 observations | core contracts and native paired perturbation; different private fatigue/workload/skill/error and RNG, identical physics and permitted availability, exact decision evaluation and belief | native_observation_isolation_20261221.xml; 1 passed; trusted plugin boundary, not a security sandbox |
+| T01/T02 scheduling | native task graph lock and admission tests; prior full bounded-overlap A1-A8 successful | reference_regression_20261221.xml and collaboration_full_tail_seed42_20261221.json; bounded overlap scope |
+| D01/D02 policy reference | independent analytic expected cost and CVaR enumerators, baseline and feasibility masks | reference regression; exact discrete and numerical test oracle; no superiority claim |
+| D03 authority | 15/15 checks, actual human-to-robot switch after observed failure | adaptive_transfer_acceptance_20261221.json |
+| D04 learned response | paired native prefix: same decision tick300/evaluation27.887989465; actual gripper failure at6086 in disturbed run only; retry decision6100 risk score30.342534920, control no outcome as of7000 | causal_failure_pair_20261221.json, both reach7000, all 7 predeclared checks true, source unchanged; no comparative completion claim |
+| M04 RL boundary | real Gymnasium checker, identical previously held-out PPO outcomes/actions across400/400 seeds | gymnasium_adapter_20261221.json; surrogate training, not native training |
+| P06/H01-H03/T03 and safety | independent reference tests include deliberate contact, human IK, collision supervisor, resource masks; actual staged handover and stop/recovery reports held in validation/ | reference suite, safety_supervisor.md, human_execution.md, staged_handover_integration.md, rational_reassignment.md; no human biomechanics or certified safety |
+
+Fresh aggregate reference regression: **189 passed in 25.55 s**, from 17 test modules covering independent rigid-body fixtures, backend, robot model/IK/motion, worker behavior/human motion, graph, immutable core, baseline/risk/authority, performance observation, safety/workspace, PPO and Gymnasium. Also **1 passed in 2.15 s** native paired hidden-state intervention. This does not add up to a full independent final regression; earlier 96 desktop/analytics/core tests overlap this suite. All matrix groups passed.
+
+Native observation and task outcomes are separate from latent worker state and future draws. The paired gripper test uses same public configuration except private fault probability 0 vs 1, same seed, no observation corruption, 7000-tick bounded prefix. It deliberately does not claim full completed episodes. Hard horizon may retain recovery reservations if part/controller safety cannot be proved; those cases must be marked incomplete/censored and cannot earn full-assembly success. The existing simulator should not release physical custody merely to make a metric look better.
+
+Remaining: integrated frozen research evaluation across additional policy/worker/holdout conditions (11B), full final regression and measured critical coverage, 8-hour endurance and independent clean supported Windows install (11C), final archive/benchmarks/validation user review (11D). No universal geometry, industrial safety or empirical human behavior guarantee.

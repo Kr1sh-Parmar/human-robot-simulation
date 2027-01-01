@@ -1,0 +1,7 @@
+trial_id,condition,seed,status,config_sha256,error_type,error,terminal_reason,assembly_complete,supported_scope_complete,tasks_completed,supported_tasks,simulated_s,attempts,failed_attempts,authority_transfers,protective_stops,minimum_clearance_m,overlap_s,reservations_remaining
+mean_high_penalty--42,mean_high_penalty,42,executed,04c4c19de57d5964aa882958b69d3269555c918433edd1dc95169b4441b35355,,,partial episode: no remaining validated feasible tasks,False,True,4,4,82.662,5,1,1,1,0.25,0.0,0
+risk_high_penalty--42,risk_high_penalty,42,executed,0ca329b82ba1f3cfc2eb42fbbf71d0b641ba10af2650d4b22ab25571ea129ff8,,,partial episode: no remaining validated feasible tasks,False,True,4,4,82.662,5,1,1,1,0.25,0.0,0
+risk_low_penalty--42,risk_low_penalty,42,executed,b887e2468a324e51707898545a30075703d073e1c94ae513a559ad3386098b3d,,,partial episode: no remaining validated feasible tasks,False,True,4,4,82.662,5,1,1,1,0.25,0.0,0
+mean_high_penalty--43,mean_high_penalty,43,executed,026c03d0916ba888b260de5f4ba5a9bea1307efe8077cfb309d70b6da4fd7ee2,,,partial episode: no remaining validated feasible tasks,False,True,4,4,82.662,5,1,1,1,0.25,0.0,0
+risk_high_penalty--43,risk_high_penalty,43,executed,9fdd3c9ec703de88b041772223e11664a95eb885590cb513a27e105386f70f40,,,partial episode: no remaining validated feasible tasks,False,True,4,4,82.662,5,1,1,1,0.25,0.0,0
+risk_low_penalty--43,risk_low_penalty,43,executed,285f8f2c7a0883e021b11dd69e4fb0b66d0a7fdcc56ee040a19cd819d67bf0f2,,,partial episode: no remaining validated feasible tasks,False,True,4,4,82.662,5,1,1,1,0.25,0.0,0

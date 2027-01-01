@@ -1,0 +1,553 @@
+{
+  "schema_version": 1,
+  "replication_unit": "simulation seed (not independent human participants)",
+  "warning": "Descriptive pilot; empirical tail estimates and bootstrap intervals with very few or deterministic seeds do not support general inference.",
+  "loss_definition": {
+    "failure_penalty_s": 10.0,
+    "incomplete_task_penalty_s": 30.0,
+    "alpha": 0.9,
+    "incomplete_time": "declared episode horizon or actual elapsed, whichever greater",
+    "technical_failure": "count separately; no fabricated loss",
+    "safety": "reported independently; not a reward tradeoff"
+  },
+  "conditions": [
+    {
+      "condition": "mean_high_penalty",
+      "settings": {
+        "authority_mode": "fixed_robot",
+        "allocation": {
+          "id": "risk_sensitive",
+          "version": "1",
+          "parameters": {
+            "failure_penalty_s": 100,
+            "risk_weight": 0
+          }
+        }
+      },
+      "planned": 2,
+      "executed": 2,
+      "technical_failure": 0,
+      "not_run": 0,
+      "scope_completed": 2,
+      "scope_incomplete": 0,
+      "scope_completion_fraction_executed": 1.0,
+      "completion_time_s": {
+        "n": 2,
+        "mean": 82.662,
+        "median": 82.662,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          82.662,
+          82.662
+        ]
+      },
+      "loss_s": {
+        "n": 2,
+        "mean": 92.662,
+        "median": 92.662,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          92.662,
+          92.662
+        ]
+      },
+      "empirical_upper_cvar_s": 92.662,
+      "loss_maximum_s": 92.662,
+      "protective_stops_total": 2,
+      "failed_attempts_total": 2,
+      "reservations_remaining_total": 0,
+      "minimum_clearance_m": 0.25
+    },
+    {
+      "condition": "risk_high_penalty",
+      "settings": {
+        "authority_mode": "fixed_robot",
+        "allocation": {
+          "id": "risk_sensitive",
+          "version": "1",
+          "parameters": {
+            "failure_penalty_s": 100,
+            "risk_weight": 0.5
+          }
+        }
+      },
+      "planned": 2,
+      "executed": 2,
+      "technical_failure": 0,
+      "not_run": 0,
+      "scope_completed": 2,
+      "scope_incomplete": 0,
+      "scope_completion_fraction_executed": 1.0,
+      "completion_time_s": {
+        "n": 2,
+        "mean": 82.662,
+        "median": 82.662,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          82.662,
+          82.662
+        ]
+      },
+      "loss_s": {
+        "n": 2,
+        "mean": 92.662,
+        "median": 92.662,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          92.662,
+          92.662
+        ]
+      },
+      "empirical_upper_cvar_s": 92.662,
+      "loss_maximum_s": 92.662,
+      "protective_stops_total": 2,
+      "failed_attempts_total": 2,
+      "reservations_remaining_total": 0,
+      "minimum_clearance_m": 0.25
+    },
+    {
+      "condition": "risk_low_penalty",
+      "settings": {
+        "authority_mode": "fixed_robot",
+        "allocation": {
+          "id": "risk_sensitive",
+          "version": "1",
+          "parameters": {
+            "failure_penalty_s": 10,
+            "risk_weight": 0.5
+          }
+        }
+      },
+      "planned": 2,
+      "executed": 2,
+      "technical_failure": 0,
+      "not_run": 0,
+      "scope_completed": 2,
+      "scope_incomplete": 0,
+      "scope_completion_fraction_executed": 1.0,
+      "completion_time_s": {
+        "n": 2,
+        "mean": 82.662,
+        "median": 82.662,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          82.662,
+          82.662
+        ]
+      },
+      "loss_s": {
+        "n": 2,
+        "mean": 92.662,
+        "median": 92.662,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          92.662,
+          92.662
+        ]
+      },
+      "empirical_upper_cvar_s": 92.662,
+      "loss_maximum_s": 92.662,
+      "protective_stops_total": 2,
+      "failed_attempts_total": 2,
+      "reservations_remaining_total": 0,
+      "minimum_clearance_m": 0.25
+    }
+  ],
+  "comparisons": [
+    {
+      "a": "mean_high_penalty",
+      "b": "risk_high_penalty",
+      "classification": "risk_weight_ablation",
+      "changes": [
+        {
+          "factor": "allocation.parameters.risk_weight",
+          "a": 0,
+          "b": 0.5
+        }
+      ],
+      "planned_pairs": 2,
+      "executed_pairs": 2,
+      "both_scope_complete_pairs": 2,
+      "pairs": [
+        {
+          "seed": 42,
+          "a_status": "executed",
+          "b_status": "executed",
+          "loss_delta_s": 0.0,
+          "completion_time_delta_s": 0.0
+        },
+        {
+          "seed": 43,
+          "a_status": "executed",
+          "b_status": "executed",
+          "loss_delta_s": 0.0,
+          "completion_time_delta_s": 0.0
+        }
+      ],
+      "loss_delta_s": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "completion_time_delta_s": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "scope_completion_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "protective_stop_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "authority_transfer_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      }
+    },
+    {
+      "a": "mean_high_penalty",
+      "b": "risk_low_penalty",
+      "classification": "multi_factor",
+      "changes": [
+        {
+          "factor": "allocation.parameters.failure_penalty_s",
+          "a": 100,
+          "b": 10
+        },
+        {
+          "factor": "allocation.parameters.risk_weight",
+          "a": 0,
+          "b": 0.5
+        }
+      ],
+      "planned_pairs": 2,
+      "executed_pairs": 2,
+      "both_scope_complete_pairs": 2,
+      "pairs": [
+        {
+          "seed": 42,
+          "a_status": "executed",
+          "b_status": "executed",
+          "loss_delta_s": 0.0,
+          "completion_time_delta_s": 0.0
+        },
+        {
+          "seed": 43,
+          "a_status": "executed",
+          "b_status": "executed",
+          "loss_delta_s": 0.0,
+          "completion_time_delta_s": 0.0
+        }
+      ],
+      "loss_delta_s": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "completion_time_delta_s": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "scope_completion_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "protective_stop_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "authority_transfer_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      }
+    },
+    {
+      "a": "risk_high_penalty",
+      "b": "risk_low_penalty",
+      "classification": "numeric_sensitivity",
+      "changes": [
+        {
+          "factor": "allocation.parameters.failure_penalty_s",
+          "a": 100,
+          "b": 10
+        }
+      ],
+      "planned_pairs": 2,
+      "executed_pairs": 2,
+      "both_scope_complete_pairs": 2,
+      "pairs": [
+        {
+          "seed": 42,
+          "a_status": "executed",
+          "b_status": "executed",
+          "loss_delta_s": 0.0,
+          "completion_time_delta_s": 0.0
+        },
+        {
+          "seed": 43,
+          "a_status": "executed",
+          "b_status": "executed",
+          "loss_delta_s": 0.0,
+          "completion_time_delta_s": 0.0
+        }
+      ],
+      "loss_delta_s": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "completion_time_delta_s": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "scope_completion_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "protective_stop_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "authority_transfer_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      }
+    }
+  ],
+  "trial_rows": [
+    {
+      "trial_id": "mean_high_penalty--42",
+      "condition": "mean_high_penalty",
+      "seed": 42,
+      "status": "executed",
+      "scope_complete": true,
+      "elapsed_s": 82.662,
+      "loss_s": 92.662,
+      "failed_attempts": 1,
+      "protective_stops": 1,
+      "authority_transfers": 1,
+      "minimum_clearance_m": 0.25,
+      "reservations_remaining": 0
+    },
+    {
+      "trial_id": "mean_high_penalty--43",
+      "condition": "mean_high_penalty",
+      "seed": 43,
+      "status": "executed",
+      "scope_complete": true,
+      "elapsed_s": 82.662,
+      "loss_s": 92.662,
+      "failed_attempts": 1,
+      "protective_stops": 1,
+      "authority_transfers": 1,
+      "minimum_clearance_m": 0.25,
+      "reservations_remaining": 0
+    },
+    {
+      "trial_id": "risk_high_penalty--42",
+      "condition": "risk_high_penalty",
+      "seed": 42,
+      "status": "executed",
+      "scope_complete": true,
+      "elapsed_s": 82.662,
+      "loss_s": 92.662,
+      "failed_attempts": 1,
+      "protective_stops": 1,
+      "authority_transfers": 1,
+      "minimum_clearance_m": 0.25,
+      "reservations_remaining": 0
+    },
+    {
+      "trial_id": "risk_high_penalty--43",
+      "condition": "risk_high_penalty",
+      "seed": 43,
+      "status": "executed",
+      "scope_complete": true,
+      "elapsed_s": 82.662,
+      "loss_s": 92.662,
+      "failed_attempts": 1,
+      "protective_stops": 1,
+      "authority_transfers": 1,
+      "minimum_clearance_m": 0.25,
+      "reservations_remaining": 0
+    },
+    {
+      "trial_id": "risk_low_penalty--42",
+      "condition": "risk_low_penalty",
+      "seed": 42,
+      "status": "executed",
+      "scope_complete": true,
+      "elapsed_s": 82.662,
+      "loss_s": 92.662,
+      "failed_attempts": 1,
+      "protective_stops": 1,
+      "authority_transfers": 1,
+      "minimum_clearance_m": 0.25,
+      "reservations_remaining": 0
+    },
+    {
+      "trial_id": "risk_low_penalty--43",
+      "condition": "risk_low_penalty",
+      "seed": 43,
+      "status": "executed",
+      "scope_complete": true,
+      "elapsed_s": 82.662,
+      "loss_s": 92.662,
+      "failed_attempts": 1,
+      "protective_stops": 1,
+      "authority_transfers": 1,
+      "minimum_clearance_m": 0.25,
+      "reservations_remaining": 0
+    }
+  ],
+  "source_manifest_sha256": "92871764a6756f99b6db8a589a4f2ca4597191fe0d0a09faefe728fcb481e84d"
+}

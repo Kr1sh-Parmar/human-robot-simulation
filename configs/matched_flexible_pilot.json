@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "base": {
+    "schema_version": 1,
+    "name": "Matched flexible guarded pilot",
+    "seed": 42,
+    "physics": {"backend": "mujoco", "timestep_ns": 2000000, "max_steps": 120000},
+    "scene": {"id": "assembly_collaboration_demo", "parameters": {"workspace_guarded": true, "parallel": false, "expanded_capabilities": true, "human_right_block": true}},
+    "models": {}
+  },
+  "seeds": [42],
+  "conditions": [
+    {"id": "adaptive_risk", "authority": "adaptive", "allocation": {"id": "risk_sensitive", "version": "1", "parameters": {}}},
+    {"id": "fixed_robot_risk", "authority": "fixed_robot", "allocation": {"id": "risk_sensitive", "version": "1", "parameters": {}}}
+  ]
+}

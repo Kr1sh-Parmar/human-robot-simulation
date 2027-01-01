@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "name": "Robot cover transfer - physical manipulation",
+  "seed": 42,
+  "physics": {"backend": "mujoco", "timestep_ns": 2000000, "max_steps": 30000},
+  "scene": {"id": "assembly_cover_demo", "parameters": {}},
+  "models": {}
+}

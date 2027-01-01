@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "name": "Guarded flexible allocation - robot-priority baseline",
+  "seed": 42,
+  "physics": {"backend": "mujoco", "timestep_ns": 2000000, "max_steps": 120000},
+  "scene": {"id": "assembly_collaboration_demo", "parameters": {"workspace_guarded": true, "parallel": false, "expanded_capabilities": true, "human_right_block": true, "authority_mode": "fixed_robot"}},
+  "models": {"allocation": {"id": "robot_first", "version": "1", "parameters": {}}}
+}

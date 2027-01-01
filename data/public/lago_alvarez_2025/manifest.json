@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "record_id": 15340717,
+  "doi": "10.5281/zenodo.15340717",
+  "license": "cc-by-4.0",
+  "date_acquired": "2026-12-18",
+  "record_sha256": "c7a621df93822767da41beed5b76179b009d8266d9fc597ced8e1063d00a7adc",
+  "files": [
+    {
+      "path": "CW1.csv",
+      "bytes": 11916,
+      "upstream_checksum": "md5:c540a8632f0bb12791e52de0c44de79a",
+      "sha256": "5636da73cbdb39d800440026b5c58ebb58e4c80b6479f83366b5f9ec2fa4c03f",
+      "rows": 196,
+      "columns": [
+        "Units processed",
+        "Grab",
+        "R1 start",
+        "R1 stop",
+        "Pick",
+        "R2 start",
+        "R2 stop",
+        "End"
+      ]
+    },
+    {
+      "path": "CW2.csv",
+      "bytes": 17406,
+      "upstream_checksum": "md5:af3d28ee721bc17f944628a07c42125e",
+      "sha256": "6e201c88d2b189ca0598c1f09ab22fb130de13f0e93fe98ca715cd5030a12308",
+      "rows": 286,
+      "columns": [
+        "Units processed",
+        "Grab",
+        "R1 start",
+        "R1 stop",
+        "Pick",
+        "R2 start",
+        "R2 stop",
+        "End"
+      ]
+    },
+    {
+      "path": "CW3.csv",
+      "bytes": 14600,
+      "upstream_checksum": "md5:60d811c99de555fa6eaeb486c23f3566",
+      "sha256": "432afb4d1e948c7ff9b3cdd8c993c653a066423338707e4b38ba530680a67b72",
+      "rows": 240,
+      "columns": [
+        "Units processed",
+        "Grab",
+        "R1 start",
+        "R1 stop",
+        "Pick",
+        "R2 start",
+        "R2 stop",
+        "End"
+      ]
+    },
+    {
+      "path": "CW4.csv",
+      "bytes": 11184,
+      "upstream_checksum": "md5:b2ffc6796f94cd48d265e8a587389a92",
+      "sha256": "96ed11e5c9cf1f51bf1c202404a55349fb4b045acae33d99685d47cdf5543f7d",
+      "rows": 184,
+      "columns": [
+        "Units processed",
+        "Grab",
+        "R1 start",
+        "R1 stop",
+        "Pick",
+        "R2 start",
+        "R2 stop",
+        "End"
+      ]
+    },
+    {
+      "path": "MW1.csv",
+      "bytes": 7313,
+      "upstream_checksum": "md5:3ec7638995fb798da056b7b34e29c4ca",
+      "sha256": "596d5337da3f59ec8d078d871fc43f8948a7229fd601b45417e21b8ab611b6e1",
+      "rows": 286,
+      "columns": [
+        "Units processed",
+        "Start",
+        "Stop",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "path": "MW2.csv",
+      "bytes": 5885,
+      "upstream_checksum": "md5:0ce85ed8f23cb76831c1222fa148d249",
+      "sha256": "7f830b1878a3906805f60ed679cecafe0f2ac312cdef832178cfd4109c605e04",
+      "rows": 286,
+      "columns": [
+        "Units processed",
+        "Start",
+        "Stop",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "path": "MW3.csv",
+      "bytes": 6242,
+      "upstream_checksum": "md5:820c53f933c9a62f55e143de181f0285",
+      "sha256": "b96c9f6fa7c6b4a6d8442c689f85222a00c145f9545b4a9b5ce7b930975ec972",
+      "rows": 286,
+      "columns": [
+        "Units processed",
+        "Start",
+        "Stop",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "path": "MW4.csv",
+      "bytes": 4407,
+      "upstream_checksum": "md5:6c5e97a789d51aa3463896fffd12438c",
+      "sha256": "6ddcd4f17f1d504730f200abbbe5e778d52e05f3beafef5d2302545fca190c7d",
+      "rows": 220,
+      "columns": [
+        "Units processed",
+        "Start",
+        "Stop"
+      ]
+    }
+  ],
+  "collaborative_tempo_proxy": {
+    "rows": 906,
+    "negative_rows": 3
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "scope": "Scoped native engineering reference matrix, not complete release regression or real-world validity",
+  "checks": {
+    "reference_regression": {
+      "tests": 189,
+      "nonpassing": [],
+      "passed": true
+    },
+    "native_hidden_state_isolation": {
+      "tests": 1,
+      "nonpassing": [],
+      "passed": true
+    },
+    "P02_P05_timestep": {
+      "measured": {
+        "0.002": {
+          "freefall_displacement_rel_error": 0.007999999999998992,
+          "freefall_speed_rel_error": 1.0864567825077984e-15,
+          "slide_fit_rel_error": 0.0002827724294046846,
+          "support_height_error_m": 0.00010775542021620316,
+          "support_penetration_m": 0.00010775542021620316,
+          "passed": true
+        },
+        "0.001": {
+          "freefall_displacement_rel_error": 0.003999999999999768,
+          "freefall_speed_rel_error": 1.2675329129257648e-15,
+          "slide_fit_rel_error": 0.0018722461488239978,
+          "support_height_error_m": 0.00010775542021623785,
+          "support_penetration_m": 0.00010775542021623785,
+          "passed": true
+        },
+        "0.0005": {
+          "freefall_displacement_rel_error": 0.001999999999999069,
+          "freefall_speed_rel_error": 5.794436173374925e-15,
+          "slide_fit_rel_error": 0.001017914403951633,
+          "support_height_error_m": 0.00010775542021630724,
+          "support_penetration_m": 0.00010775542021630724,
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    "R01_reference_fk": {
+      "measured": {
+        "maximum_mounted_transform_frobenius": 2.992586547019258e-16,
+        "maximum_native_jacobian_abs_error": 2.7755575615628914e-15,
+        "maximum_position_norm_m": 6.923611508150807e-16,
+        "maximum_rotation_frobenius": 4.9384094403675605e-08,
+        "minimum_reference_singular_value": 0.030512495822285414
+      },
+      "passed": true
+    },
+    "R02_R04_path_audit": {
+      "segments": 48,
+      "passed": true
+    },
+    "R05_nominal_cover": {
+      "attempted": 100,
+      "successes": 100,
+      "passed": true
+    },
+    "T02_native_full_tail": {
+      "tasks": {
+        "A1": "succeeded",
+        "A2": "succeeded",
+        "A3": "succeeded",
+        "A4": "succeeded",
+        "A5": "succeeded",
+        "A6": "succeeded",
+        "A7": "succeeded",
+        "A8": "succeeded"
+      },
+      "overlap_ticks": 685,
+      "passed": true
+    },
+    "D03_adaptive_authority": {
+      "checks": {
+        "exact_adaptive_policy_and_success_duration_mode": true,
+        "both_leaders_available_before_and_after": true,
+        "both_executors_feasible_before_and_after": true,
+        "same_disagreement_proposals": true,
+        "hysteresis_retains_human_initially": true,
+        "configured_interruption_after_actual_first_dispatch": true,
+        "failure_observed_and_reservation_released_before_second_dispatch": true,
+        "human_common_score_increases_robot_score_unchanged": true,
+        "risk_driven_human_to_robot_authority_switch": true,
+        "actual_robot_retry_verified": true,
+        "four_supported_tasks_successfully_completed": true,
+        "no_outstanding_reservations": true,
+        "one_protective_stop": true,
+        "source_unchanged": true,
+        "leader_and_executor_independent_elsewhere": true
+      },
+      "passed": true
+    },
+    "D04_paired_causal_failure": {
+      "checks": {
+        "both_prefixes_reached": true,
+        "one_observed_failure": true,
+        "control_has_no_failure": true,
+        "identical_decisions_before_outcome": true,
+        "actual_actuator_fault": true,
+        "redecided_after_outcome": true,
+        "source_unchanged": true
+      },
+      "first_failure_end_tick": 6086,
+      "passed": true
+    },
+    "M04_gymnasium": {
+      "passed": true
+    }
+  },
+  "all_reference_checks_passed": true,
+  "artifacts_sha256": {
+    "validation/results/physics_validation.json": "363627e8f08aeceb5b6240cbb4d759df34c6121cc0ee7992902c905efecd96c0",
+    "validation/robot_model_metrics.json": "eba3a9fb0d03abd5b94296abc5340ff5829009cb9e321546d9e757bb32646705",
+    "validation/results/task_paths_stage_20261221.json": "bab4de6855200ebc529eae0e18a445c05e2939143f2564de2e7f947d5cea2354",
+    "validation/results/task_paths_blocks_20261221.json": "614f18b90cc540cc19b74475d9086d4af6c12b7761e6cab72d2fe8ed45bd2027",
+    "validation/results/task_paths_final_20261221.json": "9e27c9f082e60e5bda0c03d4ea7418eaedb07b344e8b4d7140fafa66d52cf04d",
+    "validation/results/task_paths_adverse_20261221.json": "46c3bde055224ae768187ae1e27d663b908c4a94b07b439d74ad0425df9a3a43",
+    "validation/results/cover_transfer_matrix_current_20261221_00_99.json": "fe396f941338daa43a7a76ea604fddd34d9c3eaf66d03feb1cd1c7bd915e0ebc",
+    "validation/results/collaboration_full_tail_seed42_20261221.json": "90a3fa4ca42fb342b420023d1f40c7e26be938701571a012dd125c3e9efeffd5",
+    "validation/results/adaptive_transfer_acceptance_20261221.json": "fd6bc70c3b9883f0b340f82fa2ef6177b03c0e112a7ecdb51545d0bcb456e698",
+    "validation/results/causal_failure_pair_20261221.json": "14435a53091b8c801fd981bc3ec084258bc059707002476ab601981722867ad2",
+    "validation/results/gymnasium_adapter_20261221.json": "e8ff45d7f08176649e9ba165e1f32b4675a77fde4ba0c7a88a122e0f13abb3cd",
+    "validation/results/reference_regression_20261221.xml": "71abbd9c62a6712cbd94429822d7eff239e0ca7ff1020c2ea721ad49c32f0a61",
+    "validation/results/native_observation_isolation_20261221.xml": "94e2fb4fb2df2f2bb327c12b948770d80270993592cb3454241b3fb821fc6871"
+  },
+  "limitations": [
+    "Evidence from frozen historical native runs and current reference suite; not one identical source revision.",
+    "Kinematic human surrogate and ideal human grasp; public proxy timing calibration only.",
+    "Hard horizon can retain recovery reservations when custody cannot be safely proved.",
+    "No arbitrary workcell reachability, industrial certification or human-subject validation.",
+    "Full regression, coverage, endurance and clean-machine install pending."
+  ]
+}

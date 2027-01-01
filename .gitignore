@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+runs/
+*.tmp
+.build-tmp/
+
+# Local environments, generated research runs and private distribution artifacts
+release/
+wheelhouse/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+.run.lock
+pause.request
+.coverage
+htmlcov/

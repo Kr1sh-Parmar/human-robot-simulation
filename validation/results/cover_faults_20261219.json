@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "provenance": {
+    "python": "3.12.5",
+    "mujoco": "3.3.7",
+    "numpy": "2.5.5",
+    "source_root": "C:\\HRC\\tmp\\hrc_matrix_source_20261219\\hrc_studio",
+    "source_hashes": {
+      "__init__.py": "c38511c171c97445b963648deafb891eee2ca8fc5f2ffe044ecd68ceb3f6a7c2",
+      "__main__.py": "7c553ad38c59c5c872b956fb383fbae28a49fc39c16f8d284217fa55d519d96b",
+      "cli.py": "828782aee31ca713c076334405b5503aba438d2779da6306f384959c4e0ab3a3",
+      "config.py": "34697cc611f81fe5b5c0444128b624dae14d0b9dc95d662654b25472ed7b32a1",
+      "core\\__init__.py": "592536205325635ce7ff9d5ac48f852a879fd2547f32cd5859c100fe2b6700c5",
+      "core\\clock.py": "419e3a59e8158321cc719f1b2f05ccbb09e151b1c4541dcaa0858cdde3b3f760",
+      "core\\codec.py": "b9647f9a7315eab7c8a492744d8f7385747fd116ba54a91323869e73bbe9787c",
+      "core\\contracts.py": "a95c4ea20788b880681a0223ed7c6fa30c85191364abc5a4397bdc121b4875a3",
+      "core\\events.py": "dcafe5b3b324114b4ccfce34601f8ace163686458827f6c84e59906001d17ebc",
+      "core\\observation_gate.py": "13a2ece160a41ae4b9738f11000614435f8ba487483b371f23a37486ee740abb",
+      "core\\rng.py": "4ddf98df54f90534104c32a646656f85bc84b74306e2b02737a000c8cb8afbe5",
+      "decision\\__init__.py": "3bf9af0c1bc307579a69b070e023fc6b420830894df58067b497b7d13bd72026",
+      "decision\\baselines.py": "9bc274a639ce1dcf16d9403a4407f8469628189f2c80347c952cce97fc397415",
+      "decision\\risk.py": "f2e4978de2fb4de2383b712f2bebc80287882495838945443ceb7713dde7dfc4",
+      "human\\__init__.py": "a401e46a2c862d1eae782743940c6a276d8e4eb8853ff1ae0bf55266671af61d",
+      "human\\behaviour.py": "160359d17f07224c23c09cbf0737951992fe28ab28d9b51575b33458281c2c09",
+      "human\\calibration.py": "bda65a7588b3dbaf5e3d74146477977c84494f34956d7475c72538ecd00ae9d1",
+      "human\\motion.py": "c9af41f1ec7c87b33e6041cac22388c471553ee04c2a9e63bc8ba54311fd8a61",
+      "observation\\__init__.py": "6d959991a1120ceef1e0d5b6fe987289d528b0941d86aa99bf49ec2b7d75eaaf",
+      "observation\\performance.py": "bfe21fa7eb65cb1455ecab848e2c14796664661fa9341693ef699de48a5d9f59",
+      "physics\\__init__.py": "ad2c02be37ef253285b41c988c0aee8288b76b2643340df5c667ec50afcfa0f0",
+      "physics\\mujoco_backend.py": "87d4048ae5820177e739156c3d2fec3552f68331e991a4de8bc2db5eee009b6e",
+      "registry.py": "0df70ac116d3e611028bb2d2f3f7adf505146e11e2529ad8f11c762447cf646a",
+      "robot\\__init__.py": "b78552b6bddf547f846642be74a632fe67d8c5da0b0d8af614b1de6219fc9830",
+      "robot\\ik.py": "75e2e8b029c0f5687cd1a61454426d22f64c3502e3ede1746d86679c82323ee6",
+      "robot\\manipulation.py": "5339730f191f7d82c2be4ba05e15949db9d80e2ec7fdb652032a97a036755cfd",
+      "robot\\motion.py": "bfc7a71bfd2db4654c1e9e1246b60a413537be572f66b1cce9f1522e1772c4cf",
+      "robot\\panda.py": "7873f2871f2dce30b58cd9853b704c7a70f2df21dae5b8f1b91c97cbeb6816a9",
+      "session.py": "22c8721c57644ab52a2412e3f42a3ea61ee0b99e5a60edcda86558805bc81eb7",
+      "task\\__init__.py": "ed631474c8ebface21eb979fa4f7e0ac9648c47b485062ad2ab7bedb42ebaaf0",
+      "task\\coordinator.py": "87e609fc698eea2e187b4b30e05ff4ff758a869c2a5db84f103487ba53a24c33",
+      "task\\graph.py": "1aa91b13b7be3999a316bab370ee7a328fe3baa04cadc60ae325401039319b13",
+      "task\\verification.py": "7addeb0d01c8c7401365e997b5124b7b02fc080560c9acba3818f0ff2580e55c",
+      "ui\\__init__.py": "2a7e3aac88b574f1670f7331be17352a625d765629dae5b5567f5d28d1cbf149",
+      "ui\\viewport.py": "666764f6cd63b0c3e0d3161d3762633c9511cce67dbfeff11f3b20dc8d995965",
+      "ui\\window.py": "287fe285d496b26e138f95f2de1abf679bdf95fe8eb348048a66de9a2caed7b6"
+    },
+    "scene_sha256": "d4c5e140845493cb1ecbcb62f2bf800a9616812bad0ef0b4324419527e07afdd"
+  },
+  "results": [
+    {
+      "fault_stage": "transport",
+      "force_n": [
+        8.0,
+        0.0,
+        -2.0
+      ],
+      "duration_limit_ticks": 150,
+      "injected_at_tick": 5325,
+      "state_finite": true,
+      "acceptance_pass": true,
+      "controller_status": {
+        "state": "failed",
+        "stage": "transport",
+        "tick": 5355,
+        "reason": "Payload dropped below carry height; stop/position hold, gripper preserved",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07105905117249167,
+        "placement_error_m": 0.15854935270368412,
+        "placement_angle_rad": 0.06761424683184745,
+        "stable_ticks": 0
+      },
+      "event_trace": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1679 ticks"
+        },
+        {
+          "tick": 1679,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1679,
+          "stage": "descend",
+          "reason": "direct; 1509 ticks"
+        },
+        {
+          "tick": 3188,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3938,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3938,
+          "stage": "lift",
+          "reason": "direct; 1387 ticks"
+        },
+        {
+          "tick": 5325,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5325,
+          "stage": "transport",
+          "reason": "direct; 1683 ticks"
+        },
+        {
+          "tick": 5355,
+          "stage": "failed",
+          "reason": "Payload dropped below carry height; stop/position hold, gripper preserved"
+        }
+      ],
+      "samples": [
+        {
+          "tick": 5325,
+          "position_m": [
+            -0.24064969098492625,
+            0.029936005102625198,
+            0.9870502848178567
+          ],
+          "left_normal_n": 0.6990417741219188,
+          "right_normal_n": 0.6997646740416544
+        },
+        {
+          "tick": 5350,
+          "position_m": [
+            -0.16817847656475374,
+            0.02995130270011122,
+            0.9589543491511232
+          ],
+          "left_normal_n": 0.0,
+          "right_normal_n": 0.0
+        }
+      ],
+      "elapsed_wall_s": 25.435150700010126
+    },
+    {
+      "fault_stage": "settle",
+      "force_n": [
+        6.0,
+        0.0,
+        4.0
+      ],
+      "duration_limit_ticks": 150,
+      "injected_at_tick": 9008,
+      "state_finite": true,
+      "acceptance_pass": true,
+      "controller_status": {
+        "state": "failed",
+        "stage": "settle",
+        "tick": 9793,
+        "reason": "Unexpected object contact: world; stop/position hold, gripper preserved",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 1.9189495852755525,
+        "placement_error_m": 14.123030869154247,
+        "placement_angle_rad": 0.7985233391094072,
+        "stable_ticks": 0
+      },
+      "event_trace": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1679 ticks"
+        },
+        {
+          "tick": 1679,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1679,
+          "stage": "descend",
+          "reason": "direct; 1509 ticks"
+        },
+        {
+          "tick": 3188,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3938,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3938,
+          "stage": "lift",
+          "reason": "direct; 1387 ticks"
+        },
+        {
+          "tick": 5325,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5325,
+          "stage": "transport",
+          "reason": "direct; 1683 ticks"
+        },
+        {
+          "tick": 7008,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7008,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7758,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8258,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8258,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9008,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9793,
+          "stage": "failed",
+          "reason": "Unexpected object contact: world; stop/position hold, gripper preserved"
+        }
+      ],
+      "samples": [
+        {
+          "tick": 9008,
+          "position_m": [
+            0.01957184376407643,
+            0.050011870493501934,
+            0.9159957386354302
+          ],
+          "left_normal_n": 0.0,
+          "right_normal_n": 0.0
+        },
+        {
+          "tick": 9033,
+          "position_m": [
+            0.028420143213396698,
+            0.050035425089546226,
+            0.941668115897042
+          ],
+          "left_normal_n": 0.0,
+          "right_normal_n": 0.0
+        },
+        {
+          "tick": 9058,
+          "position_m": [
+            0.05383200615883115,
+            0.050036522061626086,
+            0.984832332940485
+          ],
+          "left_normal_n": 1.6246663370354817,
+          "right_normal_n": 1.6186569535931044
+        },
+        {
+          "tick": 9083,
+          "position_m": [
+            0.13128802218646207,
+            0.05004528546117809,
+            1.0338113073133752
+          ],
+          "left_normal_n": 0.0,
+          "right_normal_n": 0.0
+        },
+        {
+          "tick": 9108,
+          "position_m": [
+            0.33324677527618796,
+            0.05005277314970945,
+            1.141217009863088
+          ],
+          "left_normal_n": 0.0,
+          "right_normal_n": 0.0
+        },
+        {
+          "tick": 9133,
+          "position_m": [
+            0.6602055283659135,
+            0.050060260838240805,
+            1.3074310457461342
+          ],
+          "left_normal_n": 0.0,
+          "right_normal_n": 0.0
+        }
+      ],
+      "elapsed_wall_s": 47.296274100022856
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+trial_id,condition,seed,agent,task,attempt,completed_tick,duration_s,success
+risk--42,risk,42,robot,A2,1,9778,18.956,True
+risk--42,risk,42,human,A1,1,22636,22.672,True
+risk--42,risk,42,human,A3,1,31786,18.272,True
+risk--42,risk,42,robot,A4,1,39552,15.504,True
+robot_priority--42,robot_priority,42,robot,A2,1,9778,18.956,True
+robot_priority--42,robot_priority,42,human,A1,1,22636,22.672,True
+robot_priority--42,robot_priority,42,robot,A3,1,30175,15.05,True
+robot_priority--42,robot_priority,42,robot,A4,1,37927,15.504,True
+risk--43,risk,43,robot,A2,1,9778,18.956,True
+risk--43,risk,43,human,A1,1,22636,22.672,True
+risk--43,risk,43,human,A3,1,31786,18.272,True
+risk--43,risk,43,robot,A4,1,39552,15.504,True
+robot_priority--43,robot_priority,43,robot,A2,1,9778,18.956,True
+robot_priority--43,robot_priority,43,human,A1,1,22636,22.672,True
+robot_priority--43,robot_priority,43,robot,A3,1,30175,15.05,True
+robot_priority--43,robot_priority,43,robot,A4,1,37927,15.504,True

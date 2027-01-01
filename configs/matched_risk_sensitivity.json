@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "base": {
+    "schema_version": 1,
+    "name": "Matched risk sensitivity A4 early interruption",
+    "seed": 42,
+    "physics": {
+      "backend": "mujoco",
+      "timestep_ns": 2000000,
+      "max_steps": 120000
+    },
+    "scene": {
+      "id": "assembly_collaboration_demo",
+      "parameters": {
+        "workspace_guarded": true,
+        "parallel": false,
+        "expanded_capabilities": true,
+        "human_right_block": true,
+        "sensor_delay_ticks": 0,
+        "duration_observation_mode": "successful_only",
+        "interruption_tick": 31801,
+        "interruption_ticks": 100
+      }
+    },
+    "models": {}
+  },
+  "seeds": [
+    42,
+    43
+  ],
+  "conditions": [
+    {
+      "id": "risk_low_penalty",
+      "authority": "fixed_robot",
+      "allocation": {
+        "id": "risk_sensitive",
+        "version": "1",
+        "parameters": {
+          "failure_penalty_s": 10,
+          "risk_weight": 0.5
+        }
+      }
+    },
+    {
+      "id": "risk_high_penalty",
+      "authority": "fixed_robot",
+      "allocation": {
+        "id": "risk_sensitive",
+        "version": "1",
+        "parameters": {
+          "failure_penalty_s": 100,
+          "risk_weight": 0.5
+        }
+      }
+    },
+    {
+      "id": "mean_high_penalty",
+      "authority": "fixed_robot",
+      "allocation": {
+        "id": "risk_sensitive",
+        "version": "1",
+        "parameters": {
+          "failure_penalty_s": 100,
+          "risk_weight": 0
+        }
+      }
+    }
+  ],
+  "trajectory_interval_ticks": 1000
+}

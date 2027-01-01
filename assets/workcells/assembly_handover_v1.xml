@@ -1,0 +1,11 @@
+<mujoco model="hrc_assembly_staged_handover_v1">
+  <include file="assembly_human_v1.xml"/>
+  <!-- Separate scope: one new fixture in the common reach region; all legacy
+       assets, human stance, collision geometry and other initial parts unchanged. -->
+  <worldbody>
+    <body name="transfer_pad" pos="-.08 -.34 .905">
+      <geom name="transfer_pad_floor" class="fixture" size=".035 .027 .005"/>
+      <site name="target_transfer_left_block" class="target" pos="0 0 .025"/>
+    </body>
+  </worldbody>
+</mujoco>

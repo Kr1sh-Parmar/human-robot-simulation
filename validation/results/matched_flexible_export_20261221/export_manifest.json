@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source_manifest_sha256": "09e65366a7c556e10be8566a7523b2d919caed443aed11e8d8a0d7db3237fdb6",
+  "source_trials": {
+    "adaptive_risk--42": "20f1d7b450bdd3f076c7d99bc8326bb2747a2bea5045b918ba6f4db41124b6f0",
+    "fixed_robot_risk--42": "558bb346b7701bb092435d122d4dd04ef613721a5c7fc6a2907e74f72d694ce7"
+  },
+  "row_counts": {
+    "trials": 2,
+    "outcomes": 8,
+    "decisions": 8,
+    "evaluations": 512,
+    "events": 48,
+    "proposals": 16
+  },
+  "private_exported": false,
+  "units": {
+    "seed": "uint64",
+    "tick": "physics tick",
+    "duration_s": "second",
+    "minimum_clearance_m": "metre"
+  },
+  "files": {
+    "decisions.csv": "87c94a27709aa866671d2469f8f9b93c628bf76b4880217c9f87d63d72eab429",
+    "evaluations.csv": "23057021335457ed42daf4352e0641f80df75e862806d2ed768f83c9a2abe3b5",
+    "events.csv": "d9028cda3b33015f6c5ea1d77337c9c8f00b7a99f864485a1cd9126ab748efc5",
+    "outcomes.csv": "a0156bd28808cb68e01b7782d9327559cd6f67591ea86c9364578c35f50ef393",
+    "paired_analysis.json": "dcd81da9e9635890924aa3b4da4ccbc306aa4aa04de4fb39fe4057794fcf9658",
+    "proposals.csv": "205b86855fe66b08dee4dd90cea099863b939be5ab250e4b14bc0e1768b898b0",
+    "trials.csv": "57f7e647ede70c10dbebf95e42ae64fcb1c656efd5683937653de4dd78b3b33e"
+  }
+}

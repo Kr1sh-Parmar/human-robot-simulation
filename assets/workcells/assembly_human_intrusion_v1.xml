@@ -1,0 +1,10 @@
+<mujoco model="hrc_assembly_human_intrusion_v1">
+  <include file="assembly_human_v1.xml"/>
+  <!-- Synthetic environment obstacle; not a simulated human limb.  A bounded
+       shared-clock script moves this native collision sphere along the aisle. -->
+  <worldbody>
+    <body name="intrusion_probe" mocap="true" pos=".32 -1.10 1.17">
+      <geom name="intrusion_probe_geometry" type="sphere" size=".05" rgba=".93 .34 .12 1" contype="1" conaffinity="1"/>
+    </body>
+  </worldbody>
+</mujoco>

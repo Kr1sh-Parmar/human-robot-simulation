@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "name": "Adaptive leadership under configured early A4 interruption",
+  "seed": 42,
+  "physics": {
+    "backend": "mujoco",
+    "timestep_ns": 2000000,
+    "max_steps": 120000
+  },
+  "scene": {
+    "id": "assembly_collaboration_demo",
+    "parameters": {
+      "workspace_guarded": true,
+      "parallel": false,
+      "expanded_capabilities": true,
+      "human_right_block": true,
+      "sensor_delay_ticks": 0,
+      "duration_observation_mode": "successful_only",
+      "interruption_tick": 31801,
+      "interruption_ticks": 100
+    }
+  },
+  "models": {
+    "allocation": {
+      "id": "risk_sensitive",
+      "version": "1",
+      "parameters": {
+        "failure_penalty_s": 100.0,
+        "risk_weight": 0.5
+      }
+    },
+    "authority": {
+      "id": "adaptive",
+      "version": "1",
+      "parameters": {
+        "human_self_preference_s": 4.0,
+        "switch_cost_s": 0.5,
+        "hysteresis_s": 1.0,
+        "failure_penalty_s": 100.0,
+        "risk_weight": 0.5,
+        "alpha": 0.9
+      }
+    }
+  }
+}

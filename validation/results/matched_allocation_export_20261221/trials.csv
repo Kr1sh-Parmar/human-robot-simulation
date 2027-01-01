@@ -1,0 +1,5 @@
+trial_id,condition,seed,status,config_sha256,error_type,error,terminal_reason,assembly_complete,supported_scope_complete,tasks_completed,supported_tasks,simulated_s,attempts,failed_attempts,authority_transfers,protective_stops,minimum_clearance_m,overlap_s,reservations_remaining
+risk--42,risk,42,executed,ca019d9e324998bf19ef33f3449bb1b515eb6c1977b787f7a2ef38ce10394ff0,,,partial episode: no remaining validated feasible tasks,False,True,4,4,80.104,4,0,1,0,0.24147085162561105,0.0,0
+robot_priority--42,robot_priority,42,executed,c072ec7bc5c98a5ee8976523f6fa73bd312d2e2a5a04904a833d48dfb69e2937,,,partial episode: no remaining validated feasible tasks,False,True,4,4,76.854,4,0,1,0,0.23807399274969243,0.0,0
+risk--43,risk,43,executed,a0cad1c9757a4df33cb85cae661ff3f47baf7827392d424835c7fe0f744cd17a,,,partial episode: no remaining validated feasible tasks,False,True,4,4,80.104,4,0,1,0,0.24147085162561105,0.0,0
+robot_priority--43,robot_priority,43,executed,0f006a9b828abfffc2789c737bbbfbaf836381f61f8228ed0f8af06dd0b8fe58,,,partial episode: no remaining validated feasible tasks,False,True,4,4,76.854,4,0,1,0,0.23807399274969243,0.0,0

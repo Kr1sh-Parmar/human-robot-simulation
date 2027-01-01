@@ -1,0 +1,156 @@
+{
+  "scope": "Accelerated headless/rendered native state parity and reset/reopen/close cycles. Actual render refresh but not timed Qt live workload, not full assembly nor long-duration stability. Memory readings are diagnostic only, no leak guarantee.",
+  "planned_cycles": 9,
+  "completed_cycles": 9,
+  "ticks_per_mode_per_cycle": 1500,
+  "total_native_ticks": 27000,
+  "wall_s": 112.2248769000289,
+  "cpu_s": 112.734375,
+  "qt_platform": "offscreen",
+  "runtime": {
+    "python": "3.12.5",
+    "mujoco": "3.3.7",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "source_unchanged": true,
+  "error": null,
+  "rows": [
+    {
+      "cycle": 1,
+      "preset": "assembly_collaboration_guarded.json",
+      "native_ticks_total": 3000,
+      "render_refreshes": 8,
+      "headless_desktop_state_sha256": "79dc5f631ab58fad1afcfd74117753f2765161ef5ab919f191c81e47eb5dec15",
+      "reset_sha256": "8c07a5a150544f18aac02ace32043a1e00a4615db12f25f51f533ab2e80b7daa",
+      "memory": {
+        "working_set_bytes": 471371776,
+        "private_bytes": 1117810688,
+        "peak_working_set_bytes": 472571904
+      },
+      "wall_s": 13.758677700010594,
+      "cpu_s": 13.796875
+    },
+    {
+      "cycle": 2,
+      "preset": "assembly_collaboration_scenario_combined.json",
+      "native_ticks_total": 3000,
+      "render_refreshes": 8,
+      "headless_desktop_state_sha256": "125d6752a379e1acf179b83c555f0956aed25ea8c5b48d6590f1b18ad5a36475",
+      "reset_sha256": "44e8a631022e2d70a9623e9c551ab658b14e73ead3cc5e68dc3c8706721c396b",
+      "memory": {
+        "working_set_bytes": 476000256,
+        "private_bytes": 1120235520,
+        "peak_working_set_bytes": 595038208
+      },
+      "wall_s": 26.252373600029387,
+      "cpu_s": 26.453125
+    },
+    {
+      "cycle": 3,
+      "preset": "assembly_collaboration_ppo.json",
+      "native_ticks_total": 3000,
+      "render_refreshes": 8,
+      "headless_desktop_state_sha256": "a8ae779dee4bb1cf8db9a3f1ca9e7044b44232b0c5694212e14258f194b98ff8",
+      "reset_sha256": "fa341edd791114e59a5531f696b90277c23d67da13680adae07b1f4a7aea5bb0",
+      "memory": {
+        "working_set_bytes": 448434176,
+        "private_bytes": 1087983616,
+        "peak_working_set_bytes": 597467136
+      },
+      "wall_s": 38.160679700027686,
+      "cpu_s": 38.453125
+    },
+    {
+      "cycle": 4,
+      "preset": "assembly_collaboration_guarded.json",
+      "native_ticks_total": 3000,
+      "render_refreshes": 8,
+      "headless_desktop_state_sha256": "79dc5f631ab58fad1afcfd74117753f2765161ef5ab919f191c81e47eb5dec15",
+      "reset_sha256": "8c07a5a150544f18aac02ace32043a1e00a4615db12f25f51f533ab2e80b7daa",
+      "memory": {
+        "working_set_bytes": 532066304,
+        "private_bytes": 1211514880,
+        "peak_working_set_bytes": 597467136
+      },
+      "wall_s": 50.2151118000038,
+      "cpu_s": 50.515625
+    },
+    {
+      "cycle": 5,
+      "preset": "assembly_collaboration_scenario_combined.json",
+      "native_ticks_total": 3000,
+      "render_refreshes": 8,
+      "headless_desktop_state_sha256": "125d6752a379e1acf179b83c555f0956aed25ea8c5b48d6590f1b18ad5a36475",
+      "reset_sha256": "44e8a631022e2d70a9623e9c551ab658b14e73ead3cc5e68dc3c8706721c396b",
+      "memory": {
+        "working_set_bytes": 535269376,
+        "private_bytes": 1213292544,
+        "peak_working_set_bytes": 648585216
+      },
+      "wall_s": 62.17017739999574,
+      "cpu_s": 62.515625
+    },
+    {
+      "cycle": 6,
+      "preset": "assembly_collaboration_ppo.json",
+      "native_ticks_total": 3000,
+      "render_refreshes": 8,
+      "headless_desktop_state_sha256": "a8ae779dee4bb1cf8db9a3f1ca9e7044b44232b0c5694212e14258f194b98ff8",
+      "reset_sha256": "fa341edd791114e59a5531f696b90277c23d67da13680adae07b1f4a7aea5bb0",
+      "memory": {
+        "working_set_bytes": 507502592,
+        "private_bytes": 1184051200,
+        "peak_working_set_bytes": 648585216
+      },
+      "wall_s": 74.12547250004718,
+      "cpu_s": 74.421875
+    },
+    {
+      "cycle": 7,
+      "preset": "assembly_collaboration_guarded.json",
+      "native_ticks_total": 3000,
+      "render_refreshes": 8,
+      "headless_desktop_state_sha256": "79dc5f631ab58fad1afcfd74117753f2765161ef5ab919f191c81e47eb5dec15",
+      "reset_sha256": "8c07a5a150544f18aac02ace32043a1e00a4615db12f25f51f533ab2e80b7daa",
+      "memory": {
+        "working_set_bytes": 587960320,
+        "private_bytes": 1306808320,
+        "peak_working_set_bytes": 648585216
+      },
+      "wall_s": 86.63362480001524,
+      "cpu_s": 86.9375
+    },
+    {
+      "cycle": 8,
+      "preset": "assembly_collaboration_scenario_combined.json",
+      "native_ticks_total": 3000,
+      "render_refreshes": 8,
+      "headless_desktop_state_sha256": "125d6752a379e1acf179b83c555f0956aed25ea8c5b48d6590f1b18ad5a36475",
+      "reset_sha256": "44e8a631022e2d70a9623e9c551ab658b14e73ead3cc5e68dc3c8706721c396b",
+      "memory": {
+        "working_set_bytes": 589316096,
+        "private_bytes": 1303425024,
+        "peak_working_set_bytes": 702046208
+      },
+      "wall_s": 99.73864560003858,
+      "cpu_s": 100.109375
+    },
+    {
+      "cycle": 9,
+      "preset": "assembly_collaboration_ppo.json",
+      "native_ticks_total": 3000,
+      "render_refreshes": 8,
+      "headless_desktop_state_sha256": "a8ae779dee4bb1cf8db9a3f1ca9e7044b44232b0c5694212e14258f194b98ff8",
+      "reset_sha256": "fa341edd791114e59a5531f696b90277c23d67da13680adae07b1f4a7aea5bb0",
+      "memory": {
+        "working_set_bytes": 585256960,
+        "private_bytes": 1294340096,
+        "peak_working_set_bytes": 702046208
+      },
+      "wall_s": 112.22479680000106,
+      "cpu_s": 112.59375
+    }
+  ],
+  "pass": true
+}

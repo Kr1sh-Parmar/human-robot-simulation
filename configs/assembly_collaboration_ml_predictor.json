@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "name": "ML-assisted causal timing forecast - guarded flexible pilot",
+  "seed": 42,
+  "physics": {
+    "backend": "mujoco",
+    "timestep_ns": 2000000,
+    "max_steps": 120000
+  },
+  "scene": {
+    "id": "assembly_collaboration_demo",
+    "parameters": {
+      "workspace_guarded": true,
+      "parallel": false,
+      "expanded_capabilities": true,
+      "human_right_block": true,
+      "sensor_delay_ticks": 0,
+      "duration_observation_mode": "successful_only",
+      "authority_mode": "fixed_robot"
+    }
+  },
+  "models": {
+    "predictor": {
+      "id": "causal_timing_adjustment",
+      "version": "1",
+      "parameters": {
+        "artifact": {
+          "schema_version": 1,
+          "model_id": "ridge_timing_history",
+          "model_version": "1",
+          "feature_version": "causal_history_log_v1",
+          "feature_names": [
+            "has_history",
+            "log1p_history_count",
+            "last_log_s",
+            "recent3_mean_log_s",
+            "session_mean_log_s"
+          ],
+          "parameters": {
+            "training_workers": [
+              "CW1",
+              "CW2",
+              "CW3"
+            ],
+            "training_count": 721,
+            "training_data_sha256": "e46fe3a091e73513e7d2e43d996a0c84cc4b52bd4cb8a1a23ccfd0d08b55f8f2",
+            "training_source_sha256": [
+              [
+                "CW1.csv",
+                "5636da73cbdb39d800440026b5c58ebb58e4c80b6479f83366b5f9ec2fa4c03f"
+              ],
+              [
+                "CW2.csv",
+                "6e201c88d2b189ca0598c1f09ab22fb130de13f0e93fe98ca715cd5030a12308"
+              ],
+              [
+                "CW3.csv",
+                "432afb4d1e948c7ff9b3cdd8c993c653a066423338707e4b38ba530680a67b72"
+              ]
+            ],
+            "alpha": 1.0,
+            "cold_fill_log_s": 1.9459101490553132,
+            "feature_mean": [
+              0.9791955617198336,
+              3.0488966012956724,
+              1.9361550566991255,
+              1.9396032895892257,
+              1.9649531444394976
+            ],
+            "feature_scale": [
+              0.1427291617995882,
+              0.9711335185760469,
+              0.31637988447790716,
+              0.2478947116179549,
+              0.1950621788404351
+            ],
+            "intercept_log_s": 1.9350568746377756,
+            "coefficients": [
+              -0.008110662515554428,
+              -0.016303421808164867,
+              0.019598622758612325,
+              0.07232599312653981,
+              0.0788912222588098
+            ],
+            "residual_log_variance": 0.0831670795738056
+          }
+        },
+        "weight": 0.5
+      }
+    }
+  }
+}

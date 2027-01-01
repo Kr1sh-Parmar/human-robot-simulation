@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "source_manifest_sha256": "a47fbc0cf1be3294d208cee488a81b3b2f7a559db8abdd7f7ce64a8954961610",
+  "source_directory": "C:\\HRC\\hrc-lab-studio\\validation\\results\\robustness_holdout_20261221",
+  "trials": [
+    {
+      "trial_id": "recoverable_synthetic",
+      "seed": 845019,
+      "source_trial_sha256": "ac1f33e64f0c3a298e29f3f781ab0da23148b52268e0ccef2b67ea277a007857",
+      "frames": 116,
+      "events": 36,
+      "terminal_tick": 57196,
+      "exact_native_pose": true,
+      "max_body_position_error_m": 0.0,
+      "max_body_quaternion_component_error": 0.0,
+      "all_recorded_joint_states_and_contact_counts_match": true,
+      "mocap_orientation_changed": true
+    },
+    {
+      "trial_id": "recoverable_empirical",
+      "seed": 845019,
+      "source_trial_sha256": "8d3c30b4c9c216ee7b7e35204774abe50384d2e1585971cfcdcb347f3188e0d5",
+      "frames": 116,
+      "events": 36,
+      "terminal_tick": 57196,
+      "exact_native_pose": true,
+      "max_body_position_error_m": 0.0,
+      "max_body_quaternion_component_error": 0.0,
+      "all_recorded_joint_states_and_contact_counts_match": true,
+      "mocap_orientation_changed": true
+    },
+    {
+      "trial_id": "missing_deadline_synthetic",
+      "seed": 845021,
+      "source_trial_sha256": "cf13be759bf0026106a98caef4a6d992bd2cf27a7d97bd44303f6560d6a85ef6",
+      "frames": 5,
+      "events": 3,
+      "terminal_tick": 1937,
+      "exact_native_pose": true,
+      "max_body_position_error_m": 0.0,
+      "max_body_quaternion_component_error": 0.0,
+      "all_recorded_joint_states_and_contact_counts_match": true,
+      "mocap_orientation_changed": false
+    },
+    {
+      "trial_id": "missing_deadline_empirical",
+      "seed": 845021,
+      "source_trial_sha256": "752537e0acf38f936c11fc558d9f39ccf7f09f2fe32c54dfca669544f47bc203",
+      "frames": 5,
+      "events": 3,
+      "terminal_tick": 1937,
+      "exact_native_pose": true,
+      "max_body_position_error_m": 0.0,
+      "max_body_quaternion_component_error": 0.0,
+      "all_recorded_joint_states_and_contact_counts_match": true,
+      "mocap_orientation_changed": false
+    }
+  ],
+  "unrecorded_trials": [],
+  "verified_native_samples": 242,
+  "verification_mode": "Stored poses with derived MuJoCo geometry, no integration or policy dispatch."
+}

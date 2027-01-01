@@ -1,0 +1,2431 @@
+{
+  "schema_version": 2,
+  "design_seed": 20261218,
+  "planned_cases": [
+    {
+      "trial": 0,
+      "ik_seed": 1848887362,
+      "source_dx_m": -0.0011207279160697632,
+      "source_dy_m": 0.0012262368548594093,
+      "source_yaw_rad": -0.014058195371342074
+    },
+    {
+      "trial": 1,
+      "ik_seed": 1594567624,
+      "source_dx_m": -0.0009078328615824184,
+      "source_dy_m": -6.853140340051496e-05,
+      "source_yaw_rad": 0.011295806374271855
+    },
+    {
+      "trial": 2,
+      "ik_seed": 1373758733,
+      "source_dx_m": 0.0018931146422089913,
+      "source_dy_m": 0.0007022504073320034,
+      "source_yaw_rad": -0.015642415414669212
+    },
+    {
+      "trial": 3,
+      "ik_seed": 451830308,
+      "source_dx_m": 0.0013773009325996899,
+      "source_dy_m": -0.001183591884974088,
+      "source_yaw_rad": 0.0007148429577214059
+    },
+    {
+      "trial": 4,
+      "ik_seed": 1282721362,
+      "source_dx_m": 0.001256294923915153,
+      "source_dy_m": -0.0017875960461112288,
+      "source_yaw_rad": -0.007466134611468096
+    },
+    {
+      "trial": 5,
+      "ik_seed": 105433221,
+      "source_dx_m": 0.0018774807383774468,
+      "source_dy_m": 5.573864576655964e-05,
+      "source_yaw_rad": -0.01430309515359004
+    },
+    {
+      "trial": 6,
+      "ik_seed": 1571571505,
+      "source_dx_m": -0.0019485175926504926,
+      "source_dy_m": 0.0003153539256174993,
+      "source_yaw_rad": 0.009869653471347235
+    },
+    {
+      "trial": 7,
+      "ik_seed": 1006375203,
+      "source_dx_m": 0.0009321952679258081,
+      "source_dy_m": 0.0018329627971035581,
+      "source_yaw_rad": -0.013321508333255416
+    },
+    {
+      "trial": 8,
+      "ik_seed": 252403164,
+      "source_dx_m": 0.0017416070844839138,
+      "source_dy_m": -0.0004840446006347343,
+      "source_yaw_rad": -0.01169902453789103
+    },
+    {
+      "trial": 9,
+      "ik_seed": 1259303116,
+      "source_dx_m": -0.0009052978274240884,
+      "source_dy_m": 0.0019533461377733968,
+      "source_yaw_rad": 0.015945543883570706
+    },
+    {
+      "trial": 10,
+      "ik_seed": 1555949992,
+      "source_dx_m": 0.0004420158985884641,
+      "source_dy_m": -0.000535876167482841,
+      "source_yaw_rad": 0.003662454442493232
+    },
+    {
+      "trial": 11,
+      "ik_seed": 2125878103,
+      "source_dx_m": 6.737475093721891e-06,
+      "source_dy_m": -0.0018798662611978218,
+      "source_yaw_rad": 0.005549981303113401
+    },
+    {
+      "trial": 12,
+      "ik_seed": 1356999195,
+      "source_dx_m": -0.0014329698480595589,
+      "source_dy_m": -0.000378804283805025,
+      "source_yaw_rad": -0.016909550752172684
+    },
+    {
+      "trial": 13,
+      "ik_seed": 422769195,
+      "source_dx_m": -0.0015222932168509203,
+      "source_dy_m": -8.494810069397513e-05,
+      "source_yaw_rad": -0.010406049577349995
+    },
+    {
+      "trial": 14,
+      "ik_seed": 215319402,
+      "source_dx_m": -0.0005440373872892534,
+      "source_dy_m": 0.00045642310518722966,
+      "source_yaw_rad": -0.009834954488266281
+    },
+    {
+      "trial": 15,
+      "ik_seed": 1874627251,
+      "source_dx_m": -0.00011332016130061726,
+      "source_dy_m": -0.00046323152581794727,
+      "source_yaw_rad": 0.01588156443351096
+    },
+    {
+      "trial": 16,
+      "ik_seed": 747037827,
+      "source_dx_m": -0.00029546990667890993,
+      "source_dy_m": -0.001712877462497969,
+      "source_yaw_rad": -0.015759290773329715
+    },
+    {
+      "trial": 17,
+      "ik_seed": 90972416,
+      "source_dx_m": -2.977190022654527e-05,
+      "source_dy_m": 0.00040586920064908513,
+      "source_yaw_rad": 0.008084155257059536
+    },
+    {
+      "trial": 18,
+      "ik_seed": 1398439231,
+      "source_dx_m": 0.0018265775241377742,
+      "source_dy_m": -0.0009234525042295361,
+      "source_yaw_rad": -0.015873466709726024
+    },
+    {
+      "trial": 19,
+      "ik_seed": 719812804,
+      "source_dx_m": 0.0013298004636475244,
+      "source_dy_m": 0.000999799513797472,
+      "source_yaw_rad": -0.011939146814254937
+    },
+    {
+      "trial": 20,
+      "ik_seed": 1803482639,
+      "source_dx_m": -0.0008818700345115391,
+      "source_dy_m": -0.0012304389262882208,
+      "source_yaw_rad": -0.005343302154733403
+    },
+    {
+      "trial": 21,
+      "ik_seed": 1530872578,
+      "source_dx_m": 0.0007764444431936617,
+      "source_dy_m": 0.001731177304464808,
+      "source_yaw_rad": -0.009525662763310601
+    },
+    {
+      "trial": 22,
+      "ik_seed": 614627222,
+      "source_dx_m": -0.00033061373008401234,
+      "source_dy_m": 0.0019106620773806432,
+      "source_yaw_rad": 0.015170105543317863
+    },
+    {
+      "trial": 23,
+      "ik_seed": 308609198,
+      "source_dx_m": -2.847472559636523e-05,
+      "source_dy_m": -0.0003713691050959214,
+      "source_yaw_rad": 0.0008331291215356168
+    },
+    {
+      "trial": 24,
+      "ik_seed": 731303905,
+      "source_dx_m": 0.0005717248685749628,
+      "source_dy_m": 0.0011867378317952093,
+      "source_yaw_rad": -0.004354521729756845
+    },
+    {
+      "trial": 25,
+      "ik_seed": 11732843,
+      "source_dx_m": -0.001018950079203059,
+      "source_dy_m": -0.0010854153769899067,
+      "source_yaw_rad": -0.012211724405207711
+    },
+    {
+      "trial": 26,
+      "ik_seed": 1911312222,
+      "source_dx_m": 0.0006442970943879027,
+      "source_dy_m": -0.0017996177443133448,
+      "source_yaw_rad": -0.003251115937041483
+    },
+    {
+      "trial": 27,
+      "ik_seed": 2015261175,
+      "source_dx_m": -0.0003974146656799439,
+      "source_dy_m": 0.0007638648440750195,
+      "source_yaw_rad": 0.01320743020371062
+    },
+    {
+      "trial": 28,
+      "ik_seed": 1010470774,
+      "source_dx_m": -0.00037694436046704287,
+      "source_dy_m": 4.006118877742824e-05,
+      "source_yaw_rad": -0.011987857515845454
+    },
+    {
+      "trial": 29,
+      "ik_seed": 8565129,
+      "source_dx_m": -0.0008476170764094007,
+      "source_dy_m": -0.00144406591122755,
+      "source_yaw_rad": -0.008030458223567925
+    },
+    {
+      "trial": 30,
+      "ik_seed": 1503520660,
+      "source_dx_m": -0.0006510806834950365,
+      "source_dy_m": -0.0005873957356463237,
+      "source_yaw_rad": 0.0052362053185684675
+    },
+    {
+      "trial": 31,
+      "ik_seed": 1822142373,
+      "source_dx_m": -0.00035870414356391407,
+      "source_dy_m": 0.00052707478735583,
+      "source_yaw_rad": 0.0032511105606556345
+    },
+    {
+      "trial": 32,
+      "ik_seed": 77569739,
+      "source_dx_m": 0.0011912028551964143,
+      "source_dy_m": 0.001978998337409993,
+      "source_yaw_rad": 0.013653745761948683
+    },
+    {
+      "trial": 33,
+      "ik_seed": 1383882052,
+      "source_dx_m": -0.0016928706615033672,
+      "source_dy_m": 0.0011152971526669085,
+      "source_yaw_rad": -0.015015232946376631
+    },
+    {
+      "trial": 34,
+      "ik_seed": 852552583,
+      "source_dx_m": -0.00027414515548053724,
+      "source_dy_m": 0.001993872951165235,
+      "source_yaw_rad": -0.0108995713227465
+    },
+    {
+      "trial": 35,
+      "ik_seed": 165557219,
+      "source_dx_m": 0.0010748243757979243,
+      "source_dy_m": -0.0013922684704072283,
+      "source_yaw_rad": 0.012227600220291807
+    },
+    {
+      "trial": 36,
+      "ik_seed": 454088660,
+      "source_dx_m": -0.00034887993852235994,
+      "source_dy_m": -0.0005116150089225671,
+      "source_yaw_rad": 0.013437617631762551
+    },
+    {
+      "trial": 37,
+      "ik_seed": 109340692,
+      "source_dx_m": 9.009627443884059e-05,
+      "source_dy_m": 0.0007648568405504374,
+      "source_yaw_rad": 0.0170045027176372
+    },
+    {
+      "trial": 38,
+      "ik_seed": 595801885,
+      "source_dx_m": -0.0010139221874731646,
+      "source_dy_m": 0.0008167530972216326,
+      "source_yaw_rad": -0.01354458759639815
+    },
+    {
+      "trial": 39,
+      "ik_seed": 2075547001,
+      "source_dx_m": 0.0016970934572158322,
+      "source_dy_m": 0.0012153078669886633,
+      "source_yaw_rad": -0.01627954998849744
+    },
+    {
+      "trial": 40,
+      "ik_seed": 51241712,
+      "source_dx_m": -0.0010397398806736024,
+      "source_dy_m": -0.0014189019298774155,
+      "source_yaw_rad": 0.010772428212690553
+    },
+    {
+      "trial": 41,
+      "ik_seed": 435529549,
+      "source_dx_m": 0.0016375934881042737,
+      "source_dy_m": 0.0008303749875044134,
+      "source_yaw_rad": -0.0015718511102192495
+    },
+    {
+      "trial": 42,
+      "ik_seed": 1656215615,
+      "source_dx_m": -0.0013110169496668269,
+      "source_dy_m": -0.00016831643852670687,
+      "source_yaw_rad": 0.01073819910762588
+    },
+    {
+      "trial": 43,
+      "ik_seed": 1151966944,
+      "source_dx_m": 0.0013631194025188168,
+      "source_dy_m": -0.0008759067546272915,
+      "source_yaw_rad": -0.014513974362420176
+    },
+    {
+      "trial": 44,
+      "ik_seed": 1212674225,
+      "source_dx_m": 0.0008228219856696718,
+      "source_dy_m": 0.0017361906941423051,
+      "source_yaw_rad": 0.014338139028798252
+    },
+    {
+      "trial": 45,
+      "ik_seed": 1370556341,
+      "source_dx_m": -0.0004211408155188354,
+      "source_dy_m": -0.0019700145888613832,
+      "source_yaw_rad": 0.014448725919449738
+    },
+    {
+      "trial": 46,
+      "ik_seed": 340641759,
+      "source_dx_m": 0.0011352602922327804,
+      "source_dy_m": 0.0017638210156393115,
+      "source_yaw_rad": -0.007548843105316732
+    },
+    {
+      "trial": 47,
+      "ik_seed": 1637150053,
+      "source_dx_m": 0.001004642673988118,
+      "source_dy_m": -0.001560052762437066,
+      "source_yaw_rad": -0.01195855642151275
+    },
+    {
+      "trial": 48,
+      "ik_seed": 107315500,
+      "source_dx_m": 0.0003037418396034286,
+      "source_dy_m": -0.0018973129552492716,
+      "source_yaw_rad": -0.011416240999033423
+    },
+    {
+      "trial": 49,
+      "ik_seed": 1328045491,
+      "source_dx_m": 0.0009889707488697007,
+      "source_dy_m": 0.0007421025966747063,
+      "source_yaw_rad": 0.006313675668854268
+    },
+    {
+      "trial": 50,
+      "ik_seed": 1960313517,
+      "source_dx_m": -0.001145918993085149,
+      "source_dy_m": -0.0005136917699738572,
+      "source_yaw_rad": 0.0025464883039142613
+    },
+    {
+      "trial": 51,
+      "ik_seed": 638776469,
+      "source_dx_m": -0.00018899827988236718,
+      "source_dy_m": -9.066592074696129e-05,
+      "source_yaw_rad": 0.007221069616138082
+    },
+    {
+      "trial": 52,
+      "ik_seed": 1584038981,
+      "source_dx_m": -0.00011116642315226908,
+      "source_dy_m": -0.00016461888428153412,
+      "source_yaw_rad": -0.015855361161203795
+    },
+    {
+      "trial": 53,
+      "ik_seed": 544798551,
+      "source_dx_m": 9.333219975890018e-05,
+      "source_dy_m": 0.0009575774397707067,
+      "source_yaw_rad": -0.00571716613922179
+    },
+    {
+      "trial": 54,
+      "ik_seed": 448571095,
+      "source_dx_m": 0.0002385287844722363,
+      "source_dy_m": 0.000142972185238665,
+      "source_yaw_rad": -0.001267551020622086
+    },
+    {
+      "trial": 55,
+      "ik_seed": 871353470,
+      "source_dx_m": 0.0001467625746743961,
+      "source_dy_m": -0.0006207128068488005,
+      "source_yaw_rad": -0.012405927677408824
+    },
+    {
+      "trial": 56,
+      "ik_seed": 1513103873,
+      "source_dx_m": -0.0004603728446225465,
+      "source_dy_m": 0.0014986444287030712,
+      "source_yaw_rad": -0.014639648176480828
+    },
+    {
+      "trial": 57,
+      "ik_seed": 1742921264,
+      "source_dx_m": -0.0011816705399565618,
+      "source_dy_m": 0.00030478444347441886,
+      "source_yaw_rad": -0.005274613241900181
+    },
+    {
+      "trial": 58,
+      "ik_seed": 1536667029,
+      "source_dx_m": 0.001686045678947631,
+      "source_dy_m": 0.0005613710584771677,
+      "source_yaw_rad": -0.0018237785837053044
+    },
+    {
+      "trial": 59,
+      "ik_seed": 1393155173,
+      "source_dx_m": 0.00041555454610931906,
+      "source_dy_m": -0.000990778507044714,
+      "source_yaw_rad": 0.009975577463164097
+    },
+    {
+      "trial": 60,
+      "ik_seed": 1046957230,
+      "source_dx_m": 0.0005158319319244781,
+      "source_dy_m": -0.0012792841571386178,
+      "source_yaw_rad": -0.0041111307933730575
+    },
+    {
+      "trial": 61,
+      "ik_seed": 1390313359,
+      "source_dx_m": 0.0018968335266838776,
+      "source_dy_m": -0.001696671616663036,
+      "source_yaw_rad": -0.00705386101184729
+    },
+    {
+      "trial": 62,
+      "ik_seed": 1055327485,
+      "source_dx_m": -0.0014531261140107432,
+      "source_dy_m": 0.0009174343243156754,
+      "source_yaw_rad": -0.00934553127617081
+    },
+    {
+      "trial": 63,
+      "ik_seed": 1927883108,
+      "source_dx_m": -0.0013385543448015383,
+      "source_dy_m": 0.0005411359116593907,
+      "source_yaw_rad": -0.01585983601846537
+    },
+    {
+      "trial": 64,
+      "ik_seed": 1280767506,
+      "source_dx_m": 0.0007845696751722364,
+      "source_dy_m": -0.00019048729775632766,
+      "source_yaw_rad": 0.01717475426522629
+    },
+    {
+      "trial": 65,
+      "ik_seed": 2050013706,
+      "source_dx_m": -0.0018060858372610405,
+      "source_dy_m": 0.0009027007620165403,
+      "source_yaw_rad": -0.0039708671020321495
+    },
+    {
+      "trial": 66,
+      "ik_seed": 1406848262,
+      "source_dx_m": -0.0011074568066462103,
+      "source_dy_m": 0.00042545877401251085,
+      "source_yaw_rad": 0.00969000515809142
+    },
+    {
+      "trial": 67,
+      "ik_seed": 1280741689,
+      "source_dx_m": -0.0003082117722539564,
+      "source_dy_m": 0.0013366766249564678,
+      "source_yaw_rad": 0.004586660006591494
+    },
+    {
+      "trial": 68,
+      "ik_seed": 1759676599,
+      "source_dx_m": 0.0009336674588581203,
+      "source_dy_m": -0.000449662964054368,
+      "source_yaw_rad": 6.91107385557832e-05
+    },
+    {
+      "trial": 69,
+      "ik_seed": 1529003861,
+      "source_dx_m": -0.0012229954714348427,
+      "source_dy_m": -0.0012642494276949483,
+      "source_yaw_rad": -0.003569821068706845
+    },
+    {
+      "trial": 70,
+      "ik_seed": 893322675,
+      "source_dx_m": 0.00022562704350288874,
+      "source_dy_m": -0.0012231560316903335,
+      "source_yaw_rad": -0.0022834429913262053
+    },
+    {
+      "trial": 71,
+      "ik_seed": 1166741941,
+      "source_dx_m": 0.0003580878577221997,
+      "source_dy_m": 3.816201992340104e-05,
+      "source_yaw_rad": -0.010613354534139838
+    },
+    {
+      "trial": 72,
+      "ik_seed": 1059631882,
+      "source_dx_m": 0.00012279088679045943,
+      "source_dy_m": -0.0017825373544450818,
+      "source_yaw_rad": -0.011256617139382663
+    },
+    {
+      "trial": 73,
+      "ik_seed": 605305622,
+      "source_dx_m": 0.00040250303141402266,
+      "source_dy_m": 0.00019307999818505856,
+      "source_yaw_rad": 0.017060127297848237
+    },
+    {
+      "trial": 74,
+      "ik_seed": 2084683808,
+      "source_dx_m": 0.000538193296566878,
+      "source_dy_m": -0.0006376211989916913,
+      "source_yaw_rad": 0.0003174165261081094
+    },
+    {
+      "trial": 75,
+      "ik_seed": 442264207,
+      "source_dx_m": 0.0003149385749807651,
+      "source_dy_m": 0.0008079552250567293,
+      "source_yaw_rad": -0.0007860416620195272
+    },
+    {
+      "trial": 76,
+      "ik_seed": 1350110934,
+      "source_dx_m": -0.001892521179650831,
+      "source_dy_m": 0.0005095342202030679,
+      "source_yaw_rad": 0.009772790806071414
+    },
+    {
+      "trial": 77,
+      "ik_seed": 527702181,
+      "source_dx_m": 0.0005464854837985973,
+      "source_dy_m": -0.0010545944222852795,
+      "source_yaw_rad": -0.004204953130211114
+    },
+    {
+      "trial": 78,
+      "ik_seed": 2064415197,
+      "source_dx_m": 0.00037582849545358043,
+      "source_dy_m": 0.0005883388355714869,
+      "source_yaw_rad": 0.006079441945312354
+    },
+    {
+      "trial": 79,
+      "ik_seed": 790515799,
+      "source_dx_m": -0.0017016730260123896,
+      "source_dy_m": 0.0013114128557581905,
+      "source_yaw_rad": -0.0019014948416905177
+    },
+    {
+      "trial": 80,
+      "ik_seed": 779801166,
+      "source_dx_m": -0.0010101157201046088,
+      "source_dy_m": -0.0004997033188342073,
+      "source_yaw_rad": -0.013599286920409735
+    },
+    {
+      "trial": 81,
+      "ik_seed": 1172711571,
+      "source_dx_m": -3.2029176177485186e-05,
+      "source_dy_m": 0.0012907195848554176,
+      "source_yaw_rad": 0.011199238132638782
+    },
+    {
+      "trial": 82,
+      "ik_seed": 1886015805,
+      "source_dx_m": -0.0008457452027550798,
+      "source_dy_m": -0.0010347184235508795,
+      "source_yaw_rad": 0.015329757038225224
+    },
+    {
+      "trial": 83,
+      "ik_seed": 165212524,
+      "source_dx_m": -0.0019453333886049768,
+      "source_dy_m": 0.0014773349871202773,
+      "source_yaw_rad": -0.007829102285289921
+    },
+    {
+      "trial": 84,
+      "ik_seed": 1922499654,
+      "source_dx_m": -0.0018951056822509114,
+      "source_dy_m": -0.0006272596042256593,
+      "source_yaw_rad": -0.001311529850062866
+    },
+    {
+      "trial": 85,
+      "ik_seed": 1563081724,
+      "source_dx_m": 0.00021711519477166357,
+      "source_dy_m": 0.00041493601440542377,
+      "source_yaw_rad": 0.01617475594036816
+    },
+    {
+      "trial": 86,
+      "ik_seed": 1290133768,
+      "source_dx_m": -0.001123985242120726,
+      "source_dy_m": 0.0012772250633246722,
+      "source_yaw_rad": 0.014753107994368294
+    },
+    {
+      "trial": 87,
+      "ik_seed": 541079647,
+      "source_dx_m": -0.0019801018948424737,
+      "source_dy_m": 0.0008213868572530532,
+      "source_yaw_rad": 0.01486566697076486
+    },
+    {
+      "trial": 88,
+      "ik_seed": 1204227074,
+      "source_dx_m": -0.00037557115205735813,
+      "source_dy_m": -0.0006957150694117918,
+      "source_yaw_rad": 0.003477778243738936
+    },
+    {
+      "trial": 89,
+      "ik_seed": 1532691585,
+      "source_dx_m": -0.0017760467323043568,
+      "source_dy_m": -0.00045802453053685665,
+      "source_yaw_rad": -0.005542579997825439
+    },
+    {
+      "trial": 90,
+      "ik_seed": 841462819,
+      "source_dx_m": 0.0004907671806113302,
+      "source_dy_m": 0.0014609739579264781,
+      "source_yaw_rad": -0.008533194024267015
+    },
+    {
+      "trial": 91,
+      "ik_seed": 1699495263,
+      "source_dx_m": -0.0008088443884687049,
+      "source_dy_m": -0.0012784124001651365,
+      "source_yaw_rad": 0.017018606452032074
+    },
+    {
+      "trial": 92,
+      "ik_seed": 1904772919,
+      "source_dx_m": 0.0007496543017184391,
+      "source_dy_m": -0.000834219627565727,
+      "source_yaw_rad": -0.013691242239591228
+    },
+    {
+      "trial": 93,
+      "ik_seed": 1132986868,
+      "source_dx_m": 0.001329759340312505,
+      "source_dy_m": -0.00011577725509006069,
+      "source_yaw_rad": -0.016466944659690945
+    },
+    {
+      "trial": 94,
+      "ik_seed": 1921882262,
+      "source_dx_m": 0.0007884783148208066,
+      "source_dy_m": 0.0004723747299956735,
+      "source_yaw_rad": -0.012608198054661266
+    },
+    {
+      "trial": 95,
+      "ik_seed": 1907396247,
+      "source_dx_m": -0.0009749518917663452,
+      "source_dy_m": 0.0008075777781859942,
+      "source_yaw_rad": 0.004855716000254889
+    },
+    {
+      "trial": 96,
+      "ik_seed": 535231254,
+      "source_dx_m": 0.0013173238338489903,
+      "source_dy_m": -6.831311732228987e-05,
+      "source_yaw_rad": -0.005507609470839116
+    },
+    {
+      "trial": 97,
+      "ik_seed": 2076488757,
+      "source_dx_m": -0.001103361699291107,
+      "source_dy_m": 9.240854499181859e-05,
+      "source_yaw_rad": -0.01511880552993407
+    },
+    {
+      "trial": 98,
+      "ik_seed": 476727444,
+      "source_dx_m": -0.00063210166488734,
+      "source_dy_m": -0.00046721352828127264,
+      "source_yaw_rad": -0.003962729010367193
+    },
+    {
+      "trial": 99,
+      "ik_seed": 425410058,
+      "source_dx_m": 0.0002471463601911835,
+      "source_dy_m": -0.0002916695606639914,
+      "source_yaw_rad": 0.0017880818482235127
+    }
+  ],
+  "selected_trials": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "attempted": 16,
+  "successes": 16,
+  "release_100_trial_gate": false,
+  "run_complete": true,
+  "elapsed_wall_s": 122.70382339996286,
+  "provenance": {
+    "python": "3.12.5",
+    "mujoco": "3.3.7",
+    "numpy": "2.5.5",
+    "source_root": "C:\\HRC\\tmp\\hrc_matrix_current_20261219\\hrc_studio",
+    "source_hashes": {
+      "__init__.py": "c38511c171c97445b963648deafb891eee2ca8fc5f2ffe044ecd68ceb3f6a7c2",
+      "__main__.py": "7c553ad38c59c5c872b956fb383fbae28a49fc39c16f8d284217fa55d519d96b",
+      "cli.py": "b617fbf834cee17a77b637f386fa8fa81712fafd8e8ca312e86f6def16b0312d",
+      "collaboration.py": "dcb2478f769bada4d95b0cee19bd0c25cafb88d8276cb1822f1c68fd5f76067d",
+      "config.py": "34697cc611f81fe5b5c0444128b624dae14d0b9dc95d662654b25472ed7b32a1",
+      "core\\__init__.py": "592536205325635ce7ff9d5ac48f852a879fd2547f32cd5859c100fe2b6700c5",
+      "core\\clock.py": "419e3a59e8158321cc719f1b2f05ccbb09e151b1c4541dcaa0858cdde3b3f760",
+      "core\\codec.py": "b9647f9a7315eab7c8a492744d8f7385747fd116ba54a91323869e73bbe9787c",
+      "core\\contracts.py": "a95c4ea20788b880681a0223ed7c6fa30c85191364abc5a4397bdc121b4875a3",
+      "core\\events.py": "dcafe5b3b324114b4ccfce34601f8ace163686458827f6c84e59906001d17ebc",
+      "core\\observation_gate.py": "13a2ece160a41ae4b9738f11000614435f8ba487483b371f23a37486ee740abb",
+      "core\\rng.py": "4ddf98df54f90534104c32a646656f85bc84b74306e2b02737a000c8cb8afbe5",
+      "decision\\__init__.py": "3bf9af0c1bc307579a69b070e023fc6b420830894df58067b497b7d13bd72026",
+      "decision\\authority.py": "d3b7a1d711578d6675dbdba980771286e2180afe8df10a4286d125656fcda533",
+      "decision\\baselines.py": "9bc274a639ce1dcf16d9403a4407f8469628189f2c80347c952cce97fc397415",
+      "decision\\risk.py": "f2e4978de2fb4de2383b712f2bebc80287882495838945443ceb7713dde7dfc4",
+      "human\\__init__.py": "a401e46a2c862d1eae782743940c6a276d8e4eb8853ff1ae0bf55266671af61d",
+      "human\\behaviour.py": "160359d17f07224c23c09cbf0737951992fe28ab28d9b51575b33458281c2c09",
+      "human\\calibration.py": "bda65a7588b3dbaf5e3d74146477977c84494f34956d7475c72538ecd00ae9d1",
+      "human\\execution.py": "957513f09af461bc8f9485b2870959b9ae4a4f8121264bfc76fc4b51c971e17c",
+      "human\\motion.py": "82ce1335bc114c649b7ab7279cd6ae8c880e39a123ce0d97584dec4006eca599",
+      "observation\\__init__.py": "6d959991a1120ceef1e0d5b6fe987289d528b0941d86aa99bf49ec2b7d75eaaf",
+      "observation\\performance.py": "bfe21fa7eb65cb1455ecab848e2c14796664661fa9341693ef699de48a5d9f59",
+      "physics\\__init__.py": "ad2c02be37ef253285b41c988c0aee8288b76b2643340df5c667ec50afcfa0f0",
+      "physics\\mujoco_backend.py": "87d4048ae5820177e739156c3d2fec3552f68331e991a4de8bc2db5eee009b6e",
+      "registry.py": "0df70ac116d3e611028bb2d2f3f7adf505146e11e2529ad8f11c762447cf646a",
+      "robot\\__init__.py": "b78552b6bddf547f846642be74a632fe67d8c5da0b0d8af614b1de6219fc9830",
+      "robot\\execution.py": "8df437d302ad73051e8bdeeeaa321bbe960394fe40a3342656c6d349612ea01d",
+      "robot\\ik.py": "75e2e8b029c0f5687cd1a61454426d22f64c3502e3ede1746d86679c82323ee6",
+      "robot\\manipulation.py": "a5afcd182269899096ab503ddf9c5e04d0281bdf20b57c223a989ad915a913ea",
+      "robot\\motion.py": "e6cfbecfa9c42b8b5152a06cd94be12341cddd6dac8fc66f3556c36a4bfad4d1",
+      "robot\\panda.py": "7873f2871f2dce30b58cd9853b704c7a70f2df21dae5b8f1b91c97cbeb6816a9",
+      "robot\\parking.py": "ccc8467dea83df38d3f2b3e6e9ef1b59ccc4861a915c2824212239c669b7babc",
+      "session.py": "e458bf90a66c1cf88822da4696d620ed41241c141d76061568808380c73dcce6",
+      "task\\__init__.py": "ed631474c8ebface21eb979fa4f7e0ac9648c47b485062ad2ab7bedb42ebaaf0",
+      "task\\coordinator.py": "87e609fc698eea2e187b4b30e05ff4ff758a869c2a5db84f103487ba53a24c33",
+      "task\\graph.py": "1aa91b13b7be3999a316bab370ee7a328fe3baa04cadc60ae325401039319b13",
+      "task\\safety.py": "8f6c7c32678b69f5195357078330f6ded6110c1897f3d6a4355c1a34845a4dfb",
+      "task\\verification.py": "7addeb0d01c8c7401365e997b5124b7b02fc080560c9acba3818f0ff2580e55c",
+      "task\\workspace.py": "0025c418cc67b084c863a731021ed2f1b0e93cbf0b30ec0566b6c56b2e3eee2b",
+      "ui\\__init__.py": "2a7e3aac88b574f1670f7331be17352a625d765629dae5b5567f5d28d1cbf149",
+      "ui\\viewport.py": "666764f6cd63b0c3e0d3161d3762633c9511cce67dbfeff11f3b20dc8d995965",
+      "ui\\window.py": "906a992b33238cb7d536b9861701f3fa9384174ab0cb5f4ebb8fbf34664ee655"
+    },
+    "scene_sha256": "d4c5e140845493cb1ecbcb62f2bf800a9616812bad0ef0b4324419527e07afdd"
+  },
+  "results": [
+    {
+      "trial": 84,
+      "ik_seed": 1922499654,
+      "source_dx_m": -0.0018951056822509114,
+      "source_dy_m": -0.0006272596042256593,
+      "source_yaw_rad": -0.001311529850062866,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9478,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07914997968085558,
+        "placement_error_m": 0.0004191724879970722,
+        "placement_angle_rad": 0.00027721681120868735,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 32.76614779996453,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1676 ticks"
+        },
+        {
+          "tick": 1676,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1676,
+          "stage": "descend",
+          "reason": "direct; 1619 ticks"
+        },
+        {
+          "tick": 3295,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 4045,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 4045,
+          "stage": "lift",
+          "reason": "direct; 1423 ticks"
+        },
+        {
+          "tick": 5468,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5468,
+          "stage": "transport",
+          "reason": "direct; 1760 ticks"
+        },
+        {
+          "tick": 7228,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7228,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7978,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8478,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8478,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9228,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9478,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 85,
+      "ik_seed": 1563081724,
+      "source_dx_m": 0.00021711519477166357,
+      "source_dy_m": 0.00041493601440542377,
+      "source_yaw_rad": 0.01617475594036816,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9264,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.0777149113770571,
+        "placement_error_m": 0.00027380384004130413,
+        "placement_angle_rad": 0.0004345197239170524,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 31.178598800033797,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1679 ticks"
+        },
+        {
+          "tick": 1679,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1679,
+          "stage": "descend",
+          "reason": "direct; 1509 ticks"
+        },
+        {
+          "tick": 3188,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3938,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3938,
+          "stage": "lift",
+          "reason": "direct; 1389 ticks"
+        },
+        {
+          "tick": 5327,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5327,
+          "stage": "transport",
+          "reason": "direct; 1687 ticks"
+        },
+        {
+          "tick": 7014,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7014,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7764,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8264,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8264,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9014,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9264,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 86,
+      "ik_seed": 1290133768,
+      "source_dx_m": -0.001123985242120726,
+      "source_dy_m": 0.0012772250633246722,
+      "source_yaw_rad": 0.014753107994368294,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9489,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07846386729522059,
+        "placement_error_m": 0.00037315866423212076,
+        "placement_angle_rad": 0.0007389877495602792,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 32.31729530001758,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1675 ticks"
+        },
+        {
+          "tick": 1675,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1675,
+          "stage": "descend",
+          "reason": "direct; 1633 ticks"
+        },
+        {
+          "tick": 3308,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 4058,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 4058,
+          "stage": "lift",
+          "reason": "direct; 1417 ticks"
+        },
+        {
+          "tick": 5475,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5475,
+          "stage": "transport",
+          "reason": "direct; 1764 ticks"
+        },
+        {
+          "tick": 7239,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7239,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7989,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8489,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8489,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9239,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9489,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 87,
+      "ik_seed": 541079647,
+      "source_dx_m": -0.0019801018948424737,
+      "source_dy_m": 0.0008213868572530532,
+      "source_yaw_rad": 0.01486566697076486,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9489,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07843447757249988,
+        "placement_error_m": 0.0003747744511627127,
+        "placement_angle_rad": 0.0006795051392203558,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 32.2140694000409,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1675 ticks"
+        },
+        {
+          "tick": 1675,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1675,
+          "stage": "descend",
+          "reason": "direct; 1653 ticks"
+        },
+        {
+          "tick": 3328,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 4078,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 4078,
+          "stage": "lift",
+          "reason": "direct; 1398 ticks"
+        },
+        {
+          "tick": 5476,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5476,
+          "stage": "transport",
+          "reason": "direct; 1763 ticks"
+        },
+        {
+          "tick": 7239,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7239,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7989,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8489,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8489,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9239,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9489,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 88,
+      "ik_seed": 1204227074,
+      "source_dx_m": -0.00037557115205735813,
+      "source_dy_m": -0.0006957150694117918,
+      "source_yaw_rad": 0.003477778243738936,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9248,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07886109358375759,
+        "placement_error_m": 0.00045791402531633406,
+        "placement_angle_rad": 0.0004917873580172447,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 28.36077769997064,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1679 ticks"
+        },
+        {
+          "tick": 1679,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1679,
+          "stage": "descend",
+          "reason": "direct; 1510 ticks"
+        },
+        {
+          "tick": 3189,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3939,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3939,
+          "stage": "lift",
+          "reason": "direct; 1383 ticks"
+        },
+        {
+          "tick": 5322,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5322,
+          "stage": "transport",
+          "reason": "direct; 1676 ticks"
+        },
+        {
+          "tick": 6998,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 6998,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7748,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8248,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8248,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 8998,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9248,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 89,
+      "ik_seed": 1532691585,
+      "source_dx_m": -0.0017760467323043568,
+      "source_dy_m": -0.00045802453053685665,
+      "source_yaw_rad": -0.005542579997825439,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9475,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07916479304424973,
+        "placement_error_m": 0.0005390896557047729,
+        "placement_angle_rad": 8.748921351838422e-05,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 29.36391359998379,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1676 ticks"
+        },
+        {
+          "tick": 1676,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1676,
+          "stage": "descend",
+          "reason": "direct; 1616 ticks"
+        },
+        {
+          "tick": 3292,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 4042,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 4042,
+          "stage": "lift",
+          "reason": "direct; 1423 ticks"
+        },
+        {
+          "tick": 5465,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5465,
+          "stage": "transport",
+          "reason": "direct; 1760 ticks"
+        },
+        {
+          "tick": 7225,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7225,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7975,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8475,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8475,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9225,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9475,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 90,
+      "ik_seed": 841462819,
+      "source_dx_m": 0.0004907671806113302,
+      "source_dy_m": 0.0014609739579264781,
+      "source_yaw_rad": -0.008533194024267015,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9337,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07856556737591147,
+        "placement_error_m": 0.00038001765111768897,
+        "placement_angle_rad": 0.0007528377854957115,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 29.112107699969783,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1679 ticks"
+        },
+        {
+          "tick": 1679,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1679,
+          "stage": "descend",
+          "reason": "direct; 1525 ticks"
+        },
+        {
+          "tick": 3204,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3954,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3954,
+          "stage": "lift",
+          "reason": "direct; 1410 ticks"
+        },
+        {
+          "tick": 5364,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5364,
+          "stage": "transport",
+          "reason": "direct; 1723 ticks"
+        },
+        {
+          "tick": 7087,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7087,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7837,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8337,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8337,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9087,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9337,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 91,
+      "ik_seed": 1699495263,
+      "source_dx_m": -0.0008088443884687049,
+      "source_dy_m": -0.0012784124001651365,
+      "source_yaw_rad": 0.017018606452032074,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9264,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07738052630195835,
+        "placement_error_m": 0.0001925614424497361,
+        "placement_angle_rad": 0.0005283498055487766,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 28.10570309998002,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1678 ticks"
+        },
+        {
+          "tick": 1678,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1678,
+          "stage": "descend",
+          "reason": "direct; 1518 ticks"
+        },
+        {
+          "tick": 3196,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3946,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3946,
+          "stage": "lift",
+          "reason": "direct; 1386 ticks"
+        },
+        {
+          "tick": 5332,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5332,
+          "stage": "transport",
+          "reason": "direct; 1682 ticks"
+        },
+        {
+          "tick": 7014,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7014,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7764,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8264,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8264,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9014,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9264,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 92,
+      "ik_seed": 1904772919,
+      "source_dx_m": 0.0007496543017184391,
+      "source_dy_m": -0.000834219627565727,
+      "source_yaw_rad": -0.013691242239591228,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 8954,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07678066048682475,
+        "placement_error_m": 0.00036068778998427347,
+        "placement_angle_rad": 0.0011416196019483115,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 26.533672599995043,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1681 ticks"
+        },
+        {
+          "tick": 1681,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1681,
+          "stage": "descend",
+          "reason": "direct; 1405 ticks"
+        },
+        {
+          "tick": 3086,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3836,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3836,
+          "stage": "lift",
+          "reason": "direct; 1295 ticks"
+        },
+        {
+          "tick": 5131,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5131,
+          "stage": "transport",
+          "reason": "direct; 1573 ticks"
+        },
+        {
+          "tick": 6704,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 6704,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7454,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7954,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 7954,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 8704,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8954,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 93,
+      "ik_seed": 1132986868,
+      "source_dx_m": 0.001329759340312505,
+      "source_dy_m": -0.00011577725509006069,
+      "source_yaw_rad": -0.016466944659690945,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 8914,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07693571132475441,
+        "placement_error_m": 0.00039751090177498976,
+        "placement_angle_rad": 0.0006017272795937918,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 25.97801329998765,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1682 ticks"
+        },
+        {
+          "tick": 1682,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1682,
+          "stage": "descend",
+          "reason": "direct; 1387 ticks"
+        },
+        {
+          "tick": 3069,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3819,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3819,
+          "stage": "lift",
+          "reason": "direct; 1284 ticks"
+        },
+        {
+          "tick": 5103,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5103,
+          "stage": "transport",
+          "reason": "direct; 1561 ticks"
+        },
+        {
+          "tick": 6664,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 6664,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7414,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7914,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 7914,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 8664,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8914,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 94,
+      "ik_seed": 1921882262,
+      "source_dx_m": 0.0007884783148208066,
+      "source_dy_m": 0.0004723747299956735,
+      "source_yaw_rad": -0.012608198054661266,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9138,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07798906255795579,
+        "placement_error_m": 0.00038199227378756,
+        "placement_angle_rad": 0.0006877022482950305,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 26.839330999995582,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1680 ticks"
+        },
+        {
+          "tick": 1680,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1680,
+          "stage": "descend",
+          "reason": "direct; 1464 ticks"
+        },
+        {
+          "tick": 3144,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3894,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3894,
+          "stage": "lift",
+          "reason": "direct; 1352 ticks"
+        },
+        {
+          "tick": 5246,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5246,
+          "stage": "transport",
+          "reason": "direct; 1642 ticks"
+        },
+        {
+          "tick": 6888,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 6888,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7638,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8138,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8138,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 8888,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9138,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 95,
+      "ik_seed": 1907396247,
+      "source_dx_m": -0.0009749518917663452,
+      "source_dy_m": 0.0008075777781859942,
+      "source_yaw_rad": 0.004855716000254889,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9466,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07887099303938283,
+        "placement_error_m": 0.000439976193964142,
+        "placement_angle_rad": 0.0006455785777752186,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 27.999116699968,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1676 ticks"
+        },
+        {
+          "tick": 1676,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1676,
+          "stage": "descend",
+          "reason": "direct; 1605 ticks"
+        },
+        {
+          "tick": 3281,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 4031,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 4031,
+          "stage": "lift",
+          "reason": "direct; 1423 ticks"
+        },
+        {
+          "tick": 5454,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5454,
+          "stage": "transport",
+          "reason": "direct; 1762 ticks"
+        },
+        {
+          "tick": 7216,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7216,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7966,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8466,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8466,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9216,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9466,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 96,
+      "ik_seed": 535231254,
+      "source_dx_m": 0.0013173238338489903,
+      "source_dy_m": -6.831311732228987e-05,
+      "source_yaw_rad": -0.005507609470839116,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 8926,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07743402379834163,
+        "placement_error_m": 0.0005292962749871842,
+        "placement_angle_rad": 0.000470145711582327,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 28.916525000007823,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1682 ticks"
+        },
+        {
+          "tick": 1682,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1682,
+          "stage": "descend",
+          "reason": "direct; 1390 ticks"
+        },
+        {
+          "tick": 3072,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3822,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3822,
+          "stage": "lift",
+          "reason": "direct; 1288 ticks"
+        },
+        {
+          "tick": 5110,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5110,
+          "stage": "transport",
+          "reason": "direct; 1566 ticks"
+        },
+        {
+          "tick": 6676,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 6676,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7426,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7926,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 7926,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 8676,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8926,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 97,
+      "ik_seed": 2076488757,
+      "source_dx_m": -0.001103361699291107,
+      "source_dy_m": 9.240854499181859e-05,
+      "source_yaw_rad": -0.01511880552993407,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9455,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07849096157545543,
+        "placement_error_m": 0.0003154795681584603,
+        "placement_angle_rad": 0.000687956717699064,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 31.25934430002235,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1677 ticks"
+        },
+        {
+          "tick": 1677,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1677,
+          "stage": "descend",
+          "reason": "direct; 1588 ticks"
+        },
+        {
+          "tick": 3265,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 4015,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 4015,
+          "stage": "lift",
+          "reason": "direct; 1429 ticks"
+        },
+        {
+          "tick": 5444,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5444,
+          "stage": "transport",
+          "reason": "direct; 1761 ticks"
+        },
+        {
+          "tick": 7205,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7205,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7955,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8455,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8455,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9205,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9455,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 98,
+      "ik_seed": 476727444,
+      "source_dx_m": -0.00063210166488734,
+      "source_dy_m": -0.00046721352828127264,
+      "source_yaw_rad": -0.003962729010367193,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9329,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07891205137299628,
+        "placement_error_m": 0.0004297619428380776,
+        "placement_angle_rad": 0.0004212781427378007,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 30.988426399999298,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1678 ticks"
+        },
+        {
+          "tick": 1678,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1678,
+          "stage": "descend",
+          "reason": "direct; 1533 ticks"
+        },
+        {
+          "tick": 3211,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3961,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3961,
+          "stage": "lift",
+          "reason": "direct; 1404 ticks"
+        },
+        {
+          "tick": 5365,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5365,
+          "stage": "transport",
+          "reason": "direct; 1714 ticks"
+        },
+        {
+          "tick": 7079,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7079,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7829,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8329,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8329,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9079,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9329,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    },
+    {
+      "trial": 99,
+      "ik_seed": 425410058,
+      "source_dx_m": 0.0002471463601911835,
+      "source_dy_m": -0.0002916695606639914,
+      "source_yaw_rad": 0.0017880818482235127,
+      "result": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9161,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07847282981309023,
+        "placement_error_m": 0.0004205854215678035,
+        "placement_angle_rad": 0.00044628063419192523,
+        "stable_ticks": 250
+      },
+      "acceptance_pass": true,
+      "duration_wall_s": 31.789138299995102,
+      "events": [
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 0,
+          "stage": "approach",
+          "reason": "direct; 1680 ticks"
+        },
+        {
+          "tick": 1680,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1680,
+          "stage": "descend",
+          "reason": "direct; 1477 ticks"
+        },
+        {
+          "tick": 3157,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 3907,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 3907,
+          "stage": "lift",
+          "reason": "direct; 1358 ticks"
+        },
+        {
+          "tick": 5265,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5265,
+          "stage": "transport",
+          "reason": "direct; 1646 ticks"
+        },
+        {
+          "tick": 6911,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 6911,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 7661,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8161,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8161,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 8911,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9161,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ]
+    }
+  ]
+}

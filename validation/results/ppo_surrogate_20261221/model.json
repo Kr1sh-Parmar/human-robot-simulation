@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "model_id": "ppo_surrogate",
+  "model_version": "1",
+  "features": [
+    "bias",
+    "duration_mean_20s",
+    "duration_sd_20s",
+    "failure_probability",
+    "human",
+    "retry",
+    "switch_executor",
+    "task_rank",
+    "mean_x_failure"
+  ],
+  "actor_weights": [
+    -2.4653344621834716e-10,
+    -2.682782488295437,
+    -2.3410407086034923,
+    -0.8045083025459882,
+    0.4849609835526802,
+    2.5570403383528517,
+    -1.4497187750600244,
+    -1.8680635359168094,
+    -1.841455186688737
+  ],
+  "critic_weights": [
+    -1.403974717982864,
+    -1.6608710091652377,
+    -1.7967166222031157,
+    -2.132359190441192,
+    -1.3351638180453753,
+    -0.6791575990594984,
+    1.0809723764461663,
+    0.4277496019980287,
+    -2.2794017468509478,
+    3.519684323416928,
+    -1.1352993913643832
+  ],
+  "training": {
+    "settings": {
+      "training_seed": 20261221,
+      "train_start": 10000,
+      "train_episodes": 2048,
+      "batch_episodes": 64,
+      "epochs": 6,
+      "clip": 0.2,
+      "entropy": 0.02,
+      "actor_lr": 0.05,
+      "critic_lr": 0.04,
+      "holdout_start": 50000,
+      "holdout_episodes": 400
+    },
+    "environment": "synthetic_guarded_four_task_v1",
+    "algorithm": "masked clipped PPO, linear actor/critic, gamma=1 Monte Carlo targets, Adam, entropy bonus",
+    "reward": {
+      "scale_s": 20.0,
+      "failure_penalty_s": 20.0,
+      "terminal_missing_task_penalty_s": 80.0
+    },
+    "numpy": "2.5.5"
+  }
+}

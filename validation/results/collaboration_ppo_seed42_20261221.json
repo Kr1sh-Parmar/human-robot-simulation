@@ -1,0 +1,5626 @@
+{
+  "config": {
+    "schema_version": 1,
+    "name": "Guarded flexible allocation - masked trained PPO surrogate",
+    "seed": 42,
+    "physics": {
+      "backend": "mujoco",
+      "timestep_ns": 2000000,
+      "max_steps": 120000
+    },
+    "scene": {
+      "id": "assembly_collaboration_demo",
+      "parameters": {
+        "authority_mode": "fixed_robot",
+        "expanded_capabilities": true,
+        "human_right_block": true,
+        "parallel": false,
+        "workspace_guarded": true
+      }
+    },
+    "models": {
+      "allocation": {
+        "id": "ppo_surrogate",
+        "version": "1",
+        "parameters": {
+          "artifact": {
+            "actor_weights": [
+              -2.4653344621834716e-10,
+              -2.682782488295437,
+              -2.3410407086034923,
+              -0.8045083025459882,
+              0.4849609835526802,
+              2.5570403383528517,
+              -1.4497187750600244,
+              -1.8680635359168094,
+              -1.841455186688737
+            ],
+            "critic_weights": [
+              -1.403974717982864,
+              -1.6608710091652377,
+              -1.7967166222031157,
+              -2.132359190441192,
+              -1.3351638180453753,
+              -0.6791575990594984,
+              1.0809723764461663,
+              0.4277496019980287,
+              -2.2794017468509478,
+              3.519684323416928,
+              -1.1352993913643832
+            ],
+            "features": [
+              "bias",
+              "duration_mean_20s",
+              "duration_sd_20s",
+              "failure_probability",
+              "human",
+              "retry",
+              "switch_executor",
+              "task_rank",
+              "mean_x_failure"
+            ],
+            "model_id": "ppo_surrogate",
+            "model_version": "1",
+            "schema_version": 1,
+            "training": {
+              "algorithm": "masked clipped PPO, linear actor/critic, gamma=1 Monte Carlo targets, Adam, entropy bonus",
+              "environment": "synthetic_guarded_four_task_v1",
+              "numpy": "2.5.5",
+              "reward": {
+                "failure_penalty_s": 20.0,
+                "scale_s": 20.0,
+                "terminal_missing_task_penalty_s": 80.0
+              },
+              "settings": {
+                "actor_lr": 0.05,
+                "batch_episodes": 64,
+                "clip": 0.2,
+                "critic_lr": 0.04,
+                "entropy": 0.02,
+                "epochs": 6,
+                "holdout_episodes": 400,
+                "holdout_start": 50000,
+                "train_episodes": 2048,
+                "train_start": 10000,
+                "training_seed": 20261221
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "config_sha256": "8ff254e5435a522d1a918a1ce312a5b7f4ad6d53e137f391131ce6dd72dc10e7",
+  "decision_trace": [
+    {
+      "selection": {
+        "tick": 300,
+        "policy_id": "fixed_robot",
+        "previous_leader_id": "human",
+        "leader_id": "robot",
+        "reason": "fixed_preferred_available"
+      },
+      "decision": {
+        "tick": 300,
+        "policy_id": "ppo_surrogate",
+        "leader_id": "robot",
+        "selected_action_id": "A2:robot",
+        "evaluations": [
+          {
+            "candidate": {
+              "action_id": "A1:human",
+              "kind": "assign",
+              "task_id": "A1",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A1:robot",
+              "kind": "assign",
+              "task_id": "A1",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A2:human",
+              "kind": "assign",
+              "task_id": "A2",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A2:robot",
+              "kind": "assign",
+              "task_id": "A2",
+              "executor_id": "robot",
+              "feasible": true,
+              "rejection_reason": null
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": 4.557077684760786
+          },
+          {
+            "candidate": {
+              "action_id": "A3:human",
+              "kind": "assign",
+              "task_id": "A3",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "dependencies incomplete"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A3:robot",
+              "kind": "assign",
+              "task_id": "A3",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "dependencies incomplete"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A4:human",
+              "kind": "assign",
+              "task_id": "A4",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "dependencies incomplete"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A4:robot",
+              "kind": "assign",
+              "task_id": "A4",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "dependencies incomplete"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A5:human",
+              "kind": "assign",
+              "task_id": "A5",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A5:robot",
+              "kind": "assign",
+              "task_id": "A5",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A6:human",
+              "kind": "assign",
+              "task_id": "A6",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A6:robot",
+              "kind": "assign",
+              "task_id": "A6",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "executor excluded by process rule"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A7:human",
+              "kind": "assign",
+              "task_id": "A7",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A7:robot",
+              "kind": "assign",
+              "task_id": "A7",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A8:human",
+              "kind": "assign",
+              "task_id": "A8",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A8:robot",
+              "kind": "assign",
+              "task_id": "A8",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "executor excluded by process rule"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          }
+        ],
+        "reason": "masked_ppo_greedy_actor;score=negative_logit;trained_on_synthetic_surrogate"
+      },
+      "proposals": [
+        {
+          "leader_id": "human",
+          "available": true,
+          "decision": {
+            "tick": 300,
+            "policy_id": "synthetic_human_proposal",
+            "leader_id": "human",
+            "selected_action_id": "A2:robot",
+            "evaluations": [
+              {
+                "candidate": {
+                  "action_id": "A1:human",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A1:robot",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:human",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:robot",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "robot",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": 21.01779760101376,
+                "tail_loss": null,
+                "score": 21.01779760101376
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:human",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:robot",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:human",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:robot",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:human",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:robot",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:human",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:robot",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:human",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:robot",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:human",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:robot",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              }
+            ],
+            "reason": "minimum_human_preference_adjusted_loss"
+          },
+          "expected_loss": 21.01779760101376,
+          "tail_loss": 34.758181329377976,
+          "common_score": 27.88798946519587,
+          "switch_cost": 0.0,
+          "adjusted_score": 27.88798946519587,
+          "reason": "scored_dispatch"
+        },
+        {
+          "leader_id": "robot",
+          "available": true,
+          "decision": {
+            "tick": 300,
+            "policy_id": "ppo_surrogate",
+            "leader_id": "robot",
+            "selected_action_id": "A2:robot",
+            "evaluations": [
+              {
+                "candidate": {
+                  "action_id": "A1:human",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A1:robot",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:human",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:robot",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "robot",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": 4.557077684760786
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:human",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:robot",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:human",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:robot",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:human",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:robot",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:human",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:robot",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:human",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:robot",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:human",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:robot",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              }
+            ],
+            "reason": "masked_ppo_greedy_actor;score=negative_logit;trained_on_synthetic_surrogate"
+          },
+          "expected_loss": 21.01779760101376,
+          "tail_loss": 34.758181329377976,
+          "common_score": 27.88798946519587,
+          "switch_cost": 0.5,
+          "adjusted_score": 28.38798946519587,
+          "reason": "scored_dispatch"
+        }
+      ],
+      "common_evaluations": [
+        {
+          "candidate": {
+            "action_id": "A1:human",
+            "kind": "assign",
+            "task_id": "A1",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A1:robot",
+            "kind": "assign",
+            "task_id": "A1",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A2:human",
+            "kind": "assign",
+            "task_id": "A2",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A2:robot",
+            "kind": "assign",
+            "task_id": "A2",
+            "executor_id": "robot",
+            "feasible": true,
+            "rejection_reason": null
+          },
+          "expected_loss": 21.01779760101376,
+          "tail_loss": 34.758181329377976,
+          "score": 27.88798946519587
+        },
+        {
+          "candidate": {
+            "action_id": "A3:human",
+            "kind": "assign",
+            "task_id": "A3",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "dependencies incomplete"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A3:robot",
+            "kind": "assign",
+            "task_id": "A3",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "dependencies incomplete"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A4:human",
+            "kind": "assign",
+            "task_id": "A4",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "dependencies incomplete"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A4:robot",
+            "kind": "assign",
+            "task_id": "A4",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "dependencies incomplete"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A5:human",
+            "kind": "assign",
+            "task_id": "A5",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A5:robot",
+            "kind": "assign",
+            "task_id": "A5",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A6:human",
+            "kind": "assign",
+            "task_id": "A6",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A6:robot",
+            "kind": "assign",
+            "task_id": "A6",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "executor excluded by process rule"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A7:human",
+            "kind": "assign",
+            "task_id": "A7",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A7:robot",
+            "kind": "assign",
+            "task_id": "A7",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A8:human",
+            "kind": "assign",
+            "task_id": "A8",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A8:robot",
+            "kind": "assign",
+            "task_id": "A8",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "executor excluded by process rule"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        }
+      ],
+      "disagreement": false,
+      "switched": true
+    },
+    {
+      "selection": {
+        "tick": 11300,
+        "policy_id": "fixed_robot",
+        "previous_leader_id": "robot",
+        "leader_id": "robot",
+        "reason": "fixed_preferred_available"
+      },
+      "decision": {
+        "tick": 11300,
+        "policy_id": "ppo_surrogate",
+        "leader_id": "robot",
+        "selected_action_id": "A1:human",
+        "evaluations": [
+          {
+            "candidate": {
+              "action_id": "A1:human",
+              "kind": "assign",
+              "task_id": "A1",
+              "executor_id": "human",
+              "feasible": true,
+              "rejection_reason": null
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": 5.73383986430969
+          },
+          {
+            "candidate": {
+              "action_id": "A1:robot",
+              "kind": "assign",
+              "task_id": "A1",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A2:human",
+              "kind": "assign",
+              "task_id": "A2",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A2:robot",
+              "kind": "assign",
+              "task_id": "A2",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A3:human",
+              "kind": "assign",
+              "task_id": "A3",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "dependencies incomplete"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A3:robot",
+              "kind": "assign",
+              "task_id": "A3",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "dependencies incomplete"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A4:human",
+              "kind": "assign",
+              "task_id": "A4",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "dependencies incomplete"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A4:robot",
+              "kind": "assign",
+              "task_id": "A4",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "dependencies incomplete"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A5:human",
+              "kind": "assign",
+              "task_id": "A5",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A5:robot",
+              "kind": "assign",
+              "task_id": "A5",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A6:human",
+              "kind": "assign",
+              "task_id": "A6",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A6:robot",
+              "kind": "assign",
+              "task_id": "A6",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "executor excluded by process rule"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A7:human",
+              "kind": "assign",
+              "task_id": "A7",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A7:robot",
+              "kind": "assign",
+              "task_id": "A7",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A8:human",
+              "kind": "assign",
+              "task_id": "A8",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A8:robot",
+              "kind": "assign",
+              "task_id": "A8",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "executor excluded by process rule"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          }
+        ],
+        "reason": "masked_ppo_greedy_actor;score=negative_logit;trained_on_synthetic_surrogate"
+      },
+      "proposals": [
+        {
+          "leader_id": "human",
+          "available": true,
+          "decision": {
+            "tick": 11300,
+            "policy_id": "synthetic_human_proposal",
+            "leader_id": "human",
+            "selected_action_id": "A1:human",
+            "evaluations": [
+              {
+                "candidate": {
+                  "action_id": "A1:human",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "human",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": 23.241997334459732,
+                "tail_loss": null,
+                "score": 22.241997334459732
+              },
+              {
+                "candidate": {
+                  "action_id": "A1:robot",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:human",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:robot",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:human",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:robot",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:human",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:robot",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:human",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:robot",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:human",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:robot",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:human",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:robot",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:human",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:robot",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              }
+            ],
+            "reason": "minimum_human_preference_adjusted_loss"
+          },
+          "expected_loss": 23.241997334459732,
+          "tail_loss": 38.06464592153108,
+          "common_score": 30.653321627995407,
+          "switch_cost": 0.5,
+          "adjusted_score": 31.153321627995407,
+          "reason": "scored_dispatch"
+        },
+        {
+          "leader_id": "robot",
+          "available": true,
+          "decision": {
+            "tick": 11300,
+            "policy_id": "ppo_surrogate",
+            "leader_id": "robot",
+            "selected_action_id": "A1:human",
+            "evaluations": [
+              {
+                "candidate": {
+                  "action_id": "A1:human",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "human",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": 5.73383986430969
+              },
+              {
+                "candidate": {
+                  "action_id": "A1:robot",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:human",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:robot",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:human",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:robot",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:human",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:robot",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "dependencies incomplete"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:human",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:robot",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:human",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:robot",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:human",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:robot",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:human",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:robot",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              }
+            ],
+            "reason": "masked_ppo_greedy_actor;score=negative_logit;trained_on_synthetic_surrogate"
+          },
+          "expected_loss": 23.241997334459732,
+          "tail_loss": 38.06464592153108,
+          "common_score": 30.653321627995407,
+          "switch_cost": 0.0,
+          "adjusted_score": 30.653321627995407,
+          "reason": "scored_dispatch"
+        }
+      ],
+      "common_evaluations": [
+        {
+          "candidate": {
+            "action_id": "A1:human",
+            "kind": "assign",
+            "task_id": "A1",
+            "executor_id": "human",
+            "feasible": true,
+            "rejection_reason": null
+          },
+          "expected_loss": 23.241997334459732,
+          "tail_loss": 38.06464592153108,
+          "score": 30.653321627995407
+        },
+        {
+          "candidate": {
+            "action_id": "A1:robot",
+            "kind": "assign",
+            "task_id": "A1",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A2:human",
+            "kind": "assign",
+            "task_id": "A2",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A2:robot",
+            "kind": "assign",
+            "task_id": "A2",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A3:human",
+            "kind": "assign",
+            "task_id": "A3",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "dependencies incomplete"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A3:robot",
+            "kind": "assign",
+            "task_id": "A3",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "dependencies incomplete"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A4:human",
+            "kind": "assign",
+            "task_id": "A4",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "dependencies incomplete"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A4:robot",
+            "kind": "assign",
+            "task_id": "A4",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "dependencies incomplete"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A5:human",
+            "kind": "assign",
+            "task_id": "A5",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A5:robot",
+            "kind": "assign",
+            "task_id": "A5",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A6:human",
+            "kind": "assign",
+            "task_id": "A6",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A6:robot",
+            "kind": "assign",
+            "task_id": "A6",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "executor excluded by process rule"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A7:human",
+            "kind": "assign",
+            "task_id": "A7",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A7:robot",
+            "kind": "assign",
+            "task_id": "A7",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A8:human",
+            "kind": "assign",
+            "task_id": "A8",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A8:robot",
+            "kind": "assign",
+            "task_id": "A8",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "executor excluded by process rule"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        }
+      ],
+      "disagreement": false,
+      "switched": false
+    },
+    {
+      "selection": {
+        "tick": 22650,
+        "policy_id": "fixed_robot",
+        "previous_leader_id": "robot",
+        "leader_id": "robot",
+        "reason": "fixed_preferred_available"
+      },
+      "decision": {
+        "tick": 22650,
+        "policy_id": "ppo_surrogate",
+        "leader_id": "robot",
+        "selected_action_id": "A3:robot",
+        "evaluations": [
+          {
+            "candidate": {
+              "action_id": "A1:human",
+              "kind": "assign",
+              "task_id": "A1",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A1:robot",
+              "kind": "assign",
+              "task_id": "A1",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A2:human",
+              "kind": "assign",
+              "task_id": "A2",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A2:robot",
+              "kind": "assign",
+              "task_id": "A2",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A3:human",
+              "kind": "assign",
+              "task_id": "A3",
+              "executor_id": "human",
+              "feasible": true,
+              "rejection_reason": null
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": 4.8643187581954095
+          },
+          {
+            "candidate": {
+              "action_id": "A3:robot",
+              "kind": "assign",
+              "task_id": "A3",
+              "executor_id": "robot",
+              "feasible": true,
+              "rejection_reason": null
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": 4.122317131703647
+          },
+          {
+            "candidate": {
+              "action_id": "A4:human",
+              "kind": "assign",
+              "task_id": "A4",
+              "executor_id": "human",
+              "feasible": true,
+              "rejection_reason": null
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": 5.543339030216171
+          },
+          {
+            "candidate": {
+              "action_id": "A4:robot",
+              "kind": "assign",
+              "task_id": "A4",
+              "executor_id": "robot",
+              "feasible": true,
+              "rejection_reason": null
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": 4.355825073693248
+          },
+          {
+            "candidate": {
+              "action_id": "A5:human",
+              "kind": "assign",
+              "task_id": "A5",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A5:robot",
+              "kind": "assign",
+              "task_id": "A5",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A6:human",
+              "kind": "assign",
+              "task_id": "A6",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A6:robot",
+              "kind": "assign",
+              "task_id": "A6",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "executor excluded by process rule"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A7:human",
+              "kind": "assign",
+              "task_id": "A7",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A7:robot",
+              "kind": "assign",
+              "task_id": "A7",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A8:human",
+              "kind": "assign",
+              "task_id": "A8",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A8:robot",
+              "kind": "assign",
+              "task_id": "A8",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "executor excluded by process rule"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          }
+        ],
+        "reason": "masked_ppo_greedy_actor;score=negative_logit;trained_on_synthetic_surrogate"
+      },
+      "proposals": [
+        {
+          "leader_id": "human",
+          "available": true,
+          "decision": {
+            "tick": 22650,
+            "policy_id": "synthetic_human_proposal",
+            "leader_id": "human",
+            "selected_action_id": "A3:human",
+            "evaluations": [
+              {
+                "candidate": {
+                  "action_id": "A1:human",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A1:robot",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:human",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:robot",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:human",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "human",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": 16.569398134121812,
+                "tail_loss": null,
+                "score": 15.569398134121812
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:robot",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "robot",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": 17.681498000844805,
+                "tail_loss": null,
+                "score": 17.681498000844805
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:human",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "human",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": 18.793597867567787,
+                "tail_loss": null,
+                "score": 17.793597867567787
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:robot",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "robot",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": 17.681498000844805,
+                "tail_loss": null,
+                "score": 17.681498000844805
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:human",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:robot",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:human",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:robot",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:human",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:robot",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:human",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:robot",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              }
+            ],
+            "reason": "minimum_human_preference_adjusted_loss"
+          },
+          "expected_loss": 16.569398134121812,
+          "tail_loss": 28.14525214507176,
+          "common_score": 22.357325139596785,
+          "switch_cost": 0.5,
+          "adjusted_score": 22.857325139596785,
+          "reason": "scored_dispatch"
+        },
+        {
+          "leader_id": "robot",
+          "available": true,
+          "decision": {
+            "tick": 22650,
+            "policy_id": "ppo_surrogate",
+            "leader_id": "robot",
+            "selected_action_id": "A3:robot",
+            "evaluations": [
+              {
+                "candidate": {
+                  "action_id": "A1:human",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A1:robot",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:human",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:robot",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:human",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "human",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": 4.8643187581954095
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:robot",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "robot",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": 4.122317131703647
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:human",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "human",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": 5.543339030216171
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:robot",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "robot",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": 4.355825073693248
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:human",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:robot",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:human",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:robot",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:human",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:robot",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:human",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:robot",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              }
+            ],
+            "reason": "masked_ppo_greedy_actor;score=negative_logit;trained_on_synthetic_surrogate"
+          },
+          "expected_loss": 17.681498000844805,
+          "tail_loss": 29.798484441148318,
+          "common_score": 23.73999122099656,
+          "switch_cost": 0.0,
+          "adjusted_score": 23.73999122099656,
+          "reason": "scored_dispatch"
+        }
+      ],
+      "common_evaluations": [
+        {
+          "candidate": {
+            "action_id": "A1:human",
+            "kind": "assign",
+            "task_id": "A1",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A1:robot",
+            "kind": "assign",
+            "task_id": "A1",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A2:human",
+            "kind": "assign",
+            "task_id": "A2",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A2:robot",
+            "kind": "assign",
+            "task_id": "A2",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A3:human",
+            "kind": "assign",
+            "task_id": "A3",
+            "executor_id": "human",
+            "feasible": true,
+            "rejection_reason": null
+          },
+          "expected_loss": 16.569398134121812,
+          "tail_loss": 28.14525214507176,
+          "score": 22.357325139596785
+        },
+        {
+          "candidate": {
+            "action_id": "A3:robot",
+            "kind": "assign",
+            "task_id": "A3",
+            "executor_id": "robot",
+            "feasible": true,
+            "rejection_reason": null
+          },
+          "expected_loss": 17.681498000844805,
+          "tail_loss": 29.798484441148318,
+          "score": 23.73999122099656
+        },
+        {
+          "candidate": {
+            "action_id": "A4:human",
+            "kind": "assign",
+            "task_id": "A4",
+            "executor_id": "human",
+            "feasible": true,
+            "rejection_reason": null
+          },
+          "expected_loss": 18.793597867567787,
+          "tail_loss": 31.45171673722487,
+          "score": 25.122657302396327
+        },
+        {
+          "candidate": {
+            "action_id": "A4:robot",
+            "kind": "assign",
+            "task_id": "A4",
+            "executor_id": "robot",
+            "feasible": true,
+            "rejection_reason": null
+          },
+          "expected_loss": 17.681498000844805,
+          "tail_loss": 29.798484441148318,
+          "score": 23.73999122099656
+        },
+        {
+          "candidate": {
+            "action_id": "A5:human",
+            "kind": "assign",
+            "task_id": "A5",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A5:robot",
+            "kind": "assign",
+            "task_id": "A5",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A6:human",
+            "kind": "assign",
+            "task_id": "A6",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A6:robot",
+            "kind": "assign",
+            "task_id": "A6",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "executor excluded by process rule"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A7:human",
+            "kind": "assign",
+            "task_id": "A7",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A7:robot",
+            "kind": "assign",
+            "task_id": "A7",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A8:human",
+            "kind": "assign",
+            "task_id": "A8",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A8:robot",
+            "kind": "assign",
+            "task_id": "A8",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "executor excluded by process rule"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        }
+      ],
+      "disagreement": true,
+      "switched": false
+    },
+    {
+      "selection": {
+        "tick": 30175,
+        "policy_id": "fixed_robot",
+        "previous_leader_id": "robot",
+        "leader_id": "robot",
+        "reason": "fixed_preferred_available"
+      },
+      "decision": {
+        "tick": 30175,
+        "policy_id": "ppo_surrogate",
+        "leader_id": "robot",
+        "selected_action_id": "A4:robot",
+        "evaluations": [
+          {
+            "candidate": {
+              "action_id": "A1:human",
+              "kind": "assign",
+              "task_id": "A1",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A1:robot",
+              "kind": "assign",
+              "task_id": "A1",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A2:human",
+              "kind": "assign",
+              "task_id": "A2",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A2:robot",
+              "kind": "assign",
+              "task_id": "A2",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A3:human",
+              "kind": "assign",
+              "task_id": "A3",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A3:robot",
+              "kind": "assign",
+              "task_id": "A3",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A4:human",
+              "kind": "assign",
+              "task_id": "A4",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A4:robot",
+              "kind": "assign",
+              "task_id": "A4",
+              "executor_id": "robot",
+              "feasible": true,
+              "rejection_reason": null
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": 5.805543848753272
+          },
+          {
+            "candidate": {
+              "action_id": "A5:human",
+              "kind": "assign",
+              "task_id": "A5",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A5:robot",
+              "kind": "assign",
+              "task_id": "A5",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A6:human",
+              "kind": "assign",
+              "task_id": "A6",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A6:robot",
+              "kind": "assign",
+              "task_id": "A6",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "executor excluded by process rule"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A7:human",
+              "kind": "assign",
+              "task_id": "A7",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A7:robot",
+              "kind": "assign",
+              "task_id": "A7",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A8:human",
+              "kind": "assign",
+              "task_id": "A8",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A8:robot",
+              "kind": "assign",
+              "task_id": "A8",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "executor excluded by process rule"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          }
+        ],
+        "reason": "masked_ppo_greedy_actor;score=negative_logit;trained_on_synthetic_surrogate"
+      },
+      "proposals": [
+        {
+          "leader_id": "human",
+          "available": true,
+          "decision": {
+            "tick": 30175,
+            "policy_id": "synthetic_human_proposal",
+            "leader_id": "human",
+            "selected_action_id": "A4:robot",
+            "evaluations": [
+              {
+                "candidate": {
+                  "action_id": "A1:human",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A1:robot",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:human",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:robot",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:human",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:robot",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:human",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:robot",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "robot",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": 17.681498000844805,
+                "tail_loss": null,
+                "score": 17.681498000844805
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:human",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:robot",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:human",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:robot",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:human",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:robot",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:human",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:robot",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              }
+            ],
+            "reason": "minimum_human_preference_adjusted_loss"
+          },
+          "expected_loss": 17.681498000844805,
+          "tail_loss": 29.798484441148318,
+          "common_score": 23.73999122099656,
+          "switch_cost": 0.5,
+          "adjusted_score": 24.23999122099656,
+          "reason": "scored_dispatch"
+        },
+        {
+          "leader_id": "robot",
+          "available": true,
+          "decision": {
+            "tick": 30175,
+            "policy_id": "ppo_surrogate",
+            "leader_id": "robot",
+            "selected_action_id": "A4:robot",
+            "evaluations": [
+              {
+                "candidate": {
+                  "action_id": "A1:human",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A1:robot",
+                  "kind": "assign",
+                  "task_id": "A1",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:human",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A2:robot",
+                  "kind": "assign",
+                  "task_id": "A2",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:human",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A3:robot",
+                  "kind": "assign",
+                  "task_id": "A3",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "task is succeeded"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:human",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A4:robot",
+                  "kind": "assign",
+                  "task_id": "A4",
+                  "executor_id": "robot",
+                  "feasible": true,
+                  "rejection_reason": null
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": 5.805543848753272
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:human",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A5:robot",
+                  "kind": "assign",
+                  "task_id": "A5",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:human",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A6:robot",
+                  "kind": "assign",
+                  "task_id": "A6",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:human",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A7:robot",
+                  "kind": "assign",
+                  "task_id": "A7",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:human",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "human",
+                  "feasible": false,
+                  "rejection_reason": "physical capability not validated"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              },
+              {
+                "candidate": {
+                  "action_id": "A8:robot",
+                  "kind": "assign",
+                  "task_id": "A8",
+                  "executor_id": "robot",
+                  "feasible": false,
+                  "rejection_reason": "executor excluded by process rule"
+                },
+                "expected_loss": null,
+                "tail_loss": null,
+                "score": null
+              }
+            ],
+            "reason": "masked_ppo_greedy_actor;score=negative_logit;trained_on_synthetic_surrogate"
+          },
+          "expected_loss": 17.681498000844805,
+          "tail_loss": 29.798484441148318,
+          "common_score": 23.73999122099656,
+          "switch_cost": 0.0,
+          "adjusted_score": 23.73999122099656,
+          "reason": "scored_dispatch"
+        }
+      ],
+      "common_evaluations": [
+        {
+          "candidate": {
+            "action_id": "A1:human",
+            "kind": "assign",
+            "task_id": "A1",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A1:robot",
+            "kind": "assign",
+            "task_id": "A1",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A2:human",
+            "kind": "assign",
+            "task_id": "A2",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A2:robot",
+            "kind": "assign",
+            "task_id": "A2",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A3:human",
+            "kind": "assign",
+            "task_id": "A3",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A3:robot",
+            "kind": "assign",
+            "task_id": "A3",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "task is succeeded"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A4:human",
+            "kind": "assign",
+            "task_id": "A4",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A4:robot",
+            "kind": "assign",
+            "task_id": "A4",
+            "executor_id": "robot",
+            "feasible": true,
+            "rejection_reason": null
+          },
+          "expected_loss": 17.681498000844805,
+          "tail_loss": 29.798484441148318,
+          "score": 23.73999122099656
+        },
+        {
+          "candidate": {
+            "action_id": "A5:human",
+            "kind": "assign",
+            "task_id": "A5",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A5:robot",
+            "kind": "assign",
+            "task_id": "A5",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A6:human",
+            "kind": "assign",
+            "task_id": "A6",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A6:robot",
+            "kind": "assign",
+            "task_id": "A6",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "executor excluded by process rule"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A7:human",
+            "kind": "assign",
+            "task_id": "A7",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A7:robot",
+            "kind": "assign",
+            "task_id": "A7",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A8:human",
+            "kind": "assign",
+            "task_id": "A8",
+            "executor_id": "human",
+            "feasible": false,
+            "rejection_reason": "physical capability not validated"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        },
+        {
+          "candidate": {
+            "action_id": "A8:robot",
+            "kind": "assign",
+            "task_id": "A8",
+            "executor_id": "robot",
+            "feasible": false,
+            "rejection_reason": "executor excluded by process rule"
+          },
+          "expected_loss": null,
+          "tail_loss": null,
+          "score": null
+        }
+      ],
+      "disagreement": false,
+      "switched": false
+    }
+  ],
+  "outcome_trace": [
+    {
+      "agent": "robot",
+      "task": "A2",
+      "attempt": 1,
+      "completed_tick": 9778,
+      "duration_s": 18.956,
+      "success": true
+    },
+    {
+      "agent": "human",
+      "task": "A1",
+      "attempt": 1,
+      "completed_tick": 22636,
+      "duration_s": 22.672,
+      "success": true
+    },
+    {
+      "agent": "robot",
+      "task": "A3",
+      "attempt": 1,
+      "completed_tick": 30175,
+      "duration_s": 15.05,
+      "success": true
+    },
+    {
+      "agent": "robot",
+      "task": "A4",
+      "attempt": 1,
+      "completed_tick": 37927,
+      "duration_s": 15.504,
+      "success": true
+    }
+  ],
+  "private_worker_trace": [],
+  "execution_trace": [
+    {
+      "attempt_id": "A2:1",
+      "result": {
+        "agent": "robot",
+        "task": "A2",
+        "attempt": 1,
+        "completed_tick": 9778,
+        "duration_s": 18.956,
+        "success": true
+      },
+      "controller_status": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9778,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07910565215648169,
+        "placement_error_m": 0.0005160310684911829,
+        "placement_angle_rad": 0.0005718587764935734,
+        "stable_ticks": 250
+      },
+      "held_parts": [],
+      "stage_events": [
+        {
+          "tick": 300,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 300,
+          "stage": "approach",
+          "reason": "direct; 1673 ticks"
+        },
+        {
+          "tick": 1973,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 1973,
+          "stage": "descend",
+          "reason": "direct; 1486 ticks"
+        },
+        {
+          "tick": 3459,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 4209,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 4209,
+          "stage": "lift",
+          "reason": "direct; 1387 ticks"
+        },
+        {
+          "tick": 5596,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 5596,
+          "stage": "transport",
+          "reason": "direct; 1682 ticks"
+        },
+        {
+          "tick": 7278,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 7278,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 8028,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 8528,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 8528,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 9278,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 9528,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ],
+      "components": []
+    },
+    {
+      "attempt_id": "A1:1",
+      "result": {
+        "agent": "human",
+        "task": "A1",
+        "attempt": 1,
+        "completed_tick": 22636,
+        "duration_s": 22.672,
+        "success": true
+      },
+      "controller_status": {
+        "state": "completed",
+        "stage": "settle",
+        "reason": "Human command sequence complete; physical verification required",
+        "tick": 22636,
+        "held_parts": []
+      },
+      "held_parts": [],
+      "stage_events": [],
+      "components": []
+    },
+    {
+      "attempt_id": "A3:1",
+      "result": {
+        "agent": "robot",
+        "task": "A3",
+        "attempt": 1,
+        "completed_tick": 30175,
+        "duration_s": 15.05,
+        "success": true
+      },
+      "controller_status": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 30175,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.08982392031309316,
+        "placement_error_m": 0.0001360626310421122,
+        "placement_angle_rad": 7.21467876815687e-05,
+        "stable_ticks": 250
+      },
+      "held_parts": [],
+      "stage_events": [
+        {
+          "tick": 22650,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 22650,
+          "stage": "approach",
+          "reason": "direct; 1500 ticks"
+        },
+        {
+          "tick": 24150,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 24150,
+          "stage": "descend",
+          "reason": "direct; 600 ticks"
+        },
+        {
+          "tick": 24750,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 25500,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 25500,
+          "stage": "lift",
+          "reason": "direct; 751 ticks"
+        },
+        {
+          "tick": 26251,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 26251,
+          "stage": "transport",
+          "reason": "direct; 1424 ticks"
+        },
+        {
+          "tick": 27675,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 27675,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 28425,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 28925,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 28925,
+          "stage": "retreat",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 29675,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 29925,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ],
+      "components": []
+    },
+    {
+      "attempt_id": "A4:1",
+      "result": {
+        "agent": "robot",
+        "task": "A4",
+        "attempt": 1,
+        "completed_tick": 37927,
+        "duration_s": 15.504,
+        "success": true
+      },
+      "controller_status": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 37927,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.0890655123336358,
+        "placement_error_m": 0.0002509242081690494,
+        "placement_angle_rad": 0.00014753878179232566,
+        "stable_ticks": 250
+      },
+      "held_parts": [],
+      "stage_events": [
+        {
+          "tick": 30175,
+          "stage": "approach",
+          "reason": "Started physical transfer"
+        },
+        {
+          "tick": 30175,
+          "stage": "approach",
+          "reason": "direct; 1500 ticks"
+        },
+        {
+          "tick": 31675,
+          "stage": "descend",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 31675,
+          "stage": "descend",
+          "reason": "direct; 600 ticks"
+        },
+        {
+          "tick": 32275,
+          "stage": "close",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 33025,
+          "stage": "lift",
+          "reason": "Bilateral finger forces verified"
+        },
+        {
+          "tick": 33025,
+          "stage": "lift",
+          "reason": "direct; 751 ticks"
+        },
+        {
+          "tick": 33776,
+          "stage": "transport",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 33776,
+          "stage": "transport",
+          "reason": "direct; 1650 ticks"
+        },
+        {
+          "tick": 35426,
+          "stage": "lower",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 35426,
+          "stage": "lower",
+          "reason": "direct; 750 ticks"
+        },
+        {
+          "tick": 36176,
+          "stage": "open",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 36676,
+          "stage": "retreat",
+          "reason": "Finger forces released"
+        },
+        {
+          "tick": 36676,
+          "stage": "retreat",
+          "reason": "direct; 751 ticks"
+        },
+        {
+          "tick": 37427,
+          "stage": "settle",
+          "reason": "Trajectory endpoint verified"
+        },
+        {
+          "tick": 37677,
+          "stage": "completed",
+          "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+        }
+      ],
+      "components": []
+    }
+  ],
+  "task_events": [
+    {
+      "tick": 300,
+      "attempt_id": "A2:1",
+      "kind": "dispatch",
+      "detail": "robot"
+    },
+    {
+      "tick": 9528,
+      "attempt_id": "A2:1",
+      "kind": "execution_done",
+      "detail": "controller acknowledged"
+    },
+    {
+      "tick": 9778,
+      "attempt_id": "A2:1",
+      "kind": "verified_success",
+      "detail": "continuous physical postconditions"
+    },
+    {
+      "tick": 11300,
+      "attempt_id": "A1:1",
+      "kind": "dispatch",
+      "detail": "human"
+    },
+    {
+      "tick": 22386,
+      "attempt_id": "A1:1",
+      "kind": "execution_done",
+      "detail": "controller acknowledged"
+    },
+    {
+      "tick": 22636,
+      "attempt_id": "A1:1",
+      "kind": "verified_success",
+      "detail": "continuous physical postconditions"
+    },
+    {
+      "tick": 22650,
+      "attempt_id": "A3:1",
+      "kind": "dispatch",
+      "detail": "robot"
+    },
+    {
+      "tick": 29925,
+      "attempt_id": "A3:1",
+      "kind": "execution_done",
+      "detail": "controller acknowledged"
+    },
+    {
+      "tick": 30175,
+      "attempt_id": "A3:1",
+      "kind": "verified_success",
+      "detail": "continuous physical postconditions"
+    },
+    {
+      "tick": 30175,
+      "attempt_id": "A4:1",
+      "kind": "dispatch",
+      "detail": "robot"
+    },
+    {
+      "tick": 37677,
+      "attempt_id": "A4:1",
+      "kind": "execution_done",
+      "detail": "controller acknowledged"
+    },
+    {
+      "tick": 37927,
+      "attempt_id": "A4:1",
+      "kind": "verified_success",
+      "detail": "continuous physical postconditions"
+    }
+  ],
+  "workspace_events": [
+    {
+      "tick": 300,
+      "kind": "admission_changed",
+      "reason": "{\"A1:human\": \"workspace: robot park pose not verified\", \"A2:human\": \"workspace: robot park pose not verified\", \"A3:human\": \"workspace: robot park pose not verified\", \"A4:human\": \"workspace: robot park pose not verified\", \"A5:human\": \"workspace: robot park pose not verified\", \"A6:human\": \"workspace: robot park pose not verified\", \"A7:human\": \"workspace: robot park pose not verified\", \"A8:human\": \"workspace: robot park pose not verified\"}"
+    },
+    {
+      "tick": 325,
+      "kind": "admission_changed",
+      "reason": "{\"A1:human\": \"workspace: exclusive shared volume occupied by robot\", \"A1:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A2:human\": \"workspace: exclusive shared volume occupied by robot\", \"A2:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A3:human\": \"workspace: exclusive shared volume occupied by robot\", \"A3:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A4:human\": \"workspace: exclusive shared volume occupied by robot\", \"A4:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A5:human\": \"workspace: exclusive shared volume occupied by robot\", \"A5:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A6:human\": \"workspace: exclusive shared volume occupied by robot\", \"A6:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A7:human\": \"workspace: exclusive shared volume occupied by robot\", \"A7:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A8:human\": \"workspace: exclusive shared volume occupied by robot\", \"A8:robot\": \"workspace: exclusive shared volume occupied by robot\"}"
+    },
+    {
+      "tick": 9800,
+      "kind": "admission_changed",
+      "reason": "{\"A1:human\": \"workspace: robot park pose not verified\", \"A2:human\": \"workspace: robot park pose not verified\", \"A3:human\": \"workspace: robot park pose not verified\", \"A4:human\": \"workspace: robot park pose not verified\", \"A5:human\": \"workspace: robot park pose not verified\", \"A6:human\": \"workspace: robot park pose not verified\", \"A7:human\": \"workspace: robot park pose not verified\", \"A8:human\": \"workspace: robot park pose not verified\"}"
+    },
+    {
+      "tick": 9800,
+      "kind": "parking_started",
+      "reason": "robot clear pose required before human task"
+    },
+    {
+      "tick": 11296,
+      "kind": "parking_completed",
+      "reason": "Parking endpoint, rest, contact and separation verified"
+    },
+    {
+      "tick": 11300,
+      "kind": "admission_changed",
+      "reason": "{}"
+    },
+    {
+      "tick": 11325,
+      "kind": "admission_changed",
+      "reason": "{\"A1:human\": \"workspace: exclusive shared volume occupied by human\", \"A1:robot\": \"workspace: exclusive shared volume occupied by human\", \"A2:human\": \"workspace: exclusive shared volume occupied by human\", \"A2:robot\": \"workspace: exclusive shared volume occupied by human\", \"A3:human\": \"workspace: exclusive shared volume occupied by human\", \"A3:robot\": \"workspace: exclusive shared volume occupied by human\", \"A4:human\": \"workspace: exclusive shared volume occupied by human\", \"A4:robot\": \"workspace: exclusive shared volume occupied by human\", \"A5:human\": \"workspace: exclusive shared volume occupied by human\", \"A5:robot\": \"workspace: exclusive shared volume occupied by human\", \"A6:human\": \"workspace: exclusive shared volume occupied by human\", \"A6:robot\": \"workspace: exclusive shared volume occupied by human\", \"A7:human\": \"workspace: exclusive shared volume occupied by human\", \"A7:robot\": \"workspace: exclusive shared volume occupied by human\", \"A8:human\": \"workspace: exclusive shared volume occupied by human\", \"A8:robot\": \"workspace: exclusive shared volume occupied by human\"}"
+    },
+    {
+      "tick": 22650,
+      "kind": "admission_changed",
+      "reason": "{}"
+    },
+    {
+      "tick": 22675,
+      "kind": "admission_changed",
+      "reason": "{\"A1:human\": \"workspace: exclusive shared volume occupied by robot\", \"A1:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A2:human\": \"workspace: exclusive shared volume occupied by robot\", \"A2:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A3:human\": \"workspace: exclusive shared volume occupied by robot\", \"A3:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A4:human\": \"workspace: exclusive shared volume occupied by robot\", \"A4:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A5:human\": \"workspace: exclusive shared volume occupied by robot\", \"A5:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A6:human\": \"workspace: exclusive shared volume occupied by robot\", \"A6:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A7:human\": \"workspace: exclusive shared volume occupied by robot\", \"A7:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A8:human\": \"workspace: exclusive shared volume occupied by robot\", \"A8:robot\": \"workspace: exclusive shared volume occupied by robot\"}"
+    },
+    {
+      "tick": 30175,
+      "kind": "admission_changed",
+      "reason": "{\"A1:human\": \"workspace: robot park pose not verified\", \"A2:human\": \"workspace: robot park pose not verified\", \"A3:human\": \"workspace: robot park pose not verified\", \"A4:human\": \"workspace: robot park pose not verified\", \"A5:human\": \"workspace: robot park pose not verified\", \"A6:human\": \"workspace: robot park pose not verified\", \"A7:human\": \"workspace: robot park pose not verified\", \"A8:human\": \"workspace: robot park pose not verified\"}"
+    },
+    {
+      "tick": 30200,
+      "kind": "admission_changed",
+      "reason": "{\"A1:human\": \"workspace: exclusive shared volume occupied by robot\", \"A1:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A2:human\": \"workspace: exclusive shared volume occupied by robot\", \"A2:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A3:human\": \"workspace: exclusive shared volume occupied by robot\", \"A3:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A4:human\": \"workspace: exclusive shared volume occupied by robot\", \"A4:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A5:human\": \"workspace: exclusive shared volume occupied by robot\", \"A5:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A6:human\": \"workspace: exclusive shared volume occupied by robot\", \"A6:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A7:human\": \"workspace: exclusive shared volume occupied by robot\", \"A7:robot\": \"workspace: exclusive shared volume occupied by robot\", \"A8:human\": \"workspace: exclusive shared volume occupied by robot\", \"A8:robot\": \"workspace: exclusive shared volume occupied by robot\"}"
+    },
+    {
+      "tick": 37950,
+      "kind": "admission_changed",
+      "reason": "{\"A1:human\": \"workspace: robot park pose not verified\", \"A2:human\": \"workspace: robot park pose not verified\", \"A3:human\": \"workspace: robot park pose not verified\", \"A4:human\": \"workspace: robot park pose not verified\", \"A5:human\": \"workspace: robot park pose not verified\", \"A6:human\": \"workspace: robot park pose not verified\", \"A7:human\": \"workspace: robot park pose not verified\", \"A8:human\": \"workspace: robot park pose not verified\"}"
+    }
+  ],
+  "intrusion_events": [],
+  "safety_events": [],
+  "scenario_events": [],
+  "private_scenario_trace": [],
+  "final": {
+    "collaboration": {
+      "status": "ended",
+      "reason": "partial episode: no remaining validated feasible tasks",
+      "tasks": {
+        "A1": "succeeded",
+        "A2": "succeeded",
+        "A3": "succeeded",
+        "A4": "succeeded",
+        "A5": "pending",
+        "A6": "pending",
+        "A7": "pending",
+        "A8": "pending"
+      },
+      "active": {},
+      "leader": "robot",
+      "validated_capabilities": [
+        [
+          "A1",
+          "human"
+        ],
+        [
+          "A2",
+          "robot"
+        ],
+        [
+          "A3",
+          "human"
+        ],
+        [
+          "A3",
+          "robot"
+        ],
+        [
+          "A4",
+          "robot"
+        ],
+        [
+          "A4",
+          "human"
+        ]
+      ],
+      "layout_asset": "assembly_human_v1.xml",
+      "full_assembly_profile": false,
+      "overlap_ticks": 0,
+      "overlap_s": 0.0,
+      "workspace_guarded": true,
+      "worker_pacing": false,
+      "tail_overlap": false,
+      "staged_handover": false,
+      "executor_reservations": {},
+      "minimum_clearance_m": 0.23807399274969243,
+      "minimum_obstacle_clearance_m": null,
+      "intrusion": null,
+      "park_ticks": 1496,
+      "parking_active": false,
+      "workspace_events": 12,
+      "workspace_mask": {
+        "A1:human": "workspace: robot park pose not verified",
+        "A2:human": "workspace: robot park pose not verified",
+        "A3:human": "workspace: robot park pose not verified",
+        "A4:human": "workspace: robot park pose not verified",
+        "A5:human": "workspace: robot park pose not verified",
+        "A6:human": "workspace: robot park pose not verified",
+        "A7:human": "workspace: robot park pose not verified",
+        "A8:human": "workspace: robot park pose not verified"
+      },
+      "outcomes": [
+        {
+          "agent": "robot",
+          "task": "A2",
+          "attempt": 1,
+          "completed_tick": 9778,
+          "duration_s": 18.956,
+          "success": true
+        },
+        {
+          "agent": "human",
+          "task": "A1",
+          "attempt": 1,
+          "completed_tick": 22636,
+          "duration_s": 22.672,
+          "success": true
+        },
+        {
+          "agent": "robot",
+          "task": "A3",
+          "attempt": 1,
+          "completed_tick": 30175,
+          "duration_s": 15.05,
+          "success": true
+        },
+        {
+          "agent": "robot",
+          "task": "A4",
+          "attempt": 1,
+          "completed_tick": 37927,
+          "duration_s": 15.504,
+          "success": true
+        }
+      ],
+      "decision_count": 4,
+      "latest_decision": {
+        "selection": {
+          "tick": 30175,
+          "policy_id": "fixed_robot",
+          "previous_leader_id": "robot",
+          "leader_id": "robot",
+          "reason": "fixed_preferred_available"
+        },
+        "decision": {
+          "tick": 30175,
+          "policy_id": "ppo_surrogate",
+          "leader_id": "robot",
+          "selected_action_id": "A4:robot",
+          "evaluations": [
+            {
+              "candidate": {
+                "action_id": "A1:human",
+                "kind": "assign",
+                "task_id": "A1",
+                "executor_id": "human",
+                "feasible": false,
+                "rejection_reason": "task is succeeded"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A1:robot",
+                "kind": "assign",
+                "task_id": "A1",
+                "executor_id": "robot",
+                "feasible": false,
+                "rejection_reason": "task is succeeded"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A2:human",
+                "kind": "assign",
+                "task_id": "A2",
+                "executor_id": "human",
+                "feasible": false,
+                "rejection_reason": "task is succeeded"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A2:robot",
+                "kind": "assign",
+                "task_id": "A2",
+                "executor_id": "robot",
+                "feasible": false,
+                "rejection_reason": "task is succeeded"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A3:human",
+                "kind": "assign",
+                "task_id": "A3",
+                "executor_id": "human",
+                "feasible": false,
+                "rejection_reason": "task is succeeded"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A3:robot",
+                "kind": "assign",
+                "task_id": "A3",
+                "executor_id": "robot",
+                "feasible": false,
+                "rejection_reason": "task is succeeded"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A4:human",
+                "kind": "assign",
+                "task_id": "A4",
+                "executor_id": "human",
+                "feasible": false,
+                "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A4:robot",
+                "kind": "assign",
+                "task_id": "A4",
+                "executor_id": "robot",
+                "feasible": true,
+                "rejection_reason": null
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": 5.805543848753272
+            },
+            {
+              "candidate": {
+                "action_id": "A5:human",
+                "kind": "assign",
+                "task_id": "A5",
+                "executor_id": "human",
+                "feasible": false,
+                "rejection_reason": "physical capability not validated"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A5:robot",
+                "kind": "assign",
+                "task_id": "A5",
+                "executor_id": "robot",
+                "feasible": false,
+                "rejection_reason": "physical capability not validated"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A6:human",
+                "kind": "assign",
+                "task_id": "A6",
+                "executor_id": "human",
+                "feasible": false,
+                "rejection_reason": "physical capability not validated"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A6:robot",
+                "kind": "assign",
+                "task_id": "A6",
+                "executor_id": "robot",
+                "feasible": false,
+                "rejection_reason": "executor excluded by process rule"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A7:human",
+                "kind": "assign",
+                "task_id": "A7",
+                "executor_id": "human",
+                "feasible": false,
+                "rejection_reason": "physical capability not validated"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A7:robot",
+                "kind": "assign",
+                "task_id": "A7",
+                "executor_id": "robot",
+                "feasible": false,
+                "rejection_reason": "physical capability not validated"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A8:human",
+                "kind": "assign",
+                "task_id": "A8",
+                "executor_id": "human",
+                "feasible": false,
+                "rejection_reason": "physical capability not validated"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            },
+            {
+              "candidate": {
+                "action_id": "A8:robot",
+                "kind": "assign",
+                "task_id": "A8",
+                "executor_id": "robot",
+                "feasible": false,
+                "rejection_reason": "executor excluded by process rule"
+              },
+              "expected_loss": null,
+              "tail_loss": null,
+              "score": null
+            }
+          ],
+          "reason": "masked_ppo_greedy_actor;score=negative_logit;trained_on_synthetic_surrogate"
+        },
+        "proposals": [
+          {
+            "leader_id": "human",
+            "available": true,
+            "decision": {
+              "tick": 30175,
+              "policy_id": "synthetic_human_proposal",
+              "leader_id": "human",
+              "selected_action_id": "A4:robot",
+              "evaluations": [
+                {
+                  "candidate": {
+                    "action_id": "A1:human",
+                    "kind": "assign",
+                    "task_id": "A1",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A1:robot",
+                    "kind": "assign",
+                    "task_id": "A1",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A2:human",
+                    "kind": "assign",
+                    "task_id": "A2",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A2:robot",
+                    "kind": "assign",
+                    "task_id": "A2",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A3:human",
+                    "kind": "assign",
+                    "task_id": "A3",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A3:robot",
+                    "kind": "assign",
+                    "task_id": "A3",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A4:human",
+                    "kind": "assign",
+                    "task_id": "A4",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A4:robot",
+                    "kind": "assign",
+                    "task_id": "A4",
+                    "executor_id": "robot",
+                    "feasible": true,
+                    "rejection_reason": null
+                  },
+                  "expected_loss": 17.681498000844805,
+                  "tail_loss": null,
+                  "score": 17.681498000844805
+                },
+                {
+                  "candidate": {
+                    "action_id": "A5:human",
+                    "kind": "assign",
+                    "task_id": "A5",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A5:robot",
+                    "kind": "assign",
+                    "task_id": "A5",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A6:human",
+                    "kind": "assign",
+                    "task_id": "A6",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A6:robot",
+                    "kind": "assign",
+                    "task_id": "A6",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "executor excluded by process rule"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A7:human",
+                    "kind": "assign",
+                    "task_id": "A7",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A7:robot",
+                    "kind": "assign",
+                    "task_id": "A7",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A8:human",
+                    "kind": "assign",
+                    "task_id": "A8",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A8:robot",
+                    "kind": "assign",
+                    "task_id": "A8",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "executor excluded by process rule"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                }
+              ],
+              "reason": "minimum_human_preference_adjusted_loss"
+            },
+            "expected_loss": 17.681498000844805,
+            "tail_loss": 29.798484441148318,
+            "common_score": 23.73999122099656,
+            "switch_cost": 0.5,
+            "adjusted_score": 24.23999122099656,
+            "reason": "scored_dispatch"
+          },
+          {
+            "leader_id": "robot",
+            "available": true,
+            "decision": {
+              "tick": 30175,
+              "policy_id": "ppo_surrogate",
+              "leader_id": "robot",
+              "selected_action_id": "A4:robot",
+              "evaluations": [
+                {
+                  "candidate": {
+                    "action_id": "A1:human",
+                    "kind": "assign",
+                    "task_id": "A1",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A1:robot",
+                    "kind": "assign",
+                    "task_id": "A1",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A2:human",
+                    "kind": "assign",
+                    "task_id": "A2",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A2:robot",
+                    "kind": "assign",
+                    "task_id": "A2",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A3:human",
+                    "kind": "assign",
+                    "task_id": "A3",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A3:robot",
+                    "kind": "assign",
+                    "task_id": "A3",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "task is succeeded"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A4:human",
+                    "kind": "assign",
+                    "task_id": "A4",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A4:robot",
+                    "kind": "assign",
+                    "task_id": "A4",
+                    "executor_id": "robot",
+                    "feasible": true,
+                    "rejection_reason": null
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": 5.805543848753272
+                },
+                {
+                  "candidate": {
+                    "action_id": "A5:human",
+                    "kind": "assign",
+                    "task_id": "A5",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A5:robot",
+                    "kind": "assign",
+                    "task_id": "A5",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A6:human",
+                    "kind": "assign",
+                    "task_id": "A6",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A6:robot",
+                    "kind": "assign",
+                    "task_id": "A6",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "executor excluded by process rule"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A7:human",
+                    "kind": "assign",
+                    "task_id": "A7",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A7:robot",
+                    "kind": "assign",
+                    "task_id": "A7",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A8:human",
+                    "kind": "assign",
+                    "task_id": "A8",
+                    "executor_id": "human",
+                    "feasible": false,
+                    "rejection_reason": "physical capability not validated"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                },
+                {
+                  "candidate": {
+                    "action_id": "A8:robot",
+                    "kind": "assign",
+                    "task_id": "A8",
+                    "executor_id": "robot",
+                    "feasible": false,
+                    "rejection_reason": "executor excluded by process rule"
+                  },
+                  "expected_loss": null,
+                  "tail_loss": null,
+                  "score": null
+                }
+              ],
+              "reason": "masked_ppo_greedy_actor;score=negative_logit;trained_on_synthetic_surrogate"
+            },
+            "expected_loss": 17.681498000844805,
+            "tail_loss": 29.798484441148318,
+            "common_score": 23.73999122099656,
+            "switch_cost": 0.0,
+            "adjusted_score": 23.73999122099656,
+            "reason": "scored_dispatch"
+          }
+        ],
+        "common_evaluations": [
+          {
+            "candidate": {
+              "action_id": "A1:human",
+              "kind": "assign",
+              "task_id": "A1",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A1:robot",
+              "kind": "assign",
+              "task_id": "A1",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A2:human",
+              "kind": "assign",
+              "task_id": "A2",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A2:robot",
+              "kind": "assign",
+              "task_id": "A2",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A3:human",
+              "kind": "assign",
+              "task_id": "A3",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A3:robot",
+              "kind": "assign",
+              "task_id": "A3",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "task is succeeded"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A4:human",
+              "kind": "assign",
+              "task_id": "A4",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "runtime feasibility: workspace: robot park pose not verified"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A4:robot",
+              "kind": "assign",
+              "task_id": "A4",
+              "executor_id": "robot",
+              "feasible": true,
+              "rejection_reason": null
+            },
+            "expected_loss": 17.681498000844805,
+            "tail_loss": 29.798484441148318,
+            "score": 23.73999122099656
+          },
+          {
+            "candidate": {
+              "action_id": "A5:human",
+              "kind": "assign",
+              "task_id": "A5",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A5:robot",
+              "kind": "assign",
+              "task_id": "A5",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A6:human",
+              "kind": "assign",
+              "task_id": "A6",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A6:robot",
+              "kind": "assign",
+              "task_id": "A6",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "executor excluded by process rule"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A7:human",
+              "kind": "assign",
+              "task_id": "A7",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A7:robot",
+              "kind": "assign",
+              "task_id": "A7",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A8:human",
+              "kind": "assign",
+              "task_id": "A8",
+              "executor_id": "human",
+              "feasible": false,
+              "rejection_reason": "physical capability not validated"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          },
+          {
+            "candidate": {
+              "action_id": "A8:robot",
+              "kind": "assign",
+              "task_id": "A8",
+              "executor_id": "robot",
+              "feasible": false,
+              "rejection_reason": "executor excluded by process rule"
+            },
+            "expected_loss": null,
+            "tail_loss": null,
+            "score": null
+          }
+        ],
+        "disagreement": false,
+        "switched": false
+      },
+      "belief": {
+        "tick": 38427,
+        "model_id": "bayes-performance-v1",
+        "estimates": [
+          {
+            "agent_id": "human",
+            "task_id": "A1",
+            "duration_mean_s": 23.079896214366357,
+            "duration_sd_s": 9.01124568330829,
+            "failure_probability": 0.09090909090909091
+          },
+          {
+            "agent_id": "human",
+            "task_id": "A3",
+            "duration_mean_s": 15.569398134121812,
+            "duration_sd_s": 7.575854010949946,
+            "failure_probability": 0.1
+          },
+          {
+            "agent_id": "human",
+            "task_id": "A4",
+            "duration_mean_s": 17.793597867567787,
+            "duration_sd_s": 8.658118869657082,
+            "failure_probability": 0.1
+          },
+          {
+            "agent_id": "robot",
+            "task_id": "A2",
+            "duration_mean_s": 19.908455968857897,
+            "duration_sd_s": 7.77299803449871,
+            "failure_probability": 0.09090909090909091
+          },
+          {
+            "agent_id": "robot",
+            "task_id": "A3",
+            "duration_mean_s": 16.133691910824655,
+            "duration_sd_s": 6.299190439892366,
+            "failure_probability": 0.09090909090909091
+          },
+          {
+            "agent_id": "robot",
+            "task_id": "A4",
+            "duration_mean_s": 16.41248775309245,
+            "duration_sd_s": 6.4080426551200995,
+            "failure_probability": 0.09090909090909091
+          }
+        ]
+      },
+      "safety": {
+        "tick": 38427,
+        "human_robot_distance_m": 0.25,
+        "obstacle_distance_m": null,
+        "human_robot_pair": null,
+        "obstacle_pair": null,
+        "stopped": false,
+        "reason": "clear",
+        "clear_ticks": 0,
+        "speed_limit_factor": 1.0
+      },
+      "safety_events": 0,
+      "assembly_complete": false,
+      "reservations": {}
+    },
+    "tick": 38427,
+    "time_s": 76.854,
+    "physics_time_s": 76.854,
+    "qpos": [
+      -0.33088818391154834,
+      0.5479649312545105,
+      -0.2852671970361857,
+      -1.8517417356533372,
+      0.21187082375255056,
+      2.3702420999557527,
+      0.056204223214446486,
+      0.03999999996936848,
+      0.0400000000006014,
+      -1.2904586096330181e-08,
+      -0.1800003693503822,
+      0.9189931819020783,
+      1.0,
+      -2.1977515482796654e-08,
+      2.0386023976579998e-08,
+      5.317459967484097e-10,
+      0.01948398885355489,
+      0.04999845043084763,
+      0.9159957386354302,
+      0.9999999591221927,
+      8.240877945950405e-18,
+      -7.05684713159256e-20,
+      0.00028592938411019827,
+      -0.05191639313928209,
+      -0.17989308499761864,
+      0.9479876442708459,
+      0.9999999993543137,
+      -2.198433647779688e-08,
+      2.0389695850525884e-08,
+      -3.5935657472072066e-05,
+      0.05223531042694367,
+      -0.17991424334641892,
+      0.9479876400252983,
+      0.9999999972857784,
+      -2.198510610568436e-08,
+      2.0388866191648667e-08,
+      -7.367796906618219e-05,
+      0.2,
+      4.728728485321938e-16,
+      0.917495738635431,
+      1.0,
+      7.26205402434684e-18,
+      3.9042679038187034e-19,
+      2.495265495096305e-30,
+      0.26,
+      4.808839214517363e-16,
+      0.917495738635431,
+      1.0,
+      4.570605509578854e-18,
+      -9.588842529939973e-20,
+      5.123314534783035e-29,
+      0.2,
+      0.09,
+      0.917495738635431,
+      1.0,
+      6.1006074614153e-18,
+      -4.759179817576099e-19,
+      -3.64762879005249e-28,
+      0.26,
+      0.09,
+      0.917495738635431,
+      1.0,
+      8.40235022997955e-18,
+      3.16328508189133e-19,
+      8.664792390362213e-29
+    ],
+    "qvel": [
+      1.2954973334230978e-14,
+      -2.3793061230563807e-14,
+      -1.1654024158280088e-14,
+      2.989706928074125e-14,
+      -6.512624853558856e-15,
+      -1.0505056318807956e-13,
+      1.680545949109991e-15,
+      1.6331325845695672e-15,
+      1.5036231057882947e-15,
+      3.1167023433856254e-17,
+      5.95181834300562e-17,
+      -2.4420675838649022e-14,
+      -6.6540851067453975e-15,
+      3.4660963150406065e-15,
+      -2.9834076092803776e-19,
+      4.3714850041100725e-20,
+      6.674723728635743e-18,
+      2.5574230341599192e-14,
+      -1.0361526243807838e-15,
+      -2.825267675437904e-17,
+      4.14939344931522e-32,
+      1.3546437295859248e-11,
+      1.4604086024488924e-11,
+      1.730086641245372e-14,
+      -6.487773398666222e-15,
+      3.5471773924333127e-15,
+      3.7518687402094445e-19,
+      1.3546437669281068e-11,
+      1.460408726797154e-11,
+      -2.138410054784793e-14,
+      -6.672191188440848e-15,
+      3.2669491300251743e-15,
+      3.751846906059014e-19,
+      8.739436736690192e-20,
+      6.6652298746535934e-18,
+      -2.4417492735612146e-14,
+      -2.317745511955271e-16,
+      -1.9117913269274634e-16,
+      1.4130462772874008e-29,
+      3.326747828259461e-19,
+      3.489689462215522e-18,
+      -2.441382296924562e-14,
+      -1.1321484509753878e-15,
+      -4.1046178385107104e-18,
+      -2.300687880232589e-29,
+      2.963299885666374e-19,
+      4.92724958904458e-18,
+      -2.4411035603091363e-14,
+      -6.450980078057783e-16,
+      9.044861036539837e-17,
+      1.7695315857501994e-30,
+      -4.710572433833303e-19,
+      7.66622455664256e-18,
+      -2.441566153236047e-14,
+      -1.8991627557699122e-16,
+      -8.695505803860789e-17,
+      -4.304487083716385e-30
+    ],
+    "body_positions": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.48,
+        0.18,
+        0.9
+      ],
+      [
+        -0.48,
+        0.18,
+        0.9
+      ],
+      [
+        -0.48,
+        0.18,
+        1.233
+      ],
+      [
+        -0.48,
+        0.18,
+        1.233
+      ],
+      [
+        -0.324309401772765,
+        0.12651754583766167,
+        1.502733321487018
+      ],
+      [
+        -0.26794282876146536,
+        0.08260635248345803,
+        1.4614917581658784
+      ],
+      [
+        -0.013642965073457969,
+        -0.12133783581472841,
+        1.2424013718234959
+      ],
+      [
+        -0.013642965073457969,
+        -0.12133783581472841,
+        1.2424013718234959
+      ],
+      [
+        0.05197995450502724,
+        -0.17996916213358874,
+        1.2424016667076698
+      ],
+      [
+        0.05197957559179529,
+        -0.17997012438368096,
+        1.1354016667126676
+      ],
+      [
+        0.051979565396662264,
+        -0.21997064954165318,
+        1.0770020264343596
+      ],
+      [
+        0.05197917216949367,
+        -0.1399706495758848,
+        1.077001306996431
+      ],
+      [
+        0.0,
+        -0.18,
+        0.905
+      ],
+      [
+        0.02,
+        0.05,
+        0.905
+      ],
+      [
+        -0.24,
+        -0.18,
+        0.905
+      ],
+      [
+        -0.24,
+        0.03,
+        0.905
+      ],
+      [
+        0.255,
+        0.0,
+        0.905
+      ],
+      [
+        0.23,
+        -0.3,
+        0.905
+      ],
+      [
+        -1.2904586096330181e-08,
+        -0.1800003693503822,
+        0.9189931819020783
+      ],
+      [
+        0.01948398885355489,
+        0.04999845043084763,
+        0.9159957386354302
+      ],
+      [
+        -0.05191639313928209,
+        -0.17989308499761864,
+        0.9479876442708459
+      ],
+      [
+        0.05223531042694367,
+        -0.17991424334641892,
+        0.9479876400252983
+      ],
+      [
+        0.2,
+        4.728728485321938e-16,
+        0.917495738635431
+      ],
+      [
+        0.26,
+        4.808839214517363e-16,
+        0.917495738635431
+      ],
+      [
+        0.2,
+        0.09,
+        0.917495738635431
+      ],
+      [
+        0.26,
+        0.09,
+        0.917495738635431
+      ],
+      [
+        0.32,
+        -0.59,
+        0.0
+      ],
+      [
+        0.08,
+        -0.59,
+        1.35
+      ],
+      [
+        -0.22271482371372087,
+        -0.5553122258308432,
+        1.2522222222222223
+      ],
+      [
+        0.07999999999999996,
+        -0.59,
+        1.08
+      ]
+    ],
+    "contacts": 32,
+    "state_sha256": "c2db1545c21cf2e79ad0d55b9e6776abd98c8c05568f8e4477e27f1e7a3b242f"
+  },
+  "provenance": {
+    "python": "3.12.5",
+    "mujoco": "3.3.7",
+    "numpy": "2.5.5",
+    "source_sha256_at_start": {
+      "assets/workcells/assembly_handover_v1.xml": "dcf7db6e5ba9d4fc2c122a0d97474449b59b0a4955f32b708588cca051a3555f",
+      "assets/workcells/assembly_human_intrusion_v1.xml": "d469c9fe4f8f5d53b636d16e9c65126c3047f703cee0ae0fc594e1a3898d2cc7",
+      "assets/workcells/assembly_human_missing_cover_v1.xml": "9db55e2e8f0a4e9c10b73ff72ef908fa04cfa058bd28c44d4578fab1bf5c73d5",
+      "assets/workcells/assembly_human_v1.xml": "405744c149aa48a3a225d371b146dd415caadbe7b64d2d0504b36e8e7aff5fe6",
+      "assets/workcells/assembly_human_v2.xml": "65ff0231bf2ff71b2bfbf5103a4a286cda350f1a527d40b3048cfe70c53a3ebf",
+      "assets/workcells/assembly_missing_cover_v1.xml": "6b73f8572506144be491ccf7e7942fe8d2dbf288c20e5a84c9e88b2b5cc687c6",
+      "assets/workcells/assembly_obstacle_v1.xml": "b88c94cd1cae9cfc46b0d36dab8add08b02c01553f135c0691775f26c32ddae8",
+      "assets/workcells/assembly_v1.xml": "d4c5e140845493cb1ecbcb62f2bf800a9616812bad0ef0b4324419527e07afdd",
+      "assets/workcells/assembly_v2.xml": "0262b901cdb31e639cbf7098a7aadaf819c24ec3bfb7bd0896d1e03b2fe0ca5f",
+      "src/hrc_studio/__init__.py": "c38511c171c97445b963648deafb891eee2ca8fc5f2ffe044ecd68ceb3f6a7c2",
+      "src/hrc_studio/__main__.py": "7c553ad38c59c5c872b956fb383fbae28a49fc39c16f8d284217fa55d519d96b",
+      "src/hrc_studio/cli.py": "b617fbf834cee17a77b637f386fa8fa81712fafd8e8ca312e86f6def16b0312d",
+      "src/hrc_studio/collaboration.py": "9d6f778ac32121eb04e5e2242431da870ce547e71d93ea2237c562448f88f47c",
+      "src/hrc_studio/config.py": "34697cc611f81fe5b5c0444128b624dae14d0b9dc95d662654b25472ed7b32a1",
+      "src/hrc_studio/core/__init__.py": "592536205325635ce7ff9d5ac48f852a879fd2547f32cd5859c100fe2b6700c5",
+      "src/hrc_studio/core/clock.py": "419e3a59e8158321cc719f1b2f05ccbb09e151b1c4541dcaa0858cdde3b3f760",
+      "src/hrc_studio/core/codec.py": "b9647f9a7315eab7c8a492744d8f7385747fd116ba54a91323869e73bbe9787c",
+      "src/hrc_studio/core/contracts.py": "a95c4ea20788b880681a0223ed7c6fa30c85191364abc5a4397bdc121b4875a3",
+      "src/hrc_studio/core/events.py": "dcafe5b3b324114b4ccfce34601f8ace163686458827f6c84e59906001d17ebc",
+      "src/hrc_studio/core/observation_gate.py": "13a2ece160a41ae4b9738f11000614435f8ba487483b371f23a37486ee740abb",
+      "src/hrc_studio/core/rng.py": "4ddf98df54f90534104c32a646656f85bc84b74306e2b02737a000c8cb8afbe5",
+      "src/hrc_studio/decision/__init__.py": "3bf9af0c1bc307579a69b070e023fc6b420830894df58067b497b7d13bd72026",
+      "src/hrc_studio/decision/authority.py": "d3b7a1d711578d6675dbdba980771286e2180afe8df10a4286d125656fcda533",
+      "src/hrc_studio/decision/baselines.py": "9bc274a639ce1dcf16d9403a4407f8469628189f2c80347c952cce97fc397415",
+      "src/hrc_studio/decision/lookahead.py": "0153db65b278e09745b9b05b9611bbfe25167976a86b35bfe12efa77209b8baa",
+      "src/hrc_studio/decision/risk.py": "f2e4978de2fb4de2383b712f2bebc80287882495838945443ceb7713dde7dfc4",
+      "src/hrc_studio/experiments/__init__.py": "11e0e7766205ed27b45d7c2bdd34216c61352b0410bc847774f5ed27fbc22247",
+      "src/hrc_studio/experiments/analysis.py": "41f008c63dc101581a4914b68544a5ac357146d34979d83bcb7e5b2f8f213f7a",
+      "src/hrc_studio/experiments/export.py": "856ea841a19432f824c1556e1750383fb56e359a74c0609e4904843cfdc88059",
+      "src/hrc_studio/experiments/matched.py": "bf9f7ca70a941460254b18a9b1ee6e067ab2d2f14108977d1355290e5bc09db7",
+      "src/hrc_studio/human/__init__.py": "a401e46a2c862d1eae782743940c6a276d8e4eb8853ff1ae0bf55266671af61d",
+      "src/hrc_studio/human/behaviour.py": "160359d17f07224c23c09cbf0737951992fe28ab28d9b51575b33458281c2c09",
+      "src/hrc_studio/human/calibration.py": "bda65a7588b3dbaf5e3d74146477977c84494f34956d7475c72538ecd00ae9d1",
+      "src/hrc_studio/human/execution.py": "957513f09af461bc8f9485b2870959b9ae4a4f8121264bfc76fc4b51c971e17c",
+      "src/hrc_studio/human/inspection.py": "97646aa6b1a8db0d4c3fea190b115552c507f728815a1c104b8e32ab2577b232",
+      "src/hrc_studio/human/motion.py": "ad049cebf5b79717014408eb6b8a3aa09d51b200619a42126a2eb4677f0eb57e",
+      "src/hrc_studio/human/physical_behaviour.py": "b60e4cb7b7dcfa5e5f2f4c28c6867ddfca6064008b71bc0b62e4c0faae6b93cb",
+      "src/hrc_studio/learning/__init__.py": "874baa66a51b45726f34bf49200c40cb8cc868733ee5dafc0cdbed03105d7399",
+      "src/hrc_studio/learning/dataset.py": "57e0961c43a94a22aa01910a2416db2054c44deb3e421f1c28bcab161de7b93d",
+      "src/hrc_studio/learning/evaluation.py": "994caaea2446820a57b7bb639ef56877fbe26c29b9bb7ae969aa23cacfaeabe6",
+      "src/hrc_studio/learning/rl_env.py": "d367358d00b289ed98182662414c50a0cb1bbda0622ce947da55a05b654829e1",
+      "src/hrc_studio/learning/rl_policy.py": "54127ad6049bc6b57d6751c41845b6fd77ffa84f2eb30c603af8dca96d725b1e",
+      "src/hrc_studio/learning/rl_train.py": "ba5d6406b4426b21e8cc6626de3383204121e9a89efea640143cc4d9b7527c38",
+      "src/hrc_studio/learning/timing_regression.py": "cfdf959bba554360a6bd956b060aa7c674128f3d5702e854f037ca894fd91165",
+      "src/hrc_studio/learning/transfer.py": "55edecdba444272cce59d0b919a18aaf4799a825a42f3e853e8ea2ce89ca0ac8",
+      "src/hrc_studio/observation/__init__.py": "6d959991a1120ceef1e0d5b6fe987289d528b0941d86aa99bf49ec2b7d75eaaf",
+      "src/hrc_studio/observation/performance.py": "f11a059204b70cd8cb6cbeda1245b59a6609beda939a1045641e9d50c9aa90dc",
+      "src/hrc_studio/physics/__init__.py": "ad2c02be37ef253285b41c988c0aee8288b76b2643340df5c667ec50afcfa0f0",
+      "src/hrc_studio/physics/mujoco_backend.py": "87d4048ae5820177e739156c3d2fec3552f68331e991a4de8bc2db5eee009b6e",
+      "src/hrc_studio/registry.py": "0df70ac116d3e611028bb2d2f3f7adf505146e11e2529ad8f11c762447cf646a",
+      "src/hrc_studio/robot/__init__.py": "b78552b6bddf547f846642be74a632fe67d8c5da0b0d8af614b1de6219fc9830",
+      "src/hrc_studio/robot/execution.py": "d8bd34feba29be2b69dfcbf5dd58f899337f331a3a5d9b4438946e81fa71ef57",
+      "src/hrc_studio/robot/ik.py": "75e2e8b029c0f5687cd1a61454426d22f64c3502e3ede1746d86679c82323ee6",
+      "src/hrc_studio/robot/manipulation.py": "a5afcd182269899096ab503ddf9c5e04d0281bdf20b57c223a989ad915a913ea",
+      "src/hrc_studio/robot/motion.py": "e6cfbecfa9c42b8b5152a06cd94be12341cddd6dac8fc66f3556c36a4bfad4d1",
+      "src/hrc_studio/robot/panda.py": "7873f2871f2dce30b58cd9853b704c7a70f2df21dae5b8f1b91c97cbeb6816a9",
+      "src/hrc_studio/robot/parking.py": "ccc8467dea83df38d3f2b3e6e9ef1b59ccc4861a915c2824212239c669b7babc",
+      "src/hrc_studio/session.py": "e458bf90a66c1cf88822da4696d620ed41241c141d76061568808380c73dcce6",
+      "src/hrc_studio/task/__init__.py": "ed631474c8ebface21eb979fa4f7e0ac9648c47b485062ad2ab7bedb42ebaaf0",
+      "src/hrc_studio/task/coordinator.py": "f809eefc55b3b0bf08bdfdc9a30997f144fd2c4a4ff852c8fa50082ef5222a73",
+      "src/hrc_studio/task/graph.py": "315d01b0c7271fd3e4ca04253fe310d92a0ddfa4b4caefdb9a9233245c8ab5d0",
+      "src/hrc_studio/task/handover.py": "7dca9eb7eaf56ef2d28824375aa7438c4ef88d60fc13496e99b1f08275464a24",
+      "src/hrc_studio/task/intrusion.py": "b3a6937118907597aff2d0b4701a7df3542bcf89a955f724a863cda91423c510",
+      "src/hrc_studio/task/overlap.py": "a0bbd1a264a040fdd8568b6f5ffce0100cdcf4f2085285f98e9e94c6baf5dcb6",
+      "src/hrc_studio/task/safety.py": "8f6c7c32678b69f5195357078330f6ded6110c1897f3d6a4355c1a34845a4dfb",
+      "src/hrc_studio/task/scenarios.py": "c0896066ebe6774c2973c8145f02193e734e58216a62796f742be951b7124a32",
+      "src/hrc_studio/task/verification.py": "7addeb0d01c8c7401365e997b5124b7b02fc080560c9acba3818f0ff2580e55c",
+      "src/hrc_studio/task/workspace.py": "0025c418cc67b084c863a731021ed2f1b0e93cbf0b30ec0566b6c56b2e3eee2b",
+      "src/hrc_studio/ui/__init__.py": "2a7e3aac88b574f1670f7331be17352a625d765629dae5b5567f5d28d1cbf149",
+      "src/hrc_studio/ui/editor.py": "b79d142a77c5e4e33d5adac0e05b9caf2cdda796f4805573cd2c07a96bf1f3fa",
+      "src/hrc_studio/ui/viewport.py": "666764f6cd63b0c3e0d3161d3762633c9511cce67dbfeff11f3b20dc8d995965",
+      "src/hrc_studio/ui/window.py": "66a719896c03541834400115fbc22fc3e74c6c97fbf96c96a98780dbc8f793b8"
+    },
+    "source_unchanged": true,
+    "changed_paths": [],
+    "wall_s": 111.15106929995818
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "scope": "Private Windows developer kit; source and pinned offline wheels; fresh extracted archive and venv on the existing development machine only",
+  "archive": "release/HRC-Studio-private-20261221.zip",
+  "archive_bytes": 108163652,
+  "archive_sha256": "beb79a646a84a72a0ba2cab722844f93441c12fa83ee33095ad12fbce10f7fb4",
+  "package_manifest_sha256": "d54a318882e60f29923911844096c9b4762780d5fb1a4685c74b5fe93ed77bf1",
+  "manifest_entries": 388,
+  "manifest_payload_bytes": 140522296,
+  "included_locked_wheels": 22,
+  "stage_hash_verification_passed": true,
+  "archive_crc_verification_passed": true,
+  "fresh_extracted_copy": "release/same-machine-offline-smoke-20261221/HRC-Studio-private-20261221",
+  "install_command": "cmd /d /c Install-Offline.cmd",
+  "install_exit_code": 0,
+  "pip_flags": "--isolated --disable-pip-version-check install --no-index --find-links wheelhouse --no-deps",
+  "editable_install_build_isolation_disabled": true,
+  "pip_check": "No broken requirements found.",
+  "runtime": {
+    "python": "3.12.5",
+    "numpy": "2.5.5",
+    "mujoco": "3.3.7",
+    "pyside6": "6.8.3",
+    "gymnasium": "1.0.0",
+    "editable_source_in_extracted_copy": true
+  },
+  "provenance": {
+    "panda_model_files_verified": 80,
+    "timing_csv_files_verified": 8,
+    "collaborative_rows": 906,
+    "negative_tempo_proxies": 3
+  },
+  "foundation_native_smoke": {
+    "ticks": 1000,
+    "time_s": 1.0,
+    "contacts": 4,
+    "state_sha256": "7fd8b4bef5e91692e67fb5cdbfddacb33b937277220211e829594e1235394d09",
+    "valid_config_sha256": "b68830f22c02efab4403c4a93cd6fc1da25b3cb1dfab2ab23e13ad8740590008"
+  },
+  "extracted_kit_targeted_tests": {
+    "command": "python -m pytest -q tests/test_config.py tests/test_gym_adapter.py tests/test_rl_ppo.py",
+    "passed": 17,
+    "wall_seconds": 1.17
+  },
+  "live_source_packager_tests": {
+    "command": "python -m pytest -q tests/test_offline_release.py",
+    "passed": 13,
+    "wall_seconds": 0.27,
+    "note": "Tests added outside the frozen kit snapshot."
+  },
+  "existing_venv_reinstall_attempt": {
+    "exit_code": 1,
+    "pyvenv_cfg_hash_unchanged": true
+  },
+  "same_machine_offline_smoke_passed": true,
+  "clean_independent_machine_install_verified": false,
+  "native_gui_on_independent_machine_verified": false,
+  "eight_hour_endurance_verified": false,
+  "full_license_and_security_audit_completed": false,
+  "standalone_executable": false,
+  "11C_status": "partial"
+}

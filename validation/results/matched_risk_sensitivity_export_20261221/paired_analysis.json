@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "unit": "matched simulation seed, not human subject",
+  "contrast": "B minus A",
+  "time_rule": "Only pairs with both supported scopes complete; no imputation. Technical/missing pairs counted separately.",
+  "bootstrap": {
+    "seed": 20261221,
+    "draws": 2000,
+    "method": "paired seed resampling percentile, descriptive only"
+  },
+  "comparisons": [
+    {
+      "a": "mean_high_penalty",
+      "b": "risk_high_penalty",
+      "planned_pairs": 2,
+      "executed_pairs": 2,
+      "both_scope_complete_pairs": 2,
+      "pairs": [
+        {
+          "seed": 42,
+          "a_status": "executed",
+          "b_status": "executed",
+          "scope_completion_delta": 0,
+          "completion_time_delta_s": 0.0
+        },
+        {
+          "seed": 43,
+          "a_status": "executed",
+          "b_status": "executed",
+          "scope_completion_delta": 0,
+          "completion_time_delta_s": 0.0
+        }
+      ],
+      "scope_completion_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "completion_time_delta_s": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "protective_stop_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "authority_transfer_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "a": "mean_high_penalty",
+      "b": "risk_low_penalty",
+      "planned_pairs": 2,
+      "executed_pairs": 2,
+      "both_scope_complete_pairs": 2,
+      "pairs": [
+        {
+          "seed": 42,
+          "a_status": "executed",
+          "b_status": "executed",
+          "scope_completion_delta": 0,
+          "completion_time_delta_s": 0.0
+        },
+        {
+          "seed": 43,
+          "a_status": "executed",
+          "b_status": "executed",
+          "scope_completion_delta": 0,
+          "completion_time_delta_s": 0.0
+        }
+      ],
+      "scope_completion_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "completion_time_delta_s": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "protective_stop_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "authority_transfer_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "a": "risk_high_penalty",
+      "b": "risk_low_penalty",
+      "planned_pairs": 2,
+      "executed_pairs": 2,
+      "both_scope_complete_pairs": 2,
+      "pairs": [
+        {
+          "seed": 42,
+          "a_status": "executed",
+          "b_status": "executed",
+          "scope_completion_delta": 0,
+          "completion_time_delta_s": 0.0
+        },
+        {
+          "seed": 43,
+          "a_status": "executed",
+          "b_status": "executed",
+          "scope_completion_delta": 0,
+          "completion_time_delta_s": 0.0
+        }
+      ],
+      "scope_completion_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "completion_time_delta_s": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "protective_stop_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "authority_transfer_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}

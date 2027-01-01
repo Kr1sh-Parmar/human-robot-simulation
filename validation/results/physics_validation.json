@@ -1,0 +1,119 @@
+{
+  "mujoco_version": "3.3.7",
+  "integrator": "Euler",
+  "solver": "Newton",
+  "solver_tolerance": 1e-12,
+  "solver_iterations": 100,
+  "mass_kg": 0.1,
+  "gravity_m_s2": 9.81,
+  "kinetic_friction": 0.3,
+  "free_fall_reference": {
+    "displacement_m": 0.3065625,
+    "speed_m_s": 2.4525
+  },
+  "sliding_reference": {
+    "deceleration_m_s2": 2.943,
+    "stop_travel_m": 0.16989466530750935
+  },
+  "support_force_reference_n": 0.9810000000000001,
+  "dt_results": {
+    "0.002": {
+      "P02": {
+        "displacement_m": 0.3090149999999997,
+        "speed_m_s": 2.452500000000003,
+        "displacement_rel_error": 0.007999999999998992,
+        "speed_rel_error": 1.0864567825077984e-15,
+        "contacts": 0
+      },
+      "P03": {
+        "fit_deceleration_m_s2": 2.942167800740262,
+        "fit_rel_error": 0.0002827724294046846,
+        "fit_intercept_m_s": 1.0000485078673325,
+        "velocity_rms_error_m_s": 0.010641710712933959,
+        "travel_m": 0.1689899114901671,
+        "final_speed_m_s": 1.0030203203075412e-15,
+        "sample_count": 106
+      },
+      "P04": {
+        "mean_height_m": 0.0498922445797838,
+        "height_error_m": 0.00010775542021620316,
+        "max_linear_speed_m_s": 8.884851735528552e-16,
+        "max_angular_speed_rad_s": 0.0,
+        "max_penetration_m": 0.00010775542021620316,
+        "mean_support_force_n": 0.9809999999999987,
+        "support_force_rel_error": 1.471243559645977e-15,
+        "min_contacts": 4
+      }
+    },
+    "0.001": {
+      "P02": {
+        "displacement_m": 0.30778874999999994,
+        "speed_m_s": 2.4525000000000032,
+        "displacement_rel_error": 0.003999999999999768,
+        "speed_rel_error": 1.2675329129257648e-15,
+        "contacts": 0
+      },
+      "P03": {
+        "fit_deceleration_m_s2": 2.937489979584011,
+        "fit_rel_error": 0.0018722461488239978,
+        "fit_intercept_m_s": 0.9990935550924249,
+        "velocity_rms_error_m_s": 0.00738268875117903,
+        "travel_m": 0.1694946234936275,
+        "final_speed_m_s": 6.140521305370606e-15,
+        "sample_count": 211
+      },
+      "P04": {
+        "mean_height_m": 0.049892244579783765,
+        "height_error_m": 0.00010775542021623785,
+        "max_linear_speed_m_s": 1.7289180259894154e-15,
+        "max_angular_speed_rad_s": 0.0,
+        "max_penetration_m": 0.00010775542021623785,
+        "mean_support_force_n": 0.9810000000000013,
+        "support_force_rel_error": 1.244898396623519e-15,
+        "min_contacts": 4
+      }
+    },
+    "0.0005": {
+      "P02": {
+        "displacement_m": 0.30717562499999973,
+        "speed_m_s": 2.452499999999986,
+        "displacement_rel_error": 0.001999999999999069,
+        "speed_rel_error": 5.794436173374925e-15,
+        "contacts": 0
+      },
+      "P03": {
+        "fit_deceleration_m_s2": 2.9459957220908297,
+        "fit_rel_error": 0.001017914403951633,
+        "fit_intercept_m_s": 1.0005604232401848,
+        "velocity_rms_error_m_s": 0.002572340724475774,
+        "travel_m": 0.16975832789872522,
+        "final_speed_m_s": 1.367539032170247e-14,
+        "sample_count": 421
+      },
+      "P04": {
+        "mean_height_m": 0.049892244579783696,
+        "height_error_m": 0.00010775542021630724,
+        "max_linear_speed_m_s": 3.4270680036597485e-15,
+        "max_angular_speed_rad_s": 0.0,
+        "max_penetration_m": 0.00010775542021630724,
+        "mean_support_force_n": 0.9809999999999985,
+        "support_force_rel_error": 1.584416141157206e-15,
+        "min_contacts": 4
+      }
+    }
+  },
+  "P06_obstacle": {
+    "collision_detected": true,
+    "max_x_m": 0.1817412101369719,
+    "max_speed_m_s": 1.0,
+    "final_x_m": 0.14372386886504726
+  },
+  "P06_support_removal": {
+    "pre_height_m": 0.3696328181575399,
+    "initial_support_force_n": 0.9810000000000009,
+    "floor_contact": true,
+    "post_height_m": 0.04963281815753986,
+    "sphere_displacement_x_m": -0.002765373603587416,
+    "platform_final_x_m": 0.8
+  }
+}

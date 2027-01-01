@@ -1,0 +1,107 @@
+{
+  "scope": "native component; stationary agents, no task dispatched",
+  "asset": "assets\\workcells\\assembly_human_intrusion_v1.xml",
+  "asset_sha256": "d469c9fe4f8f5d53b636d16e9c65126c3047f703cee0ae0fc594e1a3898d2cc7",
+  "mujoco_version": "3.3.7",
+  "dt_ns": 2000000,
+  "final_tick": 1530,
+  "min_monitored_obstacle_distance_m": 0.09000000000000002,
+  "max_commanded_speed_mps": 0.2500000000001945,
+  "obstacle_contact_samples": 0,
+  "motion_permitted_at_end": true,
+  "stage_events": [
+    {
+      "tick": 450,
+      "stage": "approach",
+      "position_m": [
+        0.32,
+        -1.0995000000000001,
+        1.17
+      ],
+      "reason": "scripted native obstacle pose"
+    },
+    {
+      "tick": 950,
+      "stage": "hold",
+      "position_m": [
+        0.32,
+        -0.85,
+        1.17
+      ],
+      "reason": "scripted native obstacle pose"
+    },
+    {
+      "tick": 1000,
+      "stage": "retreat",
+      "position_m": [
+        0.32,
+        -0.8504999999999999,
+        1.17
+      ],
+      "reason": "scripted native obstacle pose"
+    },
+    {
+      "tick": 1500,
+      "stage": "complete",
+      "position_m": [
+        0.32,
+        -1.1,
+        1.17
+      ],
+      "reason": "scripted native obstacle pose"
+    }
+  ],
+  "safety_events": [
+    {
+      "tick": 730,
+      "kind": "speed_reduced",
+      "reason": "slow_proximity",
+      "human_robot_distance_m": 0.25,
+      "obstacle_distance_m": 0.19950000000000007,
+      "speed_limit_factor": 0.5
+    },
+    {
+      "tick": 930,
+      "kind": "protective_stop",
+      "reason": "obstacle_proximity",
+      "human_robot_distance_m": 0.25,
+      "obstacle_distance_m": 0.09950000000000009,
+      "speed_limit_factor": 0.0
+    },
+    {
+      "tick": 1019,
+      "kind": "stop_reason_changed",
+      "reason": "clearance_below_resume_threshold",
+      "human_robot_distance_m": 0.25,
+      "obstacle_distance_m": 0.10000000000000003,
+      "speed_limit_factor": 0.0
+    },
+    {
+      "tick": 1083,
+      "kind": "resume",
+      "reason": "slow_proximity",
+      "human_robot_distance_m": 0.25,
+      "obstacle_distance_m": 0.1315,
+      "speed_limit_factor": 0.5
+    },
+    {
+      "tick": 1219,
+      "kind": "speed_restored",
+      "reason": "clear",
+      "human_robot_distance_m": 0.25,
+      "obstacle_distance_m": 0.20000000000000012,
+      "speed_limit_factor": 1.0
+    }
+  ],
+  "final_status": {
+    "tick": 1530,
+    "stage": "complete",
+    "position_m": [
+      0.32,
+      -1.1,
+      1.17
+    ],
+    "reason": "scripted native obstacle pose"
+  },
+  "wall_seconds": 3.4241851000115275
+}

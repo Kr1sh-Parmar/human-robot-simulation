@@ -1,0 +1,105 @@
+{
+  "state": "completed",
+  "reason": "Staged human-to-robot transfer complete; independent task ledger verification still required",
+  "start_tick": 11457,
+  "end_tick": 30140,
+  "wall_s": 81.18884760001674,
+  "dt_ns": 2000000,
+  "min_distance_m": 0.14549630158255725,
+  "events": [
+    {
+      "tick": 11457,
+      "phase": "donor",
+      "custody": "source_reserved",
+      "reason": "donor started; recipient stationary and open"
+    },
+    {
+      "tick": 14817,
+      "phase": "donor",
+      "custody": "human_grasp",
+      "reason": "measured child custody transition"
+    },
+    {
+      "tick": 18162,
+      "phase": "donor",
+      "custody": "released_unverified",
+      "reason": "measured child custody transition"
+    },
+    {
+      "tick": 20412,
+      "phase": "support_dwell",
+      "custody": "released_unverified",
+      "reason": "Donor release and park; start independent support dwell"
+    },
+    {
+      "tick": 20662,
+      "phase": "support_dwell",
+      "custody": "support_verified",
+      "reason": "Independent consecutive support dwell proved; donor parked"
+    },
+    {
+      "tick": 20662,
+      "phase": "recipient",
+      "custody": "support_verified",
+      "reason": "Recipient authorized only after verified donor release"
+    },
+    {
+      "tick": 23874,
+      "phase": "recipient",
+      "custody": "robot_grasp",
+      "reason": "measured child custody transition"
+    },
+    {
+      "tick": 29140,
+      "phase": "recipient",
+      "custody": "released_unverified",
+      "reason": "measured child custody transition"
+    },
+    {
+      "tick": 30140,
+      "phase": "recipient",
+      "custody": "destination_verified",
+      "reason": "Staged human-to-robot transfer complete; independent task ledger verification still required"
+    }
+  ],
+  "robot_result": {
+    "state": "completed",
+    "stage": "settle",
+    "tick": 30140,
+    "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+    "left_normal_n": 0.0,
+    "right_normal_n": 0.0,
+    "max_lift_m": 0.08887981653747301,
+    "placement_error_m": 0.00015489738775545148,
+    "placement_angle_rad": 5.4379084214222735e-05,
+    "stable_ticks": 250
+  },
+  "final_base": {
+    "passed": true,
+    "reasons": []
+  },
+  "final_left": {
+    "passed": true,
+    "reasons": []
+  },
+  "safety_events": [
+    {
+      "tick": 21698,
+      "kind": "speed_reduced",
+      "reason": "slow_proximity",
+      "human_robot_distance_m": 0.19969073884900518,
+      "obstacle_distance_m": null,
+      "speed_limit_factor": 0.5
+    },
+    {
+      "tick": 27200,
+      "kind": "speed_restored",
+      "reason": "clear",
+      "human_robot_distance_m": 0.20007915971398352,
+      "obstacle_distance_m": null,
+      "speed_limit_factor": 1.0
+    }
+  ],
+  "custody": "destination_verified",
+  "reserved": true
+}

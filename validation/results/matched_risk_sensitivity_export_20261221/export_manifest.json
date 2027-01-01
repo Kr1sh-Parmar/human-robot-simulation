@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_manifest_sha256": "92871764a6756f99b6db8a589a4f2ca4597191fe0d0a09faefe728fcb481e84d",
+  "source_trials": {
+    "mean_high_penalty--42": "a4e853d0ed82314bbdab8371d67cafe8fb13e11d68454182ae3ee924fd6a1bc6",
+    "risk_high_penalty--42": "76175afef3dc6b1be2f70b108570ef1155bac11253b195fa0317bc0f7ac3b873",
+    "risk_low_penalty--42": "e1f3e4d2c3386f3092103be2833ae1f7b98b9862b112f2d59897885cc80de8a2",
+    "mean_high_penalty--43": "9682ef81a7b9fbad7845b8f20630968e3e5fa7c8e9fab98dfde501580d16a1eb",
+    "risk_high_penalty--43": "7d84de2de2dc35309957f38a1fa939c7a295dcff0cc8cd33582d16b686753bca",
+    "risk_low_penalty--43": "3543816020671773abb34ac2c1ab4193abfdae0d8e7d94552d67ef07ae48b60a"
+  },
+  "row_counts": {
+    "trials": 6,
+    "outcomes": 30,
+    "decisions": 30,
+    "evaluations": 1920,
+    "events": 174,
+    "proposals": 60,
+    "offline_physical_trajectory": 258
+  },
+  "private_exported": false,
+  "offline_trajectory_boundary": "Physical truth for offline verification; not permitted policy observations.",
+  "units": {
+    "seed": "uint64",
+    "tick": "physics tick",
+    "duration_s": "second",
+    "minimum_clearance_m": "metre"
+  },
+  "files": {
+    "decisions.csv": "911ea82d2dc4e24926fa4f7398083c1b553f8792b1f6cb155258803de632eae1",
+    "evaluations.csv": "f22a1000526fd9ddcc5461a5516beaba5fd9e43268304fa5f9d79b44849458c0",
+    "events.csv": "517db718e58429e5f614dfb6862b3a40ad68cf7b71c1f3ff6817627cb220082b",
+    "offline_physical_trajectory.csv": "ec52e70c658cd3a15443ea7577a780ebfbd6fa4d114fdc289641f4a8261115d6",
+    "outcomes.csv": "974bbe7b6c04d844ef5c910d2307223e258aca2ae2220c9b58e11f80a1b9f3ed",
+    "paired_analysis.json": "4b41b92983c412268c8084867a84b4c3e1964bc3a8635418224424456ed33a88",
+    "proposals.csv": "2fd19b6cd4c8929c659a961e033f990a44bb5365f44f4caa6e9fd0425bc944a6",
+    "trials.csv": "4655d9b9be3fb89a911eb38a6f222a99e33fa6893fb9606211f5740485927ec6"
+  }
+}

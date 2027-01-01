@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "name": "Native close failure and human absence, noisy observations",
+  "seed": 42,
+  "physics": {
+    "backend": "mujoco",
+    "timestep_ns": 2000000,
+    "max_steps": 90000
+  },
+  "scene": {
+    "id": "assembly_collaboration_demo",
+    "parameters": {
+      "workspace_guarded": true,
+      "parallel": false,
+      "human_absences": [
+        [
+          0,
+          15000
+        ]
+      ],
+      "robot_grasp_fault": {
+        "tasks": [
+          "A2"
+        ],
+        "attempts": [
+          1
+        ],
+        "probability": 1.0
+      },
+      "sensor_delay_ticks": 50,
+      "sensor_missing_probability": 0.25,
+      "sensor_duration_noise_log_sd": 0.1,
+      "duration_observation_mode": "successful_only"
+    }
+  },
+  "models": {}
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "name": "Collaboration - controlled interruption development fixture",
+  "seed": 42,
+  "physics": {"backend": "mujoco", "timestep_ns": 2000000, "max_steps": 1200},
+  "scene": {"id": "assembly_collaboration_demo", "parameters": {"interruption_tick": 400, "interruption_ticks": 50}},
+  "models": {}
+}

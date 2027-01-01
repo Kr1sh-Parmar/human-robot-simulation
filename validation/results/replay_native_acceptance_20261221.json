@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "source_manifest_sha256": "3268b3670b16513307c47627da0fcf3a332d52394bb245ccc13b98a81ef74142",
+  "source_directory": "C:\\HRC\\hrc-lab-studio\\validation\\results\\replay_native_demo_20261221",
+  "trials": [
+    {
+      "trial_id": "human--42",
+      "seed": 42,
+      "source_trial_sha256": "871159d43afe7b5a20c77d2a0d661af05bb262c2285ee004c9c5d2703f613472",
+      "frames": 10,
+      "events": 9,
+      "terminal_tick": 802,
+      "exact_native_pose": true,
+      "max_body_position_error_m": 0.0,
+      "max_body_quaternion_component_error": 0.0,
+      "all_recorded_joint_states_and_contact_counts_match": true,
+      "mocap_orientation_changed": true
+    },
+    {
+      "trial_id": "robot--42",
+      "seed": 42,
+      "source_trial_sha256": "19e03fbdc35ddd84b3502345709b3b5e4987a1f8b6b6f793f57bcc706b7c09cc",
+      "frames": 10,
+      "events": 9,
+      "terminal_tick": 802,
+      "exact_native_pose": true,
+      "max_body_position_error_m": 0.0,
+      "max_body_quaternion_component_error": 0.0,
+      "all_recorded_joint_states_and_contact_counts_match": true,
+      "mocap_orientation_changed": true
+    }
+  ],
+  "unrecorded_trials": [],
+  "verified_native_samples": 20,
+  "verification_mode": "Stored poses with derived MuJoCo geometry, no integration or policy dispatch."
+}

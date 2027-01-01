@@ -1,0 +1,83 @@
+{
+  "host": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "architecture": "AMD64",
+    "logical_cores": 16,
+    "python": "3.12.5",
+    "python_executable": "C:\\HRC\\hrc-lab-studio\\.venv\\Scripts\\python.exe",
+    "disk_bytes": {
+      "total": 509722226688,
+      "used": 474352115712,
+      "free": 35370110976
+    },
+    "memory_bytes": 25463480320
+  },
+  "packages": {
+    "mujoco": "3.3.7",
+    "PySide6-Essentials": "6.8.3",
+    "numpy": "2.5.5",
+    "scipy": null,
+    "scikit-learn": null,
+    "pytest": "8.3.5",
+    "torch": null,
+    "gymnasium": null,
+    "stable-baselines3": null,
+    "setuptools": "80.9.0",
+    "wheel": "0.45.1"
+  },
+  "probes": {
+    "physics": {
+      "returncode": 0,
+      "passed": true,
+      "measurements": {
+        "mujoco_version": "3.3.7",
+        "timestep_s": 0.002,
+        "free_fall_time_s": 0.2,
+        "analytic_z_m": 0.8037999999999996,
+        "measured_z_m": 0.8038000000000004,
+        "absolute_error_m": 7.771561172376096e-16,
+        "rest_z_m": 0.04963281815753981,
+        "contact_count": 1,
+        "steps_measured": 5000,
+        "wall_time_s": 0.044231200008653104,
+        "steps_per_wall_second": 113042.37730429725,
+        "simulated_seconds_per_wall_second": 226.0847546085945
+      }
+    },
+    "native_render": {
+      "returncode": 0,
+      "passed": true,
+      "measurements": {
+        "shape": [
+          240,
+          320,
+          3
+        ],
+        "minimum_pixel": 0,
+        "maximum_pixel": 172,
+        "graphics": {
+          "vendor": "NVIDIA Corporation",
+          "renderer": "NVIDIA GeForce RTX 3050 6GB Laptop GPU/PCIe/SSE2",
+          "opengl_version": "4.6.0 NVIDIA 581.86"
+        },
+        "frames_measured": 40,
+        "wall_time_s": 0.016064600000390783,
+        "frames_per_second": 2489.946839574404,
+        "note": "Small 320x240 native render; not a complete workcell benchmark."
+      }
+    },
+    "qt_window": {
+      "returncode": 0,
+      "passed": true,
+      "measurements": {
+        "pyside_version": "6.8.3",
+        "qt_version": "6.8.3",
+        "platform_plugin": "windows",
+        "widget_visible": true,
+        "width_px": 400,
+        "height_px": 200
+      }
+    }
+  }
+}

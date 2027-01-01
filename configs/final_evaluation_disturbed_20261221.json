@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "base": {
+    "schema_version": 1,
+    "name": "11B held-out matched disturbed four-task empirical timing worker pilot",
+    "seed": 42,
+    "physics": {
+      "backend": "mujoco",
+      "timestep_ns": 2000000,
+      "max_steps": 120000
+    },
+    "scene": {
+      "id": "assembly_collaboration_demo",
+      "parameters": {
+        "workspace_guarded": true,
+        "parallel": false,
+        "expanded_capabilities": true,
+        "human_right_block": true,
+        "worker_pacing": true,
+        "duration_observation_mode": "successful_only",
+        "human_absences": [
+          [
+            0,
+            10750
+          ]
+        ],
+        "robot_grasp_fault": {
+          "tasks": [
+            "A2"
+          ],
+          "attempts": [
+            1
+          ],
+          "probability": 1.0
+        },
+        "sensor_delay_ticks": 113,
+        "sensor_missing_probability": 0.3,
+        "sensor_duration_noise_log_sd": 0.16
+      }
+    },
+    "models": {
+      "human_behaviour": {
+        "id": "empirical_timing_worker",
+        "version": "1",
+        "parameters": {
+          "fit": {
+            "training_workers": [
+              "CW1",
+              "CW2",
+              "CW3"
+            ],
+            "count": 721,
+            "mu": 1.936116988236189,
+            "within_log_variance": 0.09096161757484689,
+            "between_log_variance": 0.02039644352203136,
+            "training_median_s": 7.0,
+            "training_mean_s": 7.302357836338419,
+            "training_sd_s": 2.6013046917946943
+          },
+          "behaviour": {
+            "initial_fatigue": 0.46,
+            "initial_skill": 0.58
+          }
+        }
+      }
+    }
+  },
+  "seeds": [
+    916703,
+    916729
+  ],
+  "conditions": [
+    {
+      "id": "fixed_priority",
+      "authority": "fixed_robot",
+      "allocation": {
+        "id": "robot_first",
+        "version": "1",
+        "parameters": {}
+      }
+    },
+    {
+      "id": "fixed_mean",
+      "authority": "fixed_robot",
+      "allocation": {
+        "id": "risk_sensitive",
+        "version": "1",
+        "parameters": {
+          "failure_penalty_s": 100.0,
+          "risk_weight": 0.0
+        }
+      }
+    },
+    {
+      "id": "fixed_risk",
+      "authority": "fixed_robot",
+      "allocation": {
+        "id": "risk_sensitive",
+        "version": "1",
+        "parameters": {
+          "failure_penalty_s": 100.0,
+          "risk_weight": 0.5
+        }
+      }
+    },
+    {
+      "id": "adaptive_risk",
+      "authority": "adaptive",
+      "allocation": {
+        "id": "risk_sensitive",
+        "version": "1",
+        "parameters": {
+          "failure_penalty_s": 100.0,
+          "risk_weight": 0.5
+        }
+      }
+    }
+  ],
+  "trajectory_interval_ticks": 2000
+}

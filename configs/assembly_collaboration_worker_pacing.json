@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "name": "Guarded variable worker pace - synthetic fatigue and skill",
+  "seed": 42,
+  "physics": {"backend": "mujoco", "timestep_ns": 2000000, "max_steps": 100000},
+  "scene": {"id": "assembly_collaboration_demo", "parameters": {"workspace_guarded": true, "parallel": false, "worker_pacing": true}},
+  "models": {"human_behaviour": {"id": "synthetic_worker", "version": "1", "parameters": {"initial_fatigue": 0.65, "initial_skill": 0.55, "duration_cv": 0.0}}}
+}

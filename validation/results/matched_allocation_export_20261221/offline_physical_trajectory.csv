@@ -1,0 +1,1 @@
+trial_id,condition,seed,tick,time_s,state_sha256,contacts,leader,minimum_clearance_m,qpos_json,qvel_json,body_positions_json,tasks_json,active_json

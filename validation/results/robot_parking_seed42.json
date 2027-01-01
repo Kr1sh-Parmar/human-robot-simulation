@@ -1,0 +1,76 @@
+{
+  "seed": 42,
+  "physics_timestep_ns": 2000000,
+  "sample_interval_ticks": 10,
+  "mujoco_version": "3.3.7",
+  "records": [
+    {
+      "stage": "A2",
+      "status": {
+        "state": "completed",
+        "stage": "settle",
+        "tick": 9528,
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+        "left_normal_n": 0.0,
+        "right_normal_n": 0.0,
+        "max_lift_m": 0.07910565215648169,
+        "placement_error_m": 0.0005160310684911829,
+        "placement_angle_rad": 0.0005718587764935734,
+        "stable_ticks": 250
+      },
+      "ticks": 9228,
+      "wall_s": 28.272090700018452,
+      "sampled_clearance_lower_bound_m": 0.25,
+      "park_drift_rad": null,
+      "physical_predicate_passed": true
+    },
+    {
+      "stage": "park",
+      "status": {
+        "state": "completed",
+        "stage": "park",
+        "tick": 11024,
+        "reason": "Parking endpoint, rest, contact and separation verified",
+        "clearance_m": 0.25,
+        "endpoint_error_rad": 1.793689911022689e-05,
+        "strategy": "direct"
+      },
+      "ticks": 1496,
+      "wall_s": 3.5796335999912117,
+      "sampled_clearance_lower_bound_m": 0.25,
+      "park_drift_rad": null,
+      "physical_predicate_passed": true
+    },
+    {
+      "stage": "A1",
+      "status": {
+        "state": "completed",
+        "stage": "settle",
+        "reason": "Human command sequence complete; physical verification required",
+        "tick": 22109,
+        "held_parts": []
+      },
+      "ticks": 11085,
+      "wall_s": 25.4735159999982,
+      "sampled_clearance_lower_bound_m": 0.25,
+      "park_drift_rad": 1.7906830841685206e-05,
+      "physical_predicate_passed": true
+    },
+    {
+      "stage": "A3",
+      "status": {
+        "state": "completed",
+        "stage": "settle",
+        "reason": "Human command sequence complete; physical verification required",
+        "tick": 30994,
+        "held_parts": []
+      },
+      "ticks": 8885,
+      "wall_s": 15.709585600008722,
+      "sampled_clearance_lower_bound_m": 0.25,
+      "park_drift_rad": 1.784543581484499e-05,
+      "physical_predicate_passed": true
+    }
+  ],
+  "passed": true
+}

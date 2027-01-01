@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "purpose": "Final held-out native robustness gate: scoped three-task guarded sequential workcell, two unseen seeds and disturbance combinations; no tuning based on outcomes.",
+  "calibration": {
+    "fit_training_workers": [
+      "CW1",
+      "CW2",
+      "CW3"
+    ],
+    "excluded_from_fit": [
+      "CW4"
+    ],
+    "files_sha256": {
+      "CW1.csv": "5636da73cbdb39d800440026b5c58ebb58e4c80b6479f83366b5f9ec2fa4c03f",
+      "CW2.csv": "6e201c88d2b189ca0598c1f09ab22fb130de13f0e93fe98ca715cd5030a12308",
+      "CW3.csv": "432afb4d1e948c7ff9b3cdd8c993c653a066423338707e4b38ba530680a67b72",
+      "CW4.csv": "96ed11e5c9cf1f51bf1c202404a55349fb4b045acae33d99685d47cdf5543f7d"
+    },
+    "note": "Empirical model transfers relative timing variability only; fatigue/skill remain synthetic."
+  },
+  "cases": [
+    {
+      "id": "recoverable_synthetic",
+      "condition": "recoverable",
+      "worker_model": "synthetic",
+      "question": "Can physical retry and later human availability recover three supported tasks when observations are unreliable?",
+      "config": {
+        "schema_version": 1,
+        "name": "8C final holdout recoverable / synthetic",
+        "seed": 845019,
+        "physics": {
+          "backend": "mujoco",
+          "timestep_ns": 2000000,
+          "max_steps": 90000
+        },
+        "scene": {
+          "id": "assembly_collaboration_demo",
+          "parameters": {
+            "workspace_guarded": true,
+            "parallel": false,
+            "worker_pacing": true,
+            "duration_observation_mode": "successful_only",
+            "human_absences": [
+              [
+                0,
+                13750
+              ]
+            ],
+            "robot_grasp_fault": {
+              "tasks": [
+                "A2"
+              ],
+              "attempts": [
+                1
+              ],
+              "probability": 1.0
+            },
+            "sensor_delay_ticks": 137,
+            "sensor_missing_probability": 0.4,
+            "sensor_duration_noise_log_sd": 0.22
+          }
+        },
+        "models": {
+          "human_behaviour": {
+            "id": "synthetic_worker",
+            "version": "1",
+            "parameters": {
+              "initial_fatigue": 0.42,
+              "initial_skill": 0.62
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "recoverable_empirical",
+      "condition": "recoverable",
+      "worker_model": "empirical",
+      "question": "Can physical retry and later human availability recover three supported tasks when observations are unreliable?",
+      "config": {
+        "schema_version": 1,
+        "name": "8C final holdout recoverable / empirical",
+        "seed": 845019,
+        "physics": {
+          "backend": "mujoco",
+          "timestep_ns": 2000000,
+          "max_steps": 90000
+        },
+        "scene": {
+          "id": "assembly_collaboration_demo",
+          "parameters": {
+            "workspace_guarded": true,
+            "parallel": false,
+            "worker_pacing": true,
+            "duration_observation_mode": "successful_only",
+            "human_absences": [
+              [
+                0,
+                13750
+              ]
+            ],
+            "robot_grasp_fault": {
+              "tasks": [
+                "A2"
+              ],
+              "attempts": [
+                1
+              ],
+              "probability": 1.0
+            },
+            "sensor_delay_ticks": 137,
+            "sensor_missing_probability": 0.4,
+            "sensor_duration_noise_log_sd": 0.22
+          }
+        },
+        "models": {
+          "human_behaviour": {
+            "id": "empirical_timing_worker",
+            "version": "1",
+            "parameters": {
+              "fit": {
+                "training_workers": [
+                  "CW1",
+                  "CW2",
+                  "CW3"
+                ],
+                "count": 721,
+                "mu": 1.936116988236189,
+                "within_log_variance": 0.09096161757484689,
+                "between_log_variance": 0.02039644352203136,
+                "training_median_s": 7.0,
+                "training_mean_s": 7.302357836338419,
+                "training_sd_s": 2.6013046917946943
+              },
+              "behaviour": {
+                "initial_fatigue": 0.42,
+                "initial_skill": 0.62
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "missing_deadline_synthetic",
+      "condition": "missing_deadline",
+      "worker_model": "synthetic",
+      "question": "Does the bounded horizon truthfully terminate when missing inventory and worker unavailability rule out any dispatch?",
+      "config": {
+        "schema_version": 1,
+        "name": "8C final holdout missing_deadline / synthetic",
+        "seed": 845021,
+        "physics": {
+          "backend": "mujoco",
+          "timestep_ns": 2000000,
+          "max_steps": 1937
+        },
+        "scene": {
+          "id": "assembly_collaboration_demo",
+          "parameters": {
+            "workspace_guarded": true,
+            "parallel": false,
+            "worker_pacing": true,
+            "duration_observation_mode": "successful_only",
+            "human_absences": [
+              [
+                0,
+                1937
+              ]
+            ],
+            "missing_cover": true,
+            "sensor_delay_ticks": 83,
+            "sensor_missing_probability": 0.5,
+            "sensor_duration_noise_log_sd": 0.18
+          }
+        },
+        "models": {
+          "human_behaviour": {
+            "id": "synthetic_worker",
+            "version": "1",
+            "parameters": {
+              "initial_fatigue": 0.42,
+              "initial_skill": 0.62
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "missing_deadline_empirical",
+      "condition": "missing_deadline",
+      "worker_model": "empirical",
+      "question": "Does the bounded horizon truthfully terminate when missing inventory and worker unavailability rule out any dispatch?",
+      "config": {
+        "schema_version": 1,
+        "name": "8C final holdout missing_deadline / empirical",
+        "seed": 845021,
+        "physics": {
+          "backend": "mujoco",
+          "timestep_ns": 2000000,
+          "max_steps": 1937
+        },
+        "scene": {
+          "id": "assembly_collaboration_demo",
+          "parameters": {
+            "workspace_guarded": true,
+            "parallel": false,
+            "worker_pacing": true,
+            "duration_observation_mode": "successful_only",
+            "human_absences": [
+              [
+                0,
+                1937
+              ]
+            ],
+            "missing_cover": true,
+            "sensor_delay_ticks": 83,
+            "sensor_missing_probability": 0.5,
+            "sensor_duration_noise_log_sd": 0.18
+          }
+        },
+        "models": {
+          "human_behaviour": {
+            "id": "empirical_timing_worker",
+            "version": "1",
+            "parameters": {
+              "fit": {
+                "training_workers": [
+                  "CW1",
+                  "CW2",
+                  "CW3"
+                ],
+                "count": 721,
+                "mu": 1.936116988236189,
+                "within_log_variance": 0.09096161757484689,
+                "between_log_variance": 0.02039644352203136,
+                "training_median_s": 7.0,
+                "training_mean_s": 7.302357836338419,
+                "training_sd_s": 2.6013046917946943
+              },
+              "behaviour": {
+                "initial_fatigue": 0.42,
+                "initial_skill": 0.62
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

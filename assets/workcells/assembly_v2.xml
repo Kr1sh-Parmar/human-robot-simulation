@@ -1,0 +1,162 @@
+<mujoco model="hrc_assembly_v2">
+  <!-- Synthetic research workcell; dimensions in metres, mass in kg, gravity in m/s².
+       The upstream Panda is attached unmodified. All kit bodies have physical free joints;
+       guide surfaces, fastener tabs and cover inserts are simplified rigid-body geometry. -->
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" iterations="80"/>
+  <visual>
+    <headlight ambient="0.25 0.25 0.25" diffuse="0.45 0.45 0.45" specular="0.2 0.2 0.2"/>
+    <global azimuth="125" elevation="-23"/>
+    <rgba haze="0.18 0.22 0.28 1"/>
+    <quality shadowsize="2048"/>
+  </visual>
+  <default>
+    <geom friction="0.6 0.005 0.0001" solref="0.004 1" solimp="0.95 0.99 0.001" condim="4"/>
+    <default class="bench">
+      <geom type="box" material="bench"/>
+    </default>
+    <default class="fixture">
+      <geom type="box" material="fixture"/>
+    </default>
+    <default class="guide">
+      <geom type="box" material="guide" mass="0"/>
+    </default>
+    <default class="target">
+      <site type="sphere" size="0.004" rgba="0.17 0.9 0.8 0.8" group="4"/>
+    </default>
+  </default>
+  <asset>
+    <model name="panda" file="../robots/franka_emika_panda/panda.xml"/>
+    <texture name="lab_sky" type="skybox" builtin="gradient" rgb1="0.18 0.23 0.29" rgb2="0.035 0.045 0.060" width="256" height="1536"/>
+    <texture name="lab_floor" type="2d" builtin="checker" mark="edge" rgb1="0.16 0.19 0.22" rgb2="0.21 0.25 0.28" markrgb="0.31 0.36 0.40" width="256" height="256"/>
+    <material name="floor_mat" texture="lab_floor" texrepeat="5 5" texuniform="true" reflectance="0.08"/>
+    <material name="bench" rgba="0.30 0.35 0.40 1" specular="0.3"/>
+    <material name="table_top" rgba="0.54 0.59 0.62 1" specular="0.25"/>
+    <material name="fixture" rgba="0.18 0.28 0.33 1" specular="0.25"/>
+    <material name="guide" rgba="0.34 0.48 0.49 1" specular="0.5"/>
+    <material name="base_blue" rgba="0.22 0.47 0.65 1" specular="0.35"/>
+    <material name="block_orange" rgba="0.92 0.58 0.20 1" specular="0.35"/>
+    <material name="block_green" rgba="0.48 0.71 0.45 1" specular="0.35"/>
+    <material name="tab_mat" rgba="0.79 0.80 0.77 1" specular="0.65"/>
+    <material name="insert_mat" rgba="0.74 0.48 0.28 1" specular="0.5"/>
+    <material name="lid_mat" rgba="0.27 0.56 0.62 1" specular="0.35"/>
+  </asset>
+  <worldbody>
+    <light name="key" pos="-1.2 -1.3 3.2" dir="0.3 0.4 -1" directional="true" diffuse="0.9 0.9 0.9" castshadow="true"/>
+    <light name="fill" pos="1.3 0.9 2.5" dir="-0.5 -0.4 -1" directional="true" diffuse="0.45 0.48 0.5" castshadow="false"/>
+    <geom name="floor" type="plane" size="3 3 0.05" material="floor_mat"/>
+    <camera name="overview" pos="1.9 -2.5 2.15" xyaxes="0.795 0.606 0 -0.260 0.341 0.903" fovy="40"/>
+    <camera name="top" pos="0 0 3.2" xyaxes="1 0 0 0 1 0" fovy="45"/>
+    <body name="workbench">
+      <geom name="worktop" class="bench" type="box" size=".72 .44 .03" pos="0 0 .87" material="table_top"/>
+      <geom name="bench_leg_1" class="bench" size=".035 .035 .42" pos="-.64 -.36 .42"/>
+      <geom name="bench_leg_2" class="bench" size=".035 .035 .42" pos=".64 -.36 .42"/>
+      <geom name="bench_leg_3" class="bench" size=".035 .035 .42" pos="-.64 .36 .42"/>
+      <geom name="bench_leg_4" class="bench" size=".035 .035 .42" pos=".64 .36 .42"/>
+      <geom name="bench_brace" class="bench" size=".62 .025 .025" pos="0 .36 .35"/>
+    </body>
+    <body name="robot_mount" pos="-.48 .18 .90">
+      <attach model="panda" body="link0" prefix="panda_"/>
+    </body>
+    <!-- Human stance marking only; articulated human motion is a later batch. -->
+    <site name="human_nominal_stance" type="box" pos=".32 -.65 .001" size=".16 .12 .001" rgba=".1 .65 .5 .35" group="4"/>
+    <body name="base_jig" pos="0 -.18 .905">
+      <geom name="base_jig_floor" class="fixture" size=".125 .105 .005"/>
+      <geom name="base_jig_left_guide" class="guide" size=".004 .084 .004" pos="-.109 0 .009"/>
+      <geom name="base_jig_right_guide" class="guide" size=".004 .084 .004" pos=".109 0 .009"/>
+      <geom name="base_jig_rear_guide" class="guide" size=".1 .004 .004" pos="0 .084 .009"/>
+      <site name="target_base" class="target" pos="0 0 .014"/>
+    </body>
+    <body name="cover_jig" pos=".02 .05 .905">
+      <geom name="cover_jig_floor" class="fixture" size=".11 .10 .005"/>
+      <geom name="cover_jig_left_guide" class="guide" size=".004 .062 .004" pos="-.094 0 .009"/>
+      <geom name="cover_jig_right_guide" class="guide" size=".004 .062 .004" pos=".094 0 .009"/>
+      <site name="target_cover_stage" class="target" pos="0 0 .011"/>
+      <site name="target_insert_1_stage" class="target" pos="-.032 .078 .0125"/>
+      <site name="target_insert_2_stage" class="target" pos=".032 .078 .0125"/>
+    </body>
+    <body name="base_source" pos="-.24 -.18 .905">
+      <geom name="base_source_pad" class="fixture" size=".11 .085 .005"/>
+    </body>
+    <body name="cover_source" pos="-.24 .03 .905">
+      <geom name="cover_source_pad" class="fixture" size=".10 .075 .005"/>
+    </body>
+    <body name="part_tray" pos=".255 0 .905">
+      <geom name="part_tray_floor" class="fixture" size=".10 .13 .005"/>
+      <geom name="part_tray_rear_guide" class="guide" size=".10 .004 .004" pos="0 .126 .009"/>
+      <geom name="part_tray_outer_guide" class="guide" size=".004 .12 .004" pos=".096 0 .009"/>
+    </body>
+    <body name="handover_pad" pos=".23 -.30 .905">
+      <geom name="handover_pad_floor" class="fixture" size=".06 .055 .005"/>
+      <site name="handover_surface" class="target" pos="0 0 .005"/>
+    </body>
+    <!-- Base: rigid slab, central grasp handle, guide strips and target sites.
+         Targets are relative to the base. Handles/guide mass included in slab's declared total. -->
+    <body name="base" pos="-.24 -.18 .919">
+      <freejoint name="base_free"/>
+      <geom name="base_slab" type="box" size=".10 .075 .009" mass=".20" material="base_blue"/>
+      <geom name="base_grip" type="box" size=".012 .014 .010" pos="0 0 .019" mass="0" material="base_blue"/>
+      <geom name="base_left_block_back" class="guide" size=".0225 .002 .0025" pos="-.052 .025 .0115"/>
+      <geom name="base_left_block_front" class="guide" size=".0225 .002 .0025" pos="-.052 -.025 .0115"/>
+      <geom name="base_left_block_outer" class="guide" size=".002 .021 .0025" pos="-.0795 0 .0115"/>
+      <geom name="base_right_block_back" class="guide" size=".0225 .002 .0025" pos=".052 .025 .0115"/>
+      <geom name="base_right_block_front" class="guide" size=".0225 .002 .0025" pos=".052 -.025 .0115"/>
+      <geom name="base_right_block_outer" class="guide" size=".002 .021 .0025" pos=".0795 0 .0115"/>
+      <geom name="base_tab_1_front" class="guide" size=".020 .0015 .002" pos="-.055 -.0685 .011"/>
+      <geom name="base_tab_1_back" class="guide" size=".020 .0015 .002" pos="-.055 -.0355 .011"/>
+      <geom name="base_tab_2_front" class="guide" size=".020 .0015 .002" pos=".055 -.0685 .011"/>
+      <geom name="base_tab_2_back" class="guide" size=".020 .0015 .002" pos=".055 -.0355 .011"/>
+      <geom name="base_insert_1_left" class="guide" size=".0015 .0125 .002" pos="-.044 .043 .011"/>
+      <geom name="base_insert_1_right" class="guide" size=".0015 .0125 .002" pos="-.008 .043 .011"/>
+      <geom name="base_insert_2_left" class="guide" size=".0015 .0125 .002" pos=".008 .043 .011"/>
+      <geom name="base_insert_2_right" class="guide" size=".0015 .0125 .002" pos=".044 .043 .011"/>
+      <site name="target_left_block" class="target" pos="-.052 0 .029"/>
+      <site name="target_right_block" class="target" pos=".052 0 .029"/>
+      <site name="target_tab_1" class="target" pos="-.055 -.052 .0165"/>
+      <site name="target_tab_2" class="target" pos=".055 -.052 .0165"/>
+      <site name="target_insert_1" class="target" pos="-.026 .043 .0165"/>
+      <site name="target_insert_2" class="target" pos=".026 .043 .0165"/>
+      <site name="target_cover_final" class="target" pos="0 0 .055"/>
+      <site name="grasp_base" class="target" pos="0 0 .019"/>
+    </body>
+    <body name="cover" pos="-.24 .03 .916">
+      <freejoint name="cover_free"/>
+      <geom name="cover_plate" type="box" size=".085 .06 .006" mass=".12" material="lid_mat"/>
+      <geom name="cover_grip" type="box" size=".012 .014 .010" pos="0 0 .016" mass="0" material="lid_mat"/>
+      <site name="grasp_cover" class="target" pos="0 0 .016"/>
+    </body>
+    <body name="left_block" pos=".20 -.09 .930">
+      <freejoint name="left_block_free"/>
+      <geom name="left_block_geom" type="box" size=".0225 .02 .020" mass=".06" material="block_orange"/>
+      <site name="grasp_left_block" class="target"/>
+    </body>
+    <body name="right_block" pos=".26 -.09 .930">
+      <freejoint name="right_block_free"/>
+      <geom name="right_block_geom" type="box" size=".0225 .02 .020" mass=".06" material="block_green"/>
+      <site name="grasp_right_block" class="target"/>
+    </body>
+    <!-- Reachable tab staging on the existing handover pad (layout v2). -->
+    <body name="tab_1" pos=".20 -.30 .9175">
+      <freejoint name="tab_1_free"/>
+      <geom name="tab_1_geom" type="box" size=".020 .0125 .0075" mass=".015" material="tab_mat"/>
+      <site name="grasp_tab_1" class="target"/>
+    </body>
+    <body name="tab_2" pos=".26 -.30 .9175">
+      <freejoint name="tab_2_free"/>
+      <geom name="tab_2_geom" type="box" size=".020 .0125 .0075" mass=".015" material="tab_mat"/>
+      <site name="grasp_tab_2" class="target"/>
+    </body>
+    <body name="insert_1" pos=".20 .09 .9175">
+      <freejoint name="insert_1_free"/>
+      <geom name="insert_1_geom" type="box" size=".015 .0125 .0075" mass=".012" material="insert_mat"/>
+      <site name="grasp_insert_1" class="target"/>
+    </body>
+    <body name="insert_2" pos=".26 .09 .9175">
+      <freejoint name="insert_2_free"/>
+      <geom name="insert_2_geom" type="box" size=".015 .0125 .0075" mass=".012" material="insert_mat"/>
+      <site name="grasp_insert_2" class="target"/>
+    </body>
+  </worldbody>
+</mujoco>
+
+

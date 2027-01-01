@@ -1,0 +1,227 @@
+{
+  "scope": "Explicit CPython 3.12 POP_JUMP_IF_* and FOR_ITER bytecode outcomes in four decision modules, including uncalled functions; excludes exception edges, implicit generator SEND and other modules. Not standard source-level coverage.py branch coverage.",
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "source_sha256": {
+    "authority.py": "d3b7a1d711578d6675dbdba980771286e2180afe8df10a4286d125656fcda533",
+    "baselines.py": "9bc274a639ce1dcf16d9403a4407f8469628189f2c80347c952cce97fc397415",
+    "lookahead.py": "0153db65b278e09745b9b05b9611bbfe25167976a86b35bfe12efa77209b8baa",
+    "risk.py": "f2e4978de2fb4de2383b712f2bebc80287882495838945443ceb7713dde7dfc4"
+  },
+  "source_unchanged": true,
+  "test_exit_code": 0,
+  "tests": [
+    "test_adaptive_authority.py",
+    "test_decision_baselines.py",
+    "test_decision_risk.py",
+    "test_retry_lookahead.py",
+    "test_native_observation_isolation.py",
+    "test_decision_boundaries.py"
+  ],
+  "probe_passed": true,
+  "unexpected_destinations": [],
+  "modules": {
+    "authority.py": {
+      "covered_outcomes": 141,
+      "total_outcomes": 150,
+      "percent": 94.0,
+      "missed": [
+        {
+          "function": "_verify_policy_result",
+          "first_line": 107,
+          "line": 115,
+          "jump_offset": 336,
+          "missing_destinations": [
+            458
+          ]
+        },
+        {
+          "function": "_verify_policy_result",
+          "first_line": 107,
+          "line": 117,
+          "jump_offset": 390,
+          "missing_destinations": [
+            436
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 187,
+          "jump_offset": 750,
+          "missing_destinations": [
+            776
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 190,
+          "jump_offset": 934,
+          "missing_destinations": [
+            936
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 193,
+          "jump_offset": 998,
+          "missing_destinations": [
+            1024
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 194,
+          "jump_offset": 1028,
+          "missing_destinations": [
+            1054
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 203,
+          "jump_offset": 1522,
+          "missing_destinations": [
+            1552
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 224,
+          "jump_offset": 1982,
+          "missing_destinations": [
+            2012
+          ]
+        },
+        {
+          "function": "register_authority_policies.<locals>.factory",
+          "first_line": 242,
+          "line": 246,
+          "jump_offset": 104,
+          "missing_destinations": [
+            106
+          ]
+        }
+      ]
+    },
+    "baselines.py": {
+      "covered_outcomes": 90,
+      "total_outcomes": 94,
+      "percent": 95.74468085106383,
+      "missed": [
+        {
+          "function": "_dispatch",
+          "first_line": 32,
+          "line": 33,
+          "jump_offset": 70,
+          "missing_destinations": [
+            100
+          ]
+        },
+        {
+          "function": "_wait",
+          "first_line": 37,
+          "line": 38,
+          "jump_offset": 64,
+          "missing_destinations": [
+            94
+          ]
+        },
+        {
+          "function": "BaselinePolicy.choose",
+          "first_line": 71,
+          "line": 105,
+          "jump_offset": 900,
+          "missing_destinations": [
+            902
+          ]
+        },
+        {
+          "function": "register_baselines.<locals>.factory",
+          "first_line": 211,
+          "line": 212,
+          "jump_offset": 4,
+          "missing_destinations": [
+            6
+          ]
+        }
+      ]
+    },
+    "lookahead.py": {
+      "covered_outcomes": 117,
+      "total_outcomes": 120,
+      "percent": 97.5,
+      "missed": [
+        {
+          "function": "retry_loss_distribution",
+          "first_line": 25,
+          "line": 72,
+          "jump_offset": 756,
+          "missing_destinations": [
+            758
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.trace",
+          "first_line": 139,
+          "line": 163,
+          "jump_offset": 1706,
+          "missing_destinations": [
+            1726
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.trace",
+          "first_line": 139,
+          "line": 190,
+          "jump_offset": 1760,
+          "missing_destinations": [
+            1780
+          ]
+        }
+      ]
+    },
+    "risk.py": {
+      "covered_outcomes": 99,
+      "total_outcomes": 102,
+      "percent": 97.05882352941177,
+      "missed": [
+        {
+          "function": "weighted_upper_cvar",
+          "first_line": 50,
+          "line": 63,
+          "jump_offset": 160,
+          "missing_destinations": [
+            280
+          ]
+        },
+        {
+          "function": "weighted_upper_cvar",
+          "first_line": 50,
+          "line": 65,
+          "jump_offset": 204,
+          "missing_destinations": [
+            262
+          ]
+        },
+        {
+          "function": "RiskSensitivePolicy.choose",
+          "first_line": 160,
+          "line": 192,
+          "jump_offset": 1348,
+          "missing_destinations": [
+            1420
+          ]
+        }
+      ]
+    }
+  },
+  "covered_outcomes": 447,
+  "total_outcomes": 466,
+  "percent": 95.92274678111588,
+  "wall_s": 6.938351300021168
+}

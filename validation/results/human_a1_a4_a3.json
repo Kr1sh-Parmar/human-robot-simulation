@@ -1,0 +1,59 @@
+[
+  {
+    "task": "A1",
+    "start_tick": 0,
+    "end_tick": 11085,
+    "state": "completed",
+    "reason": "Human command sequence complete; physical verification required",
+    "wrist": [
+      0.07999999999999996,
+      -0.59,
+      1.08
+    ],
+    "elbow": [
+      -0.22271482371372087,
+      -0.5553122258308432,
+      1.2522222222222223
+    ],
+    "physical_check": true,
+    "minimum_sampled_home_robot_clearance_m": 0.25
+  },
+  {
+    "task": "A4",
+    "start_tick": 11085,
+    "end_tick": 18830,
+    "state": "completed",
+    "reason": "Human command sequence complete; physical verification required",
+    "wrist": [
+      0.07999999999999996,
+      -0.59,
+      1.08
+    ],
+    "elbow": [
+      -0.22469005210494714,
+      -0.5918650257703605,
+      1.2522222222222223
+    ],
+    "physical_check": true,
+    "minimum_sampled_home_robot_clearance_m": 0.25
+  },
+  {
+    "task": "A3",
+    "start_tick": 18830,
+    "end_tick": 27775,
+    "state": "completed",
+    "reason": "Human command sequence complete; physical verification required",
+    "wrist": [
+      0.07999999999999996,
+      -0.59,
+      1.08
+    ],
+    "elbow": [
+      -0.20129437091183844,
+      -0.7071024468837119,
+      1.2522222222222223
+    ],
+    "physical_check": true,
+    "minimum_sampled_home_robot_clearance_m": 0.25
+  }
+]

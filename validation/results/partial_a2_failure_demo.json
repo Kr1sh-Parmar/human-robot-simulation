@@ -1,0 +1,594 @@
+{
+  "experiment": "partial_a2_robot_only_v1",
+  "scope": "single verified capability; not comparative full assembly",
+  "scene": "assets\\workcells\\assembly_v1.xml",
+  "seed": 11,
+  "forced_no_grasp": true,
+  "delay_ticks": 20,
+  "dt_ns": 2000000,
+  "synthetic_prior": {
+    "agent": "robot",
+    "task": "A2",
+    "median_s": 10.0,
+    "log_observation_sd": 0.3,
+    "log_mean_sd": 0.35,
+    "failure_alpha": 1.0,
+    "success_beta": 9.0
+  },
+  "initial_observation": {
+    "tick": 300,
+    "time_ns": 600000000,
+    "agents": [
+      {
+        "agent_id": "human",
+        "available": false,
+        "busy": false,
+        "active_task": null,
+        "progress": null,
+        "observed_end_effector_m": null
+      },
+      {
+        "agent_id": "robot",
+        "available": true,
+        "busy": false,
+        "active_task": null,
+        "progress": null,
+        "observed_end_effector_m": null
+      }
+    ],
+    "tasks": [
+      {
+        "task_id": "A1",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A2",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A3",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A4",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A5",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A6",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A7",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A8",
+        "status": "pending",
+        "attempt": 0
+      }
+    ],
+    "features": []
+  },
+  "initial_belief": {
+    "tick": 300,
+    "model_id": "bayes-performance-v1",
+    "estimates": [
+      {
+        "agent_id": "robot",
+        "task_id": "A2",
+        "duration_mean_s": 11.120998667229872,
+        "duration_sd_s": 5.411324293535679,
+        "failure_probability": 0.1
+      }
+    ]
+  },
+  "authority": {
+    "tick": 300,
+    "policy_id": "fixed_robot",
+    "previous_leader_id": "robot",
+    "leader_id": "robot",
+    "reason": "fixed_preferred_available"
+  },
+  "decision": {
+    "tick": 300,
+    "policy_id": "expected_loss",
+    "leader_id": "robot",
+    "selected_action_id": "A2:robot",
+    "evaluations": [
+      {
+        "candidate": {
+          "action_id": "A1:human",
+          "kind": "assign",
+          "task_id": "A1",
+          "executor_id": "human",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A1:robot",
+          "kind": "assign",
+          "task_id": "A1",
+          "executor_id": "robot",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A2:human",
+          "kind": "assign",
+          "task_id": "A2",
+          "executor_id": "human",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A2:robot",
+          "kind": "assign",
+          "task_id": "A2",
+          "executor_id": "robot",
+          "feasible": true,
+          "rejection_reason": null
+        },
+        "expected_loss": 12.120998667229872,
+        "tail_loss": null,
+        "score": 12.120998667229872
+      },
+      {
+        "candidate": {
+          "action_id": "A3:human",
+          "kind": "assign",
+          "task_id": "A3",
+          "executor_id": "human",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A3:robot",
+          "kind": "assign",
+          "task_id": "A3",
+          "executor_id": "robot",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A4:human",
+          "kind": "assign",
+          "task_id": "A4",
+          "executor_id": "human",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A4:robot",
+          "kind": "assign",
+          "task_id": "A4",
+          "executor_id": "robot",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A5:human",
+          "kind": "assign",
+          "task_id": "A5",
+          "executor_id": "human",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A5:robot",
+          "kind": "assign",
+          "task_id": "A5",
+          "executor_id": "robot",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A6:human",
+          "kind": "assign",
+          "task_id": "A6",
+          "executor_id": "human",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A6:robot",
+          "kind": "assign",
+          "task_id": "A6",
+          "executor_id": "robot",
+          "feasible": false,
+          "rejection_reason": "executor excluded by process rule"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A7:human",
+          "kind": "assign",
+          "task_id": "A7",
+          "executor_id": "human",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A7:robot",
+          "kind": "assign",
+          "task_id": "A7",
+          "executor_id": "robot",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A8:human",
+          "kind": "assign",
+          "task_id": "A8",
+          "executor_id": "human",
+          "feasible": false,
+          "rejection_reason": "physical capability not validated"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      },
+      {
+        "candidate": {
+          "action_id": "A8:robot",
+          "kind": "assign",
+          "task_id": "A8",
+          "executor_id": "robot",
+          "feasible": false,
+          "rejection_reason": "executor excluded by process rule"
+        },
+        "expected_loss": null,
+        "tail_loss": null,
+        "score": null
+      }
+    ],
+    "reason": "minimum_expected_loss"
+  },
+  "controller_status": {
+    "state": "failed",
+    "stage": "recovery_retreat",
+    "tick": 6086,
+    "reason": "Missing bilateral physical grasp; open/retreat recovery completed",
+    "left_normal_n": 0.0,
+    "right_normal_n": 0.0,
+    "max_lift_m": 0.0,
+    "placement_error_m": 0.2607680962429247,
+    "placement_angle_rad": 0.0,
+    "stable_ticks": 0
+  },
+  "controller_events": [
+    {
+      "tick": 300,
+      "stage": "approach",
+      "reason": "Started physical transfer"
+    },
+    {
+      "tick": 300,
+      "stage": "approach",
+      "reason": "direct; 1673 ticks"
+    },
+    {
+      "tick": 1973,
+      "stage": "descend",
+      "reason": "Trajectory endpoint verified"
+    },
+    {
+      "tick": 1973,
+      "stage": "descend",
+      "reason": "direct; 1486 ticks"
+    },
+    {
+      "tick": 3459,
+      "stage": "close",
+      "reason": "Trajectory endpoint verified"
+    },
+    {
+      "tick": 4209,
+      "stage": "recovery_open",
+      "reason": "Missing bilateral physical grasp"
+    },
+    {
+      "tick": 4709,
+      "stage": "recovery_retreat",
+      "reason": "Open gripper after failed grasp"
+    },
+    {
+      "tick": 4709,
+      "stage": "recovery_retreat",
+      "reason": "direct; 1377 ticks"
+    },
+    {
+      "tick": 6086,
+      "stage": "failed",
+      "reason": "Missing bilateral physical grasp; open/retreat recovery completed"
+    }
+  ],
+  "verification": null,
+  "attempt": {
+    "id": "A2:1",
+    "task_id": "A2",
+    "executor_id": "robot",
+    "number": 1,
+    "started_tick": 300,
+    "status": "failed",
+    "ended_tick": 6086,
+    "reason": "Missing bilateral physical grasp; open/retreat recovery completed"
+  },
+  "task_statuses": {
+    "A1": "pending",
+    "A2": "pending",
+    "A3": "pending",
+    "A4": "pending",
+    "A5": "pending",
+    "A6": "pending",
+    "A7": "pending",
+    "A8": "pending"
+  },
+  "reservations": {},
+  "task_events": [
+    {
+      "tick": 300,
+      "attempt_id": "A2:1",
+      "kind": "dispatch",
+      "detail": "robot"
+    },
+    {
+      "tick": 6086,
+      "attempt_id": "A2:1",
+      "kind": "recovery_required",
+      "detail": "Missing bilateral physical grasp; open/retreat recovery completed"
+    },
+    {
+      "tick": 6086,
+      "attempt_id": "A2:1",
+      "kind": "failure_released",
+      "detail": "Missing bilateral physical grasp; open/retreat recovery completed"
+    }
+  ],
+  "outcome_submitted": true,
+  "immediate_observation": {
+    "tick": 6086,
+    "time_ns": 12172000000,
+    "agents": [
+      {
+        "agent_id": "human",
+        "available": false,
+        "busy": false,
+        "active_task": null,
+        "progress": null,
+        "observed_end_effector_m": null
+      },
+      {
+        "agent_id": "robot",
+        "available": true,
+        "busy": false,
+        "active_task": null,
+        "progress": null,
+        "observed_end_effector_m": null
+      }
+    ],
+    "tasks": [
+      {
+        "task_id": "A1",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A2",
+        "status": "pending",
+        "attempt": 1
+      },
+      {
+        "task_id": "A3",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A4",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A5",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A6",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A7",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A8",
+        "status": "pending",
+        "attempt": 0
+      }
+    ],
+    "features": []
+  },
+  "immediate_belief": {
+    "tick": 6086,
+    "model_id": "bayes-performance-v1",
+    "estimates": [
+      {
+        "agent_id": "robot",
+        "task_id": "A2",
+        "duration_mean_s": 11.120998667229872,
+        "duration_sd_s": 5.411324293535679,
+        "failure_probability": 0.1
+      }
+    ]
+  },
+  "delayed_observation": {
+    "tick": 6106,
+    "time_ns": 12212000000,
+    "agents": [
+      {
+        "agent_id": "human",
+        "available": false,
+        "busy": false,
+        "active_task": null,
+        "progress": null,
+        "observed_end_effector_m": null
+      },
+      {
+        "agent_id": "robot",
+        "available": true,
+        "busy": false,
+        "active_task": null,
+        "progress": null,
+        "observed_end_effector_m": null
+      }
+    ],
+    "tasks": [
+      {
+        "task_id": "A1",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A2",
+        "status": "pending",
+        "attempt": 1
+      },
+      {
+        "task_id": "A3",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A4",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A5",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A6",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A7",
+        "status": "pending",
+        "attempt": 0
+      },
+      {
+        "task_id": "A8",
+        "status": "pending",
+        "attempt": 0
+      }
+    ],
+    "features": [
+      {
+        "name": "outcome.robot.A2.1.duration",
+        "value": 11.572,
+        "observed_tick": 6086,
+        "unit": "s"
+      },
+      {
+        "name": "outcome.robot.A2.1.success",
+        "value": false,
+        "observed_tick": 6086,
+        "unit": "1"
+      }
+    ]
+  },
+  "delayed_belief": {
+    "tick": 6106,
+    "model_id": "bayes-performance-v1",
+    "estimates": [
+      {
+        "agent_id": "robot",
+        "task_id": "A2",
+        "duration_mean_s": 11.677838195994553,
+        "duration_sd_s": 4.559460235723494,
+        "failure_probability": 0.18181818181818182
+      }
+    ]
+  },
+  "assembly_complete": false,
+  "final_tick": 6106,
+  "wall_seconds": 9.788473200023873
+}

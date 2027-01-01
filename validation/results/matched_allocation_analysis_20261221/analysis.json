@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "replication_unit": "simulation seed (not independent human participants)",
+  "warning": "Descriptive pilot; empirical tail estimates and bootstrap intervals with very few or deterministic seeds do not support general inference.",
+  "loss_definition": {
+    "failure_penalty_s": 10.0,
+    "incomplete_task_penalty_s": 30.0,
+    "alpha": 0.9,
+    "incomplete_time": "declared episode horizon or actual elapsed, whichever greater",
+    "technical_failure": "count separately; no fabricated loss",
+    "safety": "reported independently; not a reward tradeoff"
+  },
+  "conditions": [
+    {
+      "condition": "risk",
+      "settings": {
+        "authority_mode": "fixed_robot",
+        "allocation": {
+          "id": "risk_sensitive",
+          "version": "1",
+          "parameters": {}
+        }
+      },
+      "planned": 2,
+      "executed": 2,
+      "technical_failure": 0,
+      "not_run": 0,
+      "scope_completed": 2,
+      "scope_incomplete": 0,
+      "scope_completion_fraction_executed": 1.0,
+      "completion_time_s": {
+        "n": 2,
+        "mean": 80.104,
+        "median": 80.104,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          80.104,
+          80.104
+        ]
+      },
+      "loss_s": {
+        "n": 2,
+        "mean": 80.104,
+        "median": 80.104,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          80.104,
+          80.104
+        ]
+      },
+      "empirical_upper_cvar_s": 80.104,
+      "loss_maximum_s": 80.104,
+      "protective_stops_total": 0,
+      "failed_attempts_total": 0,
+      "reservations_remaining_total": 0,
+      "minimum_clearance_m": 0.24147085162561105
+    },
+    {
+      "condition": "robot_priority",
+      "settings": {
+        "authority_mode": "fixed_robot",
+        "allocation": {
+          "id": "robot_first",
+          "version": "1",
+          "parameters": {}
+        }
+      },
+      "planned": 2,
+      "executed": 2,
+      "technical_failure": 0,
+      "not_run": 0,
+      "scope_completed": 2,
+      "scope_incomplete": 0,
+      "scope_completion_fraction_executed": 1.0,
+      "completion_time_s": {
+        "n": 2,
+        "mean": 76.854,
+        "median": 76.854,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          76.854,
+          76.854
+        ]
+      },
+      "loss_s": {
+        "n": 2,
+        "mean": 76.854,
+        "median": 76.854,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          76.854,
+          76.854
+        ]
+      },
+      "empirical_upper_cvar_s": 76.854,
+      "loss_maximum_s": 76.854,
+      "protective_stops_total": 0,
+      "failed_attempts_total": 0,
+      "reservations_remaining_total": 0,
+      "minimum_clearance_m": 0.23807399274969243
+    }
+  ],
+  "comparisons": [
+    {
+      "a": "risk",
+      "b": "robot_priority",
+      "classification": "single_factor",
+      "changes": [
+        {
+          "factor": "allocation.id",
+          "a": "risk_sensitive",
+          "b": "robot_first"
+        }
+      ],
+      "planned_pairs": 2,
+      "executed_pairs": 2,
+      "both_scope_complete_pairs": 2,
+      "pairs": [
+        {
+          "seed": 42,
+          "a_status": "executed",
+          "b_status": "executed",
+          "loss_delta_s": -3.25,
+          "completion_time_delta_s": -3.25
+        },
+        {
+          "seed": 43,
+          "a_status": "executed",
+          "b_status": "executed",
+          "loss_delta_s": -3.25,
+          "completion_time_delta_s": -3.25
+        }
+      ],
+      "loss_delta_s": {
+        "n": 2,
+        "mean": -3.25,
+        "median": -3.25,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          -3.25,
+          -3.25
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 2,
+        "zero_count": 0,
+        "positive_count": 0
+      },
+      "completion_time_delta_s": {
+        "n": 2,
+        "mean": -3.25,
+        "median": -3.25,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          -3.25,
+          -3.25
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 2,
+        "zero_count": 0,
+        "positive_count": 0
+      },
+      "scope_completion_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "protective_stop_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      },
+      "authority_transfer_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "sample_sd": 0.0,
+        "bootstrap_95_interval": [
+          0.0,
+          0.0
+        ],
+        "paired_standardized_dz": null,
+        "negative_count": 0,
+        "zero_count": 2,
+        "positive_count": 0
+      }
+    }
+  ],
+  "trial_rows": [
+    {
+      "trial_id": "risk--42",
+      "condition": "risk",
+      "seed": 42,
+      "status": "executed",
+      "scope_complete": true,
+      "elapsed_s": 80.104,
+      "loss_s": 80.104,
+      "failed_attempts": 0,
+      "protective_stops": 0,
+      "authority_transfers": 1,
+      "minimum_clearance_m": 0.24147085162561105,
+      "reservations_remaining": 0
+    },
+    {
+      "trial_id": "risk--43",
+      "condition": "risk",
+      "seed": 43,
+      "status": "executed",
+      "scope_complete": true,
+      "elapsed_s": 80.104,
+      "loss_s": 80.104,
+      "failed_attempts": 0,
+      "protective_stops": 0,
+      "authority_transfers": 1,
+      "minimum_clearance_m": 0.24147085162561105,
+      "reservations_remaining": 0
+    },
+    {
+      "trial_id": "robot_priority--42",
+      "condition": "robot_priority",
+      "seed": 42,
+      "status": "executed",
+      "scope_complete": true,
+      "elapsed_s": 76.854,
+      "loss_s": 76.854,
+      "failed_attempts": 0,
+      "protective_stops": 0,
+      "authority_transfers": 1,
+      "minimum_clearance_m": 0.23807399274969243,
+      "reservations_remaining": 0
+    },
+    {
+      "trial_id": "robot_priority--43",
+      "condition": "robot_priority",
+      "seed": 43,
+      "status": "executed",
+      "scope_complete": true,
+      "elapsed_s": 76.854,
+      "loss_s": 76.854,
+      "failed_attempts": 0,
+      "protective_stops": 0,
+      "authority_transfers": 1,
+      "minimum_clearance_m": 0.23807399274969243,
+      "reservations_remaining": 0
+    }
+  ],
+  "source_manifest_sha256": "bd5f664d67b74f426529ab85b21627034a7d0fe7f1a1d7e452798b172a3136cd"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "name": "Guarded physical worker fatigue challenge",
+  "seed": 42,
+  "physics": {
+    "backend": "mujoco",
+    "timestep_ns": 2000000,
+    "max_steps": 90000
+  },
+  "scene": {
+    "id": "assembly_collaboration_demo",
+    "parameters": {
+      "workspace_guarded": true,
+      "parallel": false,
+      "worker_pacing": true,
+      "duration_observation_mode": "successful_only"
+    }
+  },
+  "models": {
+    "human_behaviour": {
+      "id": "synthetic_worker",
+      "version": "1",
+      "parameters": {
+        "initial_fatigue": 0.75,
+        "initial_skill": 0.35
+      }
+    }
+  }
+}

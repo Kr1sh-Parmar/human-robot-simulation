@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "name": "Assembly workcell - obstacle variant",
+  "seed": 42,
+  "physics": {
+    "backend": "mujoco",
+    "timestep_ns": 2000000,
+    "max_steps": 10000
+  },
+  "scene": {
+    "id": "assembly_obstacle_v1",
+    "parameters": {}
+  },
+  "models": {}
+}
+

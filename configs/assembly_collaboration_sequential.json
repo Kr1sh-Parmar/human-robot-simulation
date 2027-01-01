@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "name": "Human-robot shared workcell - sequential baseline",
+  "seed": 42,
+  "physics": {"backend": "mujoco", "timestep_ns": 2000000, "max_steps": 60000},
+  "scene": {"id": "assembly_collaboration_demo", "parameters": {"parallel": false}},
+  "models": {}
+}

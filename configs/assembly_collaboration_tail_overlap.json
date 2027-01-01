@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "name": "Guarded assembly with verified A1 retreat / A2 tail overlap",
+  "seed": 42,
+  "physics": {
+    "backend": "mujoco",
+    "timestep_ns": 2000000,
+    "max_steps": 180000
+  },
+  "scene": {
+    "id": "assembly_collaboration_demo",
+    "parameters": {
+      "workspace_guarded": true,
+      "parallel": false,
+      "expanded_capabilities": true,
+      "human_right_block": true,
+      "insert_staging": true,
+      "full_assembly": true,
+      "tail_overlap": true
+    }
+  },
+  "models": {}
+}

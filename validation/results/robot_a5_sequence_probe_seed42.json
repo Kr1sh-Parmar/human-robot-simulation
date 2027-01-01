@@ -1,0 +1,308 @@
+[
+  {
+    "object": "cover",
+    "status": {
+      "state": "completed",
+      "stage": "settle",
+      "tick": 9528,
+      "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+      "left_normal_n": 0.0,
+      "right_normal_n": 0.0,
+      "max_lift_m": 0.07910565215648169,
+      "placement_error_m": 0.0005160310684911829,
+      "placement_angle_rad": 0.0005718587764935734,
+      "stable_ticks": 250
+    },
+    "postcondition": {
+      "passed": true,
+      "reasons": []
+    },
+    "separation_lb_m": 0.25,
+    "events": [
+      {
+        "tick": 300,
+        "stage": "approach",
+        "reason": "Started physical transfer"
+      },
+      {
+        "tick": 300,
+        "stage": "approach",
+        "reason": "direct; 1673 ticks"
+      },
+      {
+        "tick": 1973,
+        "stage": "descend",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 1973,
+        "stage": "descend",
+        "reason": "direct; 1486 ticks"
+      },
+      {
+        "tick": 3459,
+        "stage": "close",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 4209,
+        "stage": "lift",
+        "reason": "Bilateral finger forces verified"
+      },
+      {
+        "tick": 4209,
+        "stage": "lift",
+        "reason": "direct; 1387 ticks"
+      },
+      {
+        "tick": 5596,
+        "stage": "transport",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 5596,
+        "stage": "transport",
+        "reason": "direct; 1682 ticks"
+      },
+      {
+        "tick": 7278,
+        "stage": "lower",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 7278,
+        "stage": "lower",
+        "reason": "direct; 750 ticks"
+      },
+      {
+        "tick": 8028,
+        "stage": "open",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 8528,
+        "stage": "retreat",
+        "reason": "Finger forces released"
+      },
+      {
+        "tick": 8528,
+        "stage": "retreat",
+        "reason": "direct; 750 ticks"
+      },
+      {
+        "tick": 9278,
+        "stage": "settle",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 9528,
+        "stage": "completed",
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+      }
+    ]
+  },
+  {
+    "object": "insert_1",
+    "status": {
+      "state": "completed",
+      "stage": "settle",
+      "tick": 16914,
+      "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+      "left_normal_n": 0.0,
+      "right_normal_n": 0.0,
+      "max_lift_m": 0.08587561133250343,
+      "placement_error_m": 0.00024317370727324267,
+      "placement_angle_rad": 0.0014309460730987501,
+      "stable_ticks": 250
+    },
+    "postcondition": {
+      "passed": true,
+      "reasons": []
+    },
+    "separation_lb_m": 0.25,
+    "events": [
+      {
+        "tick": 9528,
+        "stage": "approach",
+        "reason": "Started physical transfer"
+      },
+      {
+        "tick": 9528,
+        "stage": "approach",
+        "reason": "direct; 1500 ticks"
+      },
+      {
+        "tick": 11028,
+        "stage": "descend",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 11028,
+        "stage": "descend",
+        "reason": "direct; 600 ticks"
+      },
+      {
+        "tick": 11628,
+        "stage": "close",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 12378,
+        "stage": "lift",
+        "reason": "Bilateral finger forces verified"
+      },
+      {
+        "tick": 12378,
+        "stage": "lift",
+        "reason": "direct; 751 ticks"
+      },
+      {
+        "tick": 13129,
+        "stage": "transport",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 13129,
+        "stage": "transport",
+        "reason": "direct; 1534 ticks"
+      },
+      {
+        "tick": 14663,
+        "stage": "lower",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 14663,
+        "stage": "lower",
+        "reason": "direct; 751 ticks"
+      },
+      {
+        "tick": 15414,
+        "stage": "open",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 15914,
+        "stage": "retreat",
+        "reason": "Finger forces released"
+      },
+      {
+        "tick": 15914,
+        "stage": "retreat",
+        "reason": "direct; 750 ticks"
+      },
+      {
+        "tick": 16664,
+        "stage": "settle",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 16914,
+        "stage": "completed",
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+      }
+    ]
+  },
+  {
+    "object": "insert_2",
+    "status": {
+      "state": "completed",
+      "stage": "settle",
+      "tick": 24508,
+      "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+      "left_normal_n": 0.0,
+      "right_normal_n": 0.0,
+      "max_lift_m": 0.08544409777415729,
+      "placement_error_m": 0.00039658369064418577,
+      "placement_angle_rad": 0.0013195982432878304,
+      "stable_ticks": 250
+    },
+    "postcondition": {
+      "passed": true,
+      "reasons": []
+    },
+    "separation_lb_m": 0.25,
+    "events": [
+      {
+        "tick": 16914,
+        "stage": "approach",
+        "reason": "Started physical transfer"
+      },
+      {
+        "tick": 16914,
+        "stage": "approach",
+        "reason": "direct; 1500 ticks"
+      },
+      {
+        "tick": 18414,
+        "stage": "descend",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 18414,
+        "stage": "descend",
+        "reason": "direct; 600 ticks"
+      },
+      {
+        "tick": 19014,
+        "stage": "close",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 19764,
+        "stage": "lift",
+        "reason": "Bilateral finger forces verified"
+      },
+      {
+        "tick": 19764,
+        "stage": "lift",
+        "reason": "direct; 750 ticks"
+      },
+      {
+        "tick": 20514,
+        "stage": "transport",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 20514,
+        "stage": "transport",
+        "reason": "direct; 1744 ticks"
+      },
+      {
+        "tick": 22258,
+        "stage": "lower",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 22258,
+        "stage": "lower",
+        "reason": "direct; 750 ticks"
+      },
+      {
+        "tick": 23008,
+        "stage": "open",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 23508,
+        "stage": "retreat",
+        "reason": "Finger forces released"
+      },
+      {
+        "tick": 23508,
+        "stage": "retreat",
+        "reason": "direct; 750 ticks"
+      },
+      {
+        "tick": 24258,
+        "stage": "settle",
+        "reason": "Trajectory endpoint verified"
+      },
+      {
+        "tick": 24508,
+        "stage": "completed",
+        "reason": "Lift, bilateral contact, release, target pose and stable support verified"
+      }
+    ]
+  }
+]

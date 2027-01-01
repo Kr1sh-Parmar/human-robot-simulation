@@ -1,0 +1,523 @@
+{
+  "manifest_sha256": "be27bcbcfba6c6cb63c47cd346ab5d9cd2365e0a91514540625e5cb2b2b3630d",
+  "expected_trials": 8,
+  "retained_trials": 8,
+  "complete": true,
+  "pause_requested": false,
+  "rows": [
+    {
+      "trial": {
+        "id": "adaptive_risk--916703",
+        "condition": "adaptive_risk",
+        "seed": 916703,
+        "config": {
+          "schema_version": 1,
+          "name": "adaptive_risk seed 916703",
+          "seed": 916703,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "adaptive",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_right_block": true,
+              "parallel": false,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.5
+              }
+            },
+            "human_behaviour": {
+              "id": "synthetic_worker",
+              "version": "1",
+              "parameters": {
+                "initial_fatigue": 0.24,
+                "initial_skill": 0.72
+              }
+            }
+          }
+        },
+        "config_sha256": "b5ae5154c64189f933c12026dcbe12f437c454b0767074cf45acf872909e774d"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 118.904,
+        "attempts": 4,
+        "failed_attempts": 0,
+        "authority_transfers": 0,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.24147085830245718,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 271.6743179000332
+    },
+    {
+      "trial": {
+        "id": "fixed_mean--916703",
+        "condition": "fixed_mean",
+        "seed": 916703,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_mean seed 916703",
+          "seed": 916703,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_right_block": true,
+              "parallel": false,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.0
+              }
+            },
+            "human_behaviour": {
+              "id": "synthetic_worker",
+              "version": "1",
+              "parameters": {
+                "initial_fatigue": 0.24,
+                "initial_skill": 0.72
+              }
+            }
+          }
+        },
+        "config_sha256": "b0d02f866f5bc0d9d0791fd283d527661eaf7ffd743772a8a5e86850a153f38e"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 118.904,
+        "attempts": 4,
+        "failed_attempts": 0,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.24147085830245718,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 269.5878278000164
+    },
+    {
+      "trial": {
+        "id": "fixed_priority--916703",
+        "condition": "fixed_priority",
+        "seed": 916703,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_priority seed 916703",
+          "seed": 916703,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_right_block": true,
+              "parallel": false,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "robot_first",
+              "version": "1",
+              "parameters": {}
+            },
+            "human_behaviour": {
+              "id": "synthetic_worker",
+              "version": "1",
+              "parameters": {
+                "initial_fatigue": 0.24,
+                "initial_skill": 0.72
+              }
+            }
+          }
+        },
+        "config_sha256": "545d059c3f06c898da197b8bfeb783c89167c80147441681c614eed85229fd64"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 98.454,
+        "attempts": 4,
+        "failed_attempts": 0,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.238073997544077,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 245.99726749997353
+    },
+    {
+      "trial": {
+        "id": "fixed_risk--916703",
+        "condition": "fixed_risk",
+        "seed": 916703,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_risk seed 916703",
+          "seed": 916703,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_right_block": true,
+              "parallel": false,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.5
+              }
+            },
+            "human_behaviour": {
+              "id": "synthetic_worker",
+              "version": "1",
+              "parameters": {
+                "initial_fatigue": 0.24,
+                "initial_skill": 0.72
+              }
+            }
+          }
+        },
+        "config_sha256": "344895465fc5bfa2aab89f0dc20390c9d7ca777308ab67571ef722614ed62500"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 118.904,
+        "attempts": 4,
+        "failed_attempts": 0,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.24147085830245718,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 270.14502579998225
+    },
+    {
+      "trial": {
+        "id": "adaptive_risk--916729",
+        "condition": "adaptive_risk",
+        "seed": 916729,
+        "config": {
+          "schema_version": 1,
+          "name": "adaptive_risk seed 916729",
+          "seed": 916729,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "adaptive",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_right_block": true,
+              "parallel": false,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.5
+              }
+            },
+            "human_behaviour": {
+              "id": "synthetic_worker",
+              "version": "1",
+              "parameters": {
+                "initial_fatigue": 0.24,
+                "initial_skill": 0.72
+              }
+            }
+          }
+        },
+        "config_sha256": "9bd972d122d30ada9937317bf07d47781068a77f30484d4c7c10168f48b329ec"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 118.904,
+        "attempts": 4,
+        "failed_attempts": 0,
+        "authority_transfers": 0,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.24147089748235123,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 294.44270670000697
+    },
+    {
+      "trial": {
+        "id": "fixed_mean--916729",
+        "condition": "fixed_mean",
+        "seed": 916729,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_mean seed 916729",
+          "seed": 916729,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_right_block": true,
+              "parallel": false,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.0
+              }
+            },
+            "human_behaviour": {
+              "id": "synthetic_worker",
+              "version": "1",
+              "parameters": {
+                "initial_fatigue": 0.24,
+                "initial_skill": 0.72
+              }
+            }
+          }
+        },
+        "config_sha256": "08b6ea68c73180d84c422ee2ff8a0e58cf87adc291fcb751647897fe261a111f"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 118.904,
+        "attempts": 4,
+        "failed_attempts": 0,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.24147089748235123,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 292.17647269996814
+    },
+    {
+      "trial": {
+        "id": "fixed_priority--916729",
+        "condition": "fixed_priority",
+        "seed": 916729,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_priority seed 916729",
+          "seed": 916729,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_right_block": true,
+              "parallel": false,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "robot_first",
+              "version": "1",
+              "parameters": {}
+            },
+            "human_behaviour": {
+              "id": "synthetic_worker",
+              "version": "1",
+              "parameters": {
+                "initial_fatigue": 0.24,
+                "initial_skill": 0.72
+              }
+            }
+          }
+        },
+        "config_sha256": "7fd56ba34845888c07661fb09c196f819c59f6020e7faadfb748613c61ba904f"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 98.454,
+        "attempts": 4,
+        "failed_attempts": 0,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.23807402567588143,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 271.19925850001164
+    },
+    {
+      "trial": {
+        "id": "fixed_risk--916729",
+        "condition": "fixed_risk",
+        "seed": 916729,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_risk seed 916729",
+          "seed": 916729,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_right_block": true,
+              "parallel": false,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.5
+              }
+            },
+            "human_behaviour": {
+              "id": "synthetic_worker",
+              "version": "1",
+              "parameters": {
+                "initial_fatigue": 0.24,
+                "initial_skill": 0.72
+              }
+            }
+          }
+        },
+        "config_sha256": "3bb02175005bedcdf994a31b75255967213a68b4ceeb37d612634810d59ab2cc"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 118.904,
+        "attempts": 4,
+        "failed_attempts": 0,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.24147089748235123,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 291.73192730004666
+    }
+  ]
+}

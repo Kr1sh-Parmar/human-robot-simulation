@@ -1,0 +1,45 @@
+<mujoco model="hrc_assembly_human_missing_cover_v1">
+  <include file="assembly_missing_cover_v1.xml"/>
+  <!-- Synthetic kinematic human: fixed stance, static body and right arm;
+       three independently driven mocap bodies represent the articulated left
+       upper arm, forearm and wrist. Controller enforces exact link lengths. -->
+  <worldbody>
+    <body name="human_torso" pos=".32 -.59 0">
+      <geom name="human_hips_geom" type="capsule" fromto="-.10 0 .91 .10 0 .91" size=".09" rgba=".18 .30 .39 1"/>
+      <geom name="human_torso_geom" type="capsule" fromto="0 0 1.01 0 0 1.31" size=".12" rgba=".16 .37 .54 1"/>
+      <geom name="human_head_geom" type="sphere" pos="0 0 1.54" size=".09" rgba=".8 .60 .44 1"/>
+      <geom name="human_neck_geom" type="capsule" fromto="0 0 1.37 0 0 1.46" size=".045" rgba=".8 .60 .44 1"/>
+      <geom name="human_leg1_geom" type="capsule" fromto="-.095 0 .13 -.095 0 .87" size=".065" rgba=".18 .30 .39 1"/>
+      <geom name="human_leg2_geom" type="capsule" fromto=".095 0 .13 .095 0 .87" size=".065" rgba=".18 .30 .39 1"/>
+      <geom name="human_foot1_geom" type="box" pos="-.095 .035 .045" size=".055 .09 .045" rgba=".12 .17 .21 1"/>
+      <geom name="human_foot2_geom" type="box" pos=".095 .035 .045" size=".055 .09 .045" rgba=".12 .17 .21 1"/>
+      <geom name="human_right_upper_geom" type="capsule" fromto=".21 0 1.35 .21 0 1.03" size=".045" rgba=".16 .37 .54 1"/>
+      <geom name="human_right_forearm_geom" type="capsule" fromto=".21 0 1.03 .21 0 .68" size=".033" rgba=".8 .60 .44 1"/>
+      <geom name="human_right_hand_geom" type="sphere" pos=".21 0 .68" size=".023" rgba=".8 .60 .44 1"/>
+    </body>
+    <body name="human_upper_arm" mocap="true" pos=".08 -.59 1.35" quat="0 1 0 0">
+      <geom name="human_upper_geom" type="capsule" fromto="0 0 0 0 0 .32" size=".045" rgba=".16 .37 .54 1"/>
+    </body>
+    <body name="human_forearm" mocap="true" pos=".08 -.59 1.03" quat="0 1 0 0">
+      <geom name="human_forearm_geom" type="capsule" fromto="0 0 0 0 0 .35" size=".033" rgba=".8 .60 .44 1"/>
+    </body>
+    <body name="human_hand" mocap="true" pos=".08 -.59 .68">
+      <geom name="human_hand_geom" type="sphere" size=".023" rgba=".8 .60 .44 1"/>
+    </body>
+  </worldbody>
+  <!-- Human-only idealized grips: disabled until proximity/orientation/safety
+       conditions pass. A native solver weld carries the dynamic component.
+       Hand position relative to each component is declared in motion.py.
+       No direct state assignment to dynamic parts during manipulation. -->
+  <equality>
+    <weld name="human_grasp_base" body1="human_hand" body2="base" relpose="0 0 -.067 1 0 0 0" active="false" solref=".006 1"/>
+    <weld name="human_grasp_left_block" body1="human_hand" body2="left_block" relpose="0 0 -.058 1 0 0 0" active="false" solref=".006 1"/>
+    <weld name="human_grasp_right_block" body1="human_hand" body2="right_block" relpose="0 0 -.058 1 0 0 0" active="false" solref=".006 1"/>
+    <weld name="human_grasp_tab_1" body1="human_hand" body2="tab_1" relpose="0 0 -.0465 1 0 0 0" active="false" solref=".006 1"/>
+    <weld name="human_grasp_tab_2" body1="human_hand" body2="tab_2" relpose="0 0 -.0465 1 0 0 0" active="false" solref=".006 1"/>
+    <weld name="human_grasp_insert_1" body1="human_hand" body2="insert_1" relpose="0 0 -.0465 1 0 0 0" active="false" solref=".006 1"/>
+    <weld name="human_grasp_insert_2" body1="human_hand" body2="insert_2" relpose="0 0 -.0465 1 0 0 0" active="false" solref=".006 1"/>
+  </equality>
+</mujoco>
+
+

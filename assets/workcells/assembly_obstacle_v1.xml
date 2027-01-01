@@ -1,0 +1,8 @@
+<mujoco model="hrc_assembly_obstacle_v1">
+  <include file="assembly_v1.xml"/>
+  <worldbody>
+    <body name="test_obstacle" pos="0.40 0.24 1.02">
+      <geom name="test_obstacle_geometry" type="box" size="0.06 0.06 0.12" rgba="0.78 0.22 0.14 1"/>
+    </body>
+  </worldbody>
+</mujoco>

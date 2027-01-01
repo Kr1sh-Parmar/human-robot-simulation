@@ -1,0 +1,6252 @@
+{
+  "schema_version": 1,
+  "scope": "synthetic surrogate interoperability; previously evaluated held-out seeds; not new independent evidence",
+  "python_version": "3.12.5",
+  "gymnasium_version": "1.0.0",
+  "numpy_version": "2.5.5",
+  "gymnasium_check_env_passed": true,
+  "render_check_skipped": true,
+  "episodes": 400,
+  "matched_episodes": 400,
+  "completion_rate": 0.8575,
+  "mean_reward": -6.078280554306771,
+  "mean_completion_time_s": 86.00967791701272,
+  "source_hashes_before": {
+    "src/hrc_studio/learning/gym_adapter.py": "dfd4f2c058fecdd364a20f60a72c51c9008991346da0c59f8cb30161037c190e",
+    "src/hrc_studio/learning/rl_env.py": "d367358d00b289ed98182662414c50a0cb1bbda0622ce947da55a05b654829e1",
+    "src/hrc_studio/learning/rl_policy.py": "54127ad6049bc6b57d6751c41845b6fd77ffa84f2eb30c603af8dca96d725b1e",
+    "validation/results/ppo_surrogate_20261221/model.json": "b42d83b70f9465f6b215f893f0571d84059730314f771abab0a8bde1d1db6800",
+    "validation/results/ppo_surrogate_20261221/evaluation.json": "261d12ceb56527d498a793433504994b9bb52fb88611536fdc234a46bee300f5",
+    "requirements-gymnasium-lock.txt": "828ca0f70635b318a70cda64b680cc2fef24129d159a5c46e6aa1315c5245f9e"
+  },
+  "source_hashes_unchanged": true,
+  "mismatches": [],
+  "rows": [
+    {
+      "seed": 50000,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -4.798470307170941,
+      "elapsed_s": 95.96940614341881,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50001,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.506969068684761,
+      "elapsed_s": 50.13938137369523,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50002,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.047338491006882,
+      "elapsed_s": 80.94676982013763,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50003,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -10.627693904984888,
+      "elapsed_s": 92.55387809969774,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50004,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:robot",
+        "A3:robot"
+      ],
+      "total_reward": -13.702835776991508,
+      "elapsed_s": 114.05671553983018,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 4
+    },
+    {
+      "seed": 50005,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.672371814219982,
+      "elapsed_s": 93.44743628439964,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50006,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -13.962570752164384,
+      "elapsed_s": 139.25141504328766,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50007,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.714279965335727,
+      "elapsed_s": 54.28559930671454,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50008,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -4.897001722746332,
+      "elapsed_s": 77.94003445492663,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50009,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -5.098382427748621,
+      "elapsed_s": 101.96764855497241,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50010,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.567435443612877,
+      "elapsed_s": 71.34870887225755,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50011,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human"
+      ],
+      "total_reward": -17.563782910529753,
+      "elapsed_s": 71.27565821059503,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50012,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.78178750934721,
+      "elapsed_s": 95.63575018694422,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50013,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -6.260821807927006,
+      "elapsed_s": 85.21643615854012,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50014,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -5.832680784784303,
+      "elapsed_s": 96.65361569568609,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50015,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.255248354291503,
+      "elapsed_s": 85.10496708583005,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50016,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -13.099462930778191,
+      "elapsed_s": 121.98925861556383,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50017,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -11.509403671809961,
+      "elapsed_s": 90.18807343619922,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50018,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A4:robot"
+      ],
+      "total_reward": -8.258119365957592,
+      "elapsed_s": 125.16238731915185,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50019,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.3091606884841918,
+      "elapsed_s": 66.18321376968383,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50020,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.0876985509022465,
+      "elapsed_s": 61.75397101804493,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50021,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -4.228155001051976,
+      "elapsed_s": 84.56310002103953,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50022,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.8792024848391304,
+      "elapsed_s": 77.58404969678261,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50023,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -6.106414837257661,
+      "elapsed_s": 102.12829674515321,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50024,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.056097719023212,
+      "elapsed_s": 61.121954380464246,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50025,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -4.769460068064784,
+      "elapsed_s": 75.38920136129568,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50026,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -13.61131830552056,
+      "elapsed_s": 132.22636611041122,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50027,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.392781818751551,
+      "elapsed_s": 87.85563637503103,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50028,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -5.207111094698219,
+      "elapsed_s": 104.1422218939644,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50029,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.4854002778303155,
+      "elapsed_s": 69.7080055566063,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50030,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A2:robot"
+      ],
+      "total_reward": -17.875843096658603,
+      "elapsed_s": 77.51686193317204,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50031,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.233987593455148,
+      "elapsed_s": 104.67975186910296,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50032,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.1523897659377837,
+      "elapsed_s": 63.04779531875568,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50033,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.550730469812503,
+      "elapsed_s": 71.01460939625007,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50034,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -6.526685922565646,
+      "elapsed_s": 110.53371845131291,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50035,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.2520397071268623,
+      "elapsed_s": 65.04079414253725,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50036,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -8.730603027303971,
+      "elapsed_s": 154.6120605460794,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50037,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.260962132908448,
+      "elapsed_s": 65.21924265816895,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50038,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.687452303814377,
+      "elapsed_s": 93.74904607628753,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50039,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.18160733994968,
+      "elapsed_s": 63.6321467989936,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50040,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -10.977164215049445,
+      "elapsed_s": 99.54328430098889,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50041,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.9414296097069315,
+      "elapsed_s": 78.82859219413864,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50042,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -4.840053767316187,
+      "elapsed_s": 96.80107534632376,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50043,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -4.662034683253967,
+      "elapsed_s": 73.24069366507936,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50044,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.874759834891619,
+      "elapsed_s": 57.495196697832384,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50045,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -3.880458746058369,
+      "elapsed_s": 77.60917492116738,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50046,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.962440588216882,
+      "elapsed_s": 79.24881176433763,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50047,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:robot",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -6.121810638585691,
+      "elapsed_s": 122.43621277171383,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50048,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -9.100708757706458,
+      "elapsed_s": 122.01417515412916,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50049,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -6.215433822260835,
+      "elapsed_s": 124.30867644521669,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50050,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -5.4068047534598485,
+      "elapsed_s": 108.13609506919698,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50051,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A4:robot",
+        "A3:robot"
+      ],
+      "total_reward": -5.485855608113398,
+      "elapsed_s": 89.71711216226797,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50052,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.274480122804884,
+      "elapsed_s": 65.48960245609767,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50053,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -16.14493985875953,
+      "elapsed_s": 162.89879717519057,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 4
+    },
+    {
+      "seed": 50054,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -17.181287515252542,
+      "elapsed_s": 183.62575030505084,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 4
+    },
+    {
+      "seed": 50055,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -7.401601624210028,
+      "elapsed_s": 128.03203248420056,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50056,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -5.1400088017708185,
+      "elapsed_s": 82.80017603541636,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50057,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.8575307839539192,
+      "elapsed_s": 77.15061567907838,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50058,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -2.865964833402353,
+      "elapsed_s": 57.319296668047045,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50059,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human"
+      ],
+      "total_reward": -17.597391222542313,
+      "elapsed_s": 71.9478244508463,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50060,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.7194657477026345,
+      "elapsed_s": 94.3893149540527,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50061,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -6.912323177129306,
+      "elapsed_s": 118.2464635425861,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50062,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -11.913358230572783,
+      "elapsed_s": 98.26716461145566,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50063,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.5059721141513083,
+      "elapsed_s": 70.11944228302616,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50064,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.205570619543491,
+      "elapsed_s": 84.11141239086982,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50065,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.333804846455711,
+      "elapsed_s": 86.67609692911421,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50066,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -5.103136174144252,
+      "elapsed_s": 82.06272348288505,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50067,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.011746626233993,
+      "elapsed_s": 100.23493252467986,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50068,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -10.445926763943874,
+      "elapsed_s": 88.91853527887747,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50069,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A2:robot"
+      ],
+      "total_reward": -18.002426833873585,
+      "elapsed_s": 80.0485366774717,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50070,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -7.411179869154382,
+      "elapsed_s": 108.22359738308765,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50071,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -5.169004536070022,
+      "elapsed_s": 103.38009072140045,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50072,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A2:robot"
+      ],
+      "total_reward": -16.95293402816802,
+      "elapsed_s": 59.05868056336037,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50073,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A2:robot"
+      ],
+      "total_reward": -16.783652132628013,
+      "elapsed_s": 55.67304265256027,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50074,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot",
+        "A3:robot"
+      ],
+      "total_reward": -4.104489871440796,
+      "elapsed_s": 62.08979742881593,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50075,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.096666091118375,
+      "elapsed_s": 81.9333218223675,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50076,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.1062761767658635,
+      "elapsed_s": 62.12552353531728,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50077,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.8523695405937906,
+      "elapsed_s": 57.047390811875815,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50078,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A3:human"
+      ],
+      "total_reward": -5.486605253188465,
+      "elapsed_s": 89.73210506376928,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50079,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -5.098998805111545,
+      "elapsed_s": 101.9799761022309,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50080,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -4.696118451714886,
+      "elapsed_s": 93.92236903429772,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50081,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.7779502881519016,
+      "elapsed_s": 55.55900576303803,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50082,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.097420288382754,
+      "elapsed_s": 81.94840576765506,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50083,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.2847963845126973,
+      "elapsed_s": 65.69592769025395,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50084,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A2:robot",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -6.05284398994589,
+      "elapsed_s": 101.05687979891778,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50085,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A2:robot",
+        "A3:robot"
+      ],
+      "total_reward": -4.49708261437501,
+      "elapsed_s": 89.9416522875002,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50086,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.33542817965386,
+      "elapsed_s": 86.70856359307722,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50087,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -3.3201536908660287,
+      "elapsed_s": 66.40307381732057,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50088,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -3.4401961993737338,
+      "elapsed_s": 68.80392398747468,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50089,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.447762898989148,
+      "elapsed_s": 88.95525797978296,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50090,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.9332232257098094,
+      "elapsed_s": 78.66446451419618,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50091,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.6070505992167763,
+      "elapsed_s": 52.141011984335535,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50092,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.000676500074486,
+      "elapsed_s": 80.01353000148973,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50093,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.755405598239926,
+      "elapsed_s": 75.10811196479854,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50094,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -10.735993979170921,
+      "elapsed_s": 94.7198795834184,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50095,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.442357308453471,
+      "elapsed_s": 68.84714616906943,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50096,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -6.497230159161029,
+      "elapsed_s": 109.94460318322056,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50097,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.581731466862326,
+      "elapsed_s": 91.63462933724652,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50098,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -4.98524057549239,
+      "elapsed_s": 79.7048115098478,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50099,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -5.071725561452614,
+      "elapsed_s": 81.43451122905229,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50100,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A2:robot"
+      ],
+      "total_reward": -17.454423867395807,
+      "elapsed_s": 69.08847734791615,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50101,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.174691819996345,
+      "elapsed_s": 83.49383639992689,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50102,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -4.535822708857532,
+      "elapsed_s": 70.71645417715064,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50103,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.766431896820336,
+      "elapsed_s": 75.32863793640672,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50104,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -12.923709501267894,
+      "elapsed_s": 118.47419002535787,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50105,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -5.589055497173586,
+      "elapsed_s": 111.7811099434717,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50106,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.1608104807604267,
+      "elapsed_s": 43.21620961520854,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50107,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human"
+      ],
+      "total_reward": -19.12480275426462,
+      "elapsed_s": 102.49605508529238,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50108,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.440516413291595,
+      "elapsed_s": 68.8103282658319,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50109,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.1923787339614145,
+      "elapsed_s": 63.84757467922829,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50110,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.2782172663331615,
+      "elapsed_s": 65.56434532666323,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50111,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.4160799001501996,
+      "elapsed_s": 68.32159800300398,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50112,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -4.884222923725898,
+      "elapsed_s": 77.68445847451794,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50113,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.253501580609571,
+      "elapsed_s": 85.07003161219143,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50114,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -8.301324274107365,
+      "elapsed_s": 146.0264854821473,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50115,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -4.3333036807177825,
+      "elapsed_s": 86.66607361435565,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50116,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -12.808232998639868,
+      "elapsed_s": 136.16465997279735,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50117,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -5.149688555127602,
+      "elapsed_s": 102.99377110255205,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50118,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.595643609086297,
+      "elapsed_s": 111.91287218172593,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50119,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -6.417958167360457,
+      "elapsed_s": 128.35916334720912,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50120,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -6.757821706394067,
+      "elapsed_s": 115.15643412788133,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50121,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.9587523289916096,
+      "elapsed_s": 59.175046579832184,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50122,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -5.999140081438408,
+      "elapsed_s": 99.98280162876816,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50123,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -6.990141808371149,
+      "elapsed_s": 119.80283616742301,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50124,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.9425395499851152,
+      "elapsed_s": 58.850790999702305,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50125,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.477236809490009,
+      "elapsed_s": 89.54473618980019,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50126,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot",
+        "A4:robot"
+      ],
+      "total_reward": -5.0564559869210814,
+      "elapsed_s": 81.12911973842162,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50127,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.021258415479235,
+      "elapsed_s": 80.4251683095847,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50128,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot",
+        "A4:robot"
+      ],
+      "total_reward": -6.207681679539158,
+      "elapsed_s": 104.15363359078314,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50129,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -11.961191534607892,
+      "elapsed_s": 119.22383069215782,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50130,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:human"
+      ],
+      "total_reward": -5.60855978443879,
+      "elapsed_s": 112.17119568877581,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50131,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -5.190397793675893,
+      "elapsed_s": 83.80795587351786,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50132,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.9357891552827935,
+      "elapsed_s": 78.71578310565589,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50133,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.936386761565976,
+      "elapsed_s": 58.727735231319514,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50134,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -19.542111696684426,
+      "elapsed_s": 90.84223393368855,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50135,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -3.3326390833039112,
+      "elapsed_s": 66.65278166607823,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50136,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -4.131869665299838,
+      "elapsed_s": 82.63739330599677,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50137,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -4.452408983199654,
+      "elapsed_s": 89.0481796639931,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50138,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -11.140359610339157,
+      "elapsed_s": 102.80719220678316,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50139,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.0603718926673706,
+      "elapsed_s": 61.207437853347415,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50140,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -11.319378470949154,
+      "elapsed_s": 166.38756941898305,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50141,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -8.014903859413309,
+      "elapsed_s": 140.2980771882662,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50142,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -7.220082983796978,
+      "elapsed_s": 124.40165967593956,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50143,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -4.289323565488463,
+      "elapsed_s": 85.78647130976927,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50144,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -7.770476059815185,
+      "elapsed_s": 135.4095211963037,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50145,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.406064998035387,
+      "elapsed_s": 88.12129996070774,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50146,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -5.106207361180648,
+      "elapsed_s": 82.12414722361298,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50147,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -4.982540173334774,
+      "elapsed_s": 79.65080346669548,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50148,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -10.419295261067052,
+      "elapsed_s": 88.38590522134103,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50149,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.3964149714792082,
+      "elapsed_s": 67.92829942958417,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50150,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -2.8368366180372937,
+      "elapsed_s": 56.736732360745876,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50151,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.9820238720858536,
+      "elapsed_s": 79.64047744171707,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50152,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -4.077431327481315,
+      "elapsed_s": 81.54862654962629,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50153,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A1:human"
+      ],
+      "total_reward": -19.242453042346327,
+      "elapsed_s": 84.84906084692653,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50154,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -9.099137523760978,
+      "elapsed_s": 141.98275047521955,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50155,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.314579075302349,
+      "elapsed_s": 86.291581506047,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50156,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -7.559155747238831,
+      "elapsed_s": 111.18311494477663,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50157,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -5.724831845193954,
+      "elapsed_s": 114.49663690387908,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50158,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -5.174093511724498,
+      "elapsed_s": 83.48187023448997,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50159,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.9200541572542624,
+      "elapsed_s": 78.40108314508525,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50160,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.174517630006975,
+      "elapsed_s": 83.4903526001395,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50161,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A3:robot",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -7.34007053927672,
+      "elapsed_s": 106.80141078553439,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50162,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.378267145724747,
+      "elapsed_s": 67.56534291449493,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50163,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.867583754436069,
+      "elapsed_s": 77.35167508872138,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50164,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -6.169129890176222,
+      "elapsed_s": 83.38259780352442,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50165,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -4.381000915261871,
+      "elapsed_s": 67.62001830523741,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50166,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.189274868381515,
+      "elapsed_s": 83.78549736763031,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50167,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.5243617768994047,
+      "elapsed_s": 70.48723553798808,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50168,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:robot",
+        "A4:robot",
+        "A3:robot"
+      ],
+      "total_reward": -5.288516280569861,
+      "elapsed_s": 85.77032561139723,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50169,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot",
+        "A3:robot",
+        "A3:robot"
+      ],
+      "total_reward": -12.64434941852665,
+      "elapsed_s": 92.88698837053299,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 4
+    },
+    {
+      "seed": 50170,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.141739934808507,
+      "elapsed_s": 82.83479869617014,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50171,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:robot",
+        "A4:robot",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -4.730989480352574,
+      "elapsed_s": 74.61978960705147,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50172,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -3.2145109962473777,
+      "elapsed_s": 64.29021992494755,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50173,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -10.699868055120103,
+      "elapsed_s": 73.99736110240204,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50174,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.416850034708455,
+      "elapsed_s": 48.33700069416909,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50175,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -4.861342266626015,
+      "elapsed_s": 77.2268453325203,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50176,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -2.8454245526831397,
+      "elapsed_s": 56.9084910536628,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50177,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -2.4766557880870113,
+      "elapsed_s": 49.53311576174023,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50178,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A3:human"
+      ],
+      "total_reward": -4.503559991124286,
+      "elapsed_s": 70.07119982248571,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50179,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.771090881968534,
+      "elapsed_s": 75.42181763937066,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50180,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.567308316437362,
+      "elapsed_s": 91.34616632874724,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50181,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -8.280467704853281,
+      "elapsed_s": 125.60935409706565,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50182,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -6.008201101249244,
+      "elapsed_s": 100.16402202498487,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50183,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:robot",
+        "A3:robot",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.751494404288576,
+      "elapsed_s": 95.02988808577153,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50184,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:human"
+      ],
+      "total_reward": -5.151202322084888,
+      "elapsed_s": 103.02404644169775,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50185,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot",
+        "A3:robot"
+      ],
+      "total_reward": -7.975686049546487,
+      "elapsed_s": 119.51372099092977,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50186,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -8.882885820109573,
+      "elapsed_s": 137.65771640219145,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50187,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.9271208202456678,
+      "elapsed_s": 78.54241640491335,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50188,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.55897878640991,
+      "elapsed_s": 91.1795757281982,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50189,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -6.711876304374635,
+      "elapsed_s": 114.2375260874927,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50190,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -4.882650001634031,
+      "elapsed_s": 97.65300003268061,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50191,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.896734918667075,
+      "elapsed_s": 77.9346983733415,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50192,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.517511956516722,
+      "elapsed_s": 110.35023913033443,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50193,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -6.5264484085066545,
+      "elapsed_s": 90.52896817013308,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50194,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -8.021463168623436,
+      "elapsed_s": 120.42926337246871,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50195,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.151864714250182,
+      "elapsed_s": 103.03729428500364,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50196,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.159881870666041,
+      "elapsed_s": 63.19763741332082,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50197,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.991355934799175,
+      "elapsed_s": 99.82711869598353,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50198,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -4.093236506860932,
+      "elapsed_s": 81.86473013721864,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50199,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.097029485282225,
+      "elapsed_s": 61.9405897056445,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50200,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.644130674971589,
+      "elapsed_s": 92.88261349943181,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50201,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:robot",
+        "A3:robot",
+        "A4:robot",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -15.046584417773811,
+      "elapsed_s": 140.93168835547624,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 4
+    },
+    {
+      "seed": 50202,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -2.6450099017734834,
+      "elapsed_s": 52.90019803546967,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50203,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.379537017855277,
+      "elapsed_s": 67.59074035710555,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50204,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -11.863632902357121,
+      "elapsed_s": 117.27265804714241,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50205,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -3.383428412989472,
+      "elapsed_s": 67.66856825978944,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50206,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.356439221526968,
+      "elapsed_s": 107.12878443053935,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50207,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -10.105397718276983,
+      "elapsed_s": 82.10795436553965,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50208,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.0812833778574418,
+      "elapsed_s": 61.62566755714883,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50209,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human"
+      ],
+      "total_reward": -17.230838029219477,
+      "elapsed_s": 64.61676058438948,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50210,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -7.037809703471202,
+      "elapsed_s": 120.75619406942405,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50211,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.3592954060450446,
+      "elapsed_s": 47.18590812090089,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50212,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.9852950537107006,
+      "elapsed_s": 79.70590107421403,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50213,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.477411972357827,
+      "elapsed_s": 69.54823944715656,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50214,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -4.773372858446216,
+      "elapsed_s": 95.46745716892431,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50215,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human"
+      ],
+      "total_reward": -19.081610041938294,
+      "elapsed_s": 101.63220083876595,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50216,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.5609012254132706,
+      "elapsed_s": 51.218024508265415,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50217,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -10.53156971608972,
+      "elapsed_s": 90.63139432179437,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50218,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -3.5276767915215657,
+      "elapsed_s": 70.5535358304313,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50219,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.492908885862587,
+      "elapsed_s": 89.85817771725173,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50220,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.904066224521562,
+      "elapsed_s": 58.08132449043124,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50221,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.784405736320957,
+      "elapsed_s": 75.68811472641914,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50222,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -3.20858578526355,
+      "elapsed_s": 64.171715705271,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50223,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.657140290492368,
+      "elapsed_s": 93.14280580984736,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50224,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.0823752377954614,
+      "elapsed_s": 61.64750475590923,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50225,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.241992847774765,
+      "elapsed_s": 64.83985695549529,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50226,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.152803569544326,
+      "elapsed_s": 83.05607139088652,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50227,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.613941271601255,
+      "elapsed_s": 72.27882543202509,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50228,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -3.8759487487765787,
+      "elapsed_s": 77.51897497553156,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50229,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -6.273736141774252,
+      "elapsed_s": 105.47472283548504,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50230,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.7633289846041196,
+      "elapsed_s": 55.2665796920824,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50231,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:robot",
+        "A3:robot",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.6267042734806445,
+      "elapsed_s": 92.53408546961289,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50232,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -7.114148318933102,
+      "elapsed_s": 102.28296637866204,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50233,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -8.292449118574654,
+      "elapsed_s": 125.84898237149307,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50234,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -3.8234688207567986,
+      "elapsed_s": 76.46937641513597,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50235,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -6.774872857712406,
+      "elapsed_s": 115.49745715424814,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50236,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.634064434325866,
+      "elapsed_s": 72.68128868651733,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50237,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -14.846341295834954,
+      "elapsed_s": 136.92682591669907,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 4
+    },
+    {
+      "seed": 50238,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.583185452734257,
+      "elapsed_s": 91.66370905468513,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50239,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.4423794130156935,
+      "elapsed_s": 68.84758826031387,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50240,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.654958044711496,
+      "elapsed_s": 93.09916089422993,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50241,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -6.186668390124123,
+      "elapsed_s": 103.73336780248246,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50242,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -9.809706679437227,
+      "elapsed_s": 76.19413358874452,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50243,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -13.858031235254908,
+      "elapsed_s": 117.16062470509814,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 4
+    },
+    {
+      "seed": 50244,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -7.394969796097493,
+      "elapsed_s": 127.89939592194983,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50245,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.3729833768095077,
+      "elapsed_s": 47.45966753619015,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50246,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.9353139124184713,
+      "elapsed_s": 78.70627824836941,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50247,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -4.23460184382828,
+      "elapsed_s": 84.69203687656561,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50248,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -4.440485846994105,
+      "elapsed_s": 88.8097169398821,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50249,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -14.127639930405376,
+      "elapsed_s": 162.55279860810748,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50250,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -6.387631568184185,
+      "elapsed_s": 107.75263136368369,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50251,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -7.376928897362656,
+      "elapsed_s": 127.53857794725312,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50252,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -3.9445211137914677,
+      "elapsed_s": 78.89042227582935,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50253,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.380866579016442,
+      "elapsed_s": 67.61733158032885,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50254,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.8602761697598025,
+      "elapsed_s": 57.20552339519605,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50255,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.1637257173765976,
+      "elapsed_s": 63.27451434753195,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50256,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.0814433428104877,
+      "elapsed_s": 61.628866856209754,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50257,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.430955226936728,
+      "elapsed_s": 68.61910453873456,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50258,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.9510138826452383,
+      "elapsed_s": 59.020277652904774,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50259,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -7.776922266288365,
+      "elapsed_s": 115.53844532576727,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50260,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A2:robot",
+        "A3:robot"
+      ],
+      "total_reward": -3.496186269034083,
+      "elapsed_s": 69.92372538068166,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50261,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -4.521049624606157,
+      "elapsed_s": 90.42099249212312,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50262,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A2:robot"
+      ],
+      "total_reward": -15.662733223375918,
+      "elapsed_s": 33.25466446751837,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50263,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -4.636266982357859,
+      "elapsed_s": 92.72533964715718,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50264,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.145489159300848,
+      "elapsed_s": 82.90978318601697,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50265,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.6364329452881075,
+      "elapsed_s": 72.72865890576216,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50266,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.1204405116718767,
+      "elapsed_s": 62.40881023343752,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50267,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.6748519808916726,
+      "elapsed_s": 73.49703961783345,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50268,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A4:robot"
+      ],
+      "total_reward": -8.27892943364516,
+      "elapsed_s": 105.57858867290322,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50269,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -7.529909909872287,
+      "elapsed_s": 130.59819819744575,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50270,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -4.879247447616347,
+      "elapsed_s": 77.58494895232695,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50271,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -5.80834309842586,
+      "elapsed_s": 116.16686196851718,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50272,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.375796101212096,
+      "elapsed_s": 67.51592202424192,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50273,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -12.579855009667472,
+      "elapsed_s": 111.59710019334943,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50274,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -10.807310040330153,
+      "elapsed_s": 76.14620080660305,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50275,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.193017563362005,
+      "elapsed_s": 63.86035126724009,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50276,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.006230399033791,
+      "elapsed_s": 80.12460798067583,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50277,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.684167833136729,
+      "elapsed_s": 53.68335666273458,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50278,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -3.0665541366296356,
+      "elapsed_s": 61.33108273259271,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50279,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.607947828080598,
+      "elapsed_s": 72.15895656161197,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50280,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:robot",
+        "A4:robot"
+      ],
+      "total_reward": -7.604336999838641,
+      "elapsed_s": 112.08673999677282,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50281,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A3:robot",
+        "A4:human"
+      ],
+      "total_reward": -6.297942490925506,
+      "elapsed_s": 105.95884981851012,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50282,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -6.866774391424756,
+      "elapsed_s": 137.3354878284951,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50283,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.516250362474833,
+      "elapsed_s": 90.32500724949665,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50284,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -7.710094927885592,
+      "elapsed_s": 134.20189855771184,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50285,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.536468022578265,
+      "elapsed_s": 70.7293604515653,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50286,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -3.1163855817785366,
+      "elapsed_s": 62.327711635570736,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50287,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -2.4156140999802016,
+      "elapsed_s": 48.31228199960403,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50288,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.383235792183088,
+      "elapsed_s": 87.66471584366177,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50289,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.682071067093116,
+      "elapsed_s": 93.64142134186233,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50290,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -10.802420004704778,
+      "elapsed_s": 96.04840009409556,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50291,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.960648264459078,
+      "elapsed_s": 79.21296528918155,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50292,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:robot",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -4.3949619752062175,
+      "elapsed_s": 87.89923950412435,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50293,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -11.902358154138188,
+      "elapsed_s": 118.04716308276375,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50294,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -3.3653724991862752,
+      "elapsed_s": 67.3074499837255,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50295,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -3.7625211737032673,
+      "elapsed_s": 75.25042347406534,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50296,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.341446980883756,
+      "elapsed_s": 86.82893961767513,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50297,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -7.166644703528908,
+      "elapsed_s": 123.33289407057816,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50298,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.82306795686746,
+      "elapsed_s": 56.4613591373492,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50299,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -5.3333760007395865,
+      "elapsed_s": 86.66752001479172,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50300,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -9.553131421375598,
+      "elapsed_s": 71.06262842751197,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50301,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot",
+        "A3:robot"
+      ],
+      "total_reward": -4.312384303851653,
+      "elapsed_s": 66.24768607703305,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50302,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.6431711156800146,
+      "elapsed_s": 72.8634223136003,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50303,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -3.4285160528536567,
+      "elapsed_s": 68.57032105707313,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50304,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -6.497841659501,
+      "elapsed_s": 109.95683319002,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50305,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -5.151815701765613,
+      "elapsed_s": 83.03631403531224,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50306,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -4.263693496543772,
+      "elapsed_s": 85.27386993087545,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50307,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:robot",
+        "A2:robot",
+        "A2:robot",
+        "A3:robot",
+        "A3:robot"
+      ],
+      "total_reward": -12.132799010841698,
+      "elapsed_s": 102.65598021683395,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50308,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.956085798708841,
+      "elapsed_s": 59.12171597417682,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50309,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -2.6451939427655087,
+      "elapsed_s": 52.903878855310175,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50310,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -7.3613091020117505,
+      "elapsed_s": 127.226182040235,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50311,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -9.383361963508047,
+      "elapsed_s": 127.66723927016095,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50312,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -6.967109793414766,
+      "elapsed_s": 119.3421958682953,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50313,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.727972922185656,
+      "elapsed_s": 74.55945844371311,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50314,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -7.38785189565109,
+      "elapsed_s": 127.7570379130218,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50315,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.3429255654170253,
+      "elapsed_s": 66.8585113083405,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50316,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.165862405429671,
+      "elapsed_s": 83.3172481085934,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50317,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -6.309832026581069,
+      "elapsed_s": 86.19664053162138,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50318,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.3257759339426274,
+      "elapsed_s": 66.51551867885254,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50319,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -4.5956336355520895,
+      "elapsed_s": 91.91267271104178,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50320,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.5415623420109257,
+      "elapsed_s": 70.83124684021851,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50321,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -4.475274519067574,
+      "elapsed_s": 89.50549038135145,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50322,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A2:robot",
+        "A3:robot"
+      ],
+      "total_reward": -3.63367329517608,
+      "elapsed_s": 72.6734659035216,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50323,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -6.478678285097706,
+      "elapsed_s": 109.57356570195414,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50324,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -4.876441916525518,
+      "elapsed_s": 97.52883833051037,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50325,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -3.2112075860509877,
+      "elapsed_s": 64.22415172101975,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50326,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A4:robot"
+      ],
+      "total_reward": -6.582021405142605,
+      "elapsed_s": 91.64042810285211,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50327,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.3009673281710934,
+      "elapsed_s": 66.01934656342186,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50328,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -3.4526512045978746,
+      "elapsed_s": 69.05302409195748,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50329,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.682516626584774,
+      "elapsed_s": 73.65033253169548,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50330,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.932891543475286,
+      "elapsed_s": 58.657830869505716,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50331,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -5.3618886566484,
+      "elapsed_s": 107.23777313296799,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50332,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.857714636081881,
+      "elapsed_s": 77.15429272163763,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50333,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:robot",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -6.341849059100383,
+      "elapsed_s": 106.83698118200765,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50334,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -4.291613664867502,
+      "elapsed_s": 85.83227329735006,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50335,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.186207549075133,
+      "elapsed_s": 83.72415098150267,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50336,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.275956938800332,
+      "elapsed_s": 85.51913877600663,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50337,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -4.5129359859787055,
+      "elapsed_s": 90.25871971957412,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50338,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.629959120534153,
+      "elapsed_s": 92.59918241068306,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50339,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.219107259695566,
+      "elapsed_s": 64.38214519391133,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50340,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.614783663937038,
+      "elapsed_s": 52.295673278740765,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50341,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -6.147689105428355,
+      "elapsed_s": 102.95378210856708,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50342,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A2:robot",
+        "A4:robot"
+      ],
+      "total_reward": -4.551732141520704,
+      "elapsed_s": 91.03464283041409,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50343,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.8624933084189905,
+      "elapsed_s": 77.24986616837981,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50344,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -4.99499597975086,
+      "elapsed_s": 99.89991959501721,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50345,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.933453562870934,
+      "elapsed_s": 58.66907125741868,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50346,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:robot",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -3.3269065058900704,
+      "elapsed_s": 66.53813011780142,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50347,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -3.8379886969408488,
+      "elapsed_s": 76.75977393881696,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50348,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -5.504575893710053,
+      "elapsed_s": 90.09151787420106,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50349,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.354515224245227,
+      "elapsed_s": 87.09030448490454,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50350,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.9448467597303134,
+      "elapsed_s": 78.89693519460627,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50351,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.222853595338587,
+      "elapsed_s": 64.45707190677174,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50352,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -7.702599092760468,
+      "elapsed_s": 134.05198185520936,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50353,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.428999650425456,
+      "elapsed_s": 68.5799930085091,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50354,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.262934754121321,
+      "elapsed_s": 85.25869508242644,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50355,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A4:robot",
+        "A4:robot",
+        "A3:robot",
+        "A3:robot"
+      ],
+      "total_reward": -16.353825214302052,
+      "elapsed_s": 147.0765042860411,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 5
+    },
+    {
+      "seed": 50356,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:robot",
+        "A4:robot"
+      ],
+      "total_reward": -3.3213663925284425,
+      "elapsed_s": 66.42732785056884,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50357,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -6.002932082758429,
+      "elapsed_s": 120.05864165516857,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50358,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -12.733053433074563,
+      "elapsed_s": 114.66106866149127,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50359,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -5.500290457981132,
+      "elapsed_s": 110.00580915962266,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50360,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -3.8543800511324466,
+      "elapsed_s": 77.08760102264893,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50361,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -6.5623301659630195,
+      "elapsed_s": 91.24660331926037,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50362,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.32703721806128,
+      "elapsed_s": 86.54074436122559,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50363,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -7.158995816064206,
+      "elapsed_s": 103.17991632128411,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50364,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -11.44102396467586,
+      "elapsed_s": 108.82047929351724,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50365,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.8091088835637636,
+      "elapsed_s": 76.18217767127527,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50366,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.989924415790976,
+      "elapsed_s": 79.79848831581953,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50367,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.3792908652275564,
+      "elapsed_s": 67.58581730455114,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50368,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A2:robot"
+      ],
+      "total_reward": -18.11744753555759,
+      "elapsed_s": 82.34895071115183,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50369,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -10.588081823481557,
+      "elapsed_s": 151.76163646963116,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50370,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -7.349190279054694,
+      "elapsed_s": 126.98380558109386,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50371,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.8485396332149415,
+      "elapsed_s": 96.97079266429881,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50372,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A2:robot"
+      ],
+      "total_reward": -17.567422539681278,
+      "elapsed_s": 71.34845079362557,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50373,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -3.856824321428935,
+      "elapsed_s": 77.13648642857869,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50374,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -4.61157967687195,
+      "elapsed_s": 92.23159353743901,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50375,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -5.541801537345563,
+      "elapsed_s": 90.83603074691126,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50376,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human"
+      ],
+      "total_reward": -7.561446361518813,
+      "elapsed_s": 131.22892723037623,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50377,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:robot"
+      ],
+      "total_reward": -3.8385972448769157,
+      "elapsed_s": 76.77194489753832,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50378,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.263102412865238,
+      "elapsed_s": 85.26204825730477,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50379,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -4.453851933377332,
+      "elapsed_s": 89.07703866754665,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50380,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -2.2564657489338105,
+      "elapsed_s": 45.12931497867621,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50381,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -2.987826603346163,
+      "elapsed_s": 59.756532066923256,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50382,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -12.29902040348527,
+      "elapsed_s": 125.98040806970542,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50383,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -10.619853387299386,
+      "elapsed_s": 92.39706774598773,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50384,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.3166325104898036,
+      "elapsed_s": 46.33265020979607,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50385,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -9.219982760987794,
+      "elapsed_s": 64.39965521975589,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50386,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -7.778050362826809,
+      "elapsed_s": 135.56100725653616,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50387,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human"
+      ],
+      "total_reward": -6.732691547977867,
+      "elapsed_s": 114.65383095955731,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50388,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -4.088889262358737,
+      "elapsed_s": 81.77778524717473,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50389,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot",
+        "A2:robot"
+      ],
+      "total_reward": -12.423520826042097,
+      "elapsed_s": 108.47041652084194,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 3
+    },
+    {
+      "seed": 50390,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:robot",
+        "A4:robot",
+        "A2:robot"
+      ],
+      "total_reward": -6.8369388372903135,
+      "elapsed_s": 116.73877674580626,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50391,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A3:human",
+        "A4:robot"
+      ],
+      "total_reward": -3.5787893303541125,
+      "elapsed_s": 71.57578660708224,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50392,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A3:robot"
+      ],
+      "total_reward": -7.024344898665061,
+      "elapsed_s": 100.48689797330121,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50393,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A3:robot"
+      ],
+      "total_reward": -6.8230169229712185,
+      "elapsed_s": 116.46033845942436,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50394,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -3.6238025784170453,
+      "elapsed_s": 72.4760515683409,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50395,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A4:human",
+        "A3:robot",
+        "A3:robot",
+        "A2:robot"
+      ],
+      "total_reward": -10.920166427795834,
+      "elapsed_s": 98.40332855591669,
+      "complete": false,
+      "completed_tasks": 3,
+      "failed_attempts": 2
+    },
+    {
+      "seed": 50396,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -5.230439227513179,
+      "elapsed_s": 84.60878455026358,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 1
+    },
+    {
+      "seed": 50397,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A1:human",
+        "A3:human",
+        "A4:human",
+        "A2:robot"
+      ],
+      "total_reward": -3.3256760775620013,
+      "elapsed_s": 66.51352155124002,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50398,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A4:human",
+        "A3:human"
+      ],
+      "total_reward": -5.641329389758551,
+      "elapsed_s": 112.82658779517101,
+      "complete": true,
+      "completed_tasks": 4,
+      "failed_attempts": 0
+    },
+    {
+      "seed": 50399,
+      "policy": "ppo_surrogate",
+      "actions": [
+        "A2:robot",
+        "A1:human",
+        "A1:human"
+      ],
+      "total_reward": -18.960186252358273,
+      "elapsed_s": 99.20372504716548,
+      "complete": false,
+      "completed_tasks": 1,
+      "failed_attempts": 2
+    }
+  ],
+  "accepted": true
+}

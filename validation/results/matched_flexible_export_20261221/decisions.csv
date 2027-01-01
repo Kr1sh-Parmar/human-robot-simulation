@@ -1,0 +1,9 @@
+trial_id,condition,seed,decision_index,tick,policy_id,leader_id,selected_action_id,decision_reason,authority_mode,previous_leader_id,authority_reason,switched,disagreement
+adaptive_risk--42,adaptive_risk,42,0,300,synthetic_human_proposal,human,A2:robot,minimum_human_preference_adjusted_loss,adaptive,human,proposal_agreement_keep_incumbent,False,False
+adaptive_risk--42,adaptive_risk,42,1,11300,synthetic_human_proposal,human,A1:human,minimum_human_preference_adjusted_loss,adaptive,human,proposal_agreement_keep_incumbent,False,False
+adaptive_risk--42,adaptive_risk,42,2,22650,synthetic_human_proposal,human,A3:human,minimum_human_preference_adjusted_loss,adaptive,human,proposal_agreement_keep_incumbent,False,False
+adaptive_risk--42,adaptive_risk,42,3,31800,synthetic_human_proposal,human,A4:robot,minimum_human_preference_adjusted_loss,adaptive,human,proposal_agreement_keep_incumbent,False,False
+fixed_robot_risk--42,fixed_robot_risk,42,0,300,risk_sensitive,robot,A2:robot,minimum_finite_distribution_risk,fixed_robot,human,fixed_preferred_available,True,False
+fixed_robot_risk--42,fixed_robot_risk,42,1,11300,risk_sensitive,robot,A1:human,minimum_finite_distribution_risk,fixed_robot,robot,fixed_preferred_available,False,False
+fixed_robot_risk--42,fixed_robot_risk,42,2,22650,risk_sensitive,robot,A3:human,minimum_finite_distribution_risk,fixed_robot,robot,fixed_preferred_available,False,False
+fixed_robot_risk--42,fixed_robot_risk,42,3,31800,risk_sensitive,robot,A4:robot,minimum_finite_distribution_risk,fixed_robot,robot,fixed_preferred_available,False,False

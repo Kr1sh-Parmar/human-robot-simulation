@@ -1,0 +1,17 @@
+trial_id,condition,seed,decision_index,tick,leader_id,available,expected_loss,tail_loss,common_score,switch_cost,adjusted_score,reason,policy_id,selected_action_id
+adaptive_risk--42,adaptive_risk,42,0,300,human,True,21.01779760101376,34.758181329377976,27.88798946519587,0.0,27.88798946519587,scored_dispatch,synthetic_human_proposal,A2:robot
+adaptive_risk--42,adaptive_risk,42,0,300,robot,True,21.01779760101376,34.758181329377976,27.88798946519587,0.5,28.38798946519587,scored_dispatch,risk_sensitive,A2:robot
+adaptive_risk--42,adaptive_risk,42,1,11300,human,True,23.241997334459732,38.06464592153108,30.653321627995407,0.0,30.653321627995407,scored_dispatch,synthetic_human_proposal,A1:human
+adaptive_risk--42,adaptive_risk,42,1,11300,robot,True,23.241997334459732,38.06464592153108,30.653321627995407,0.5,31.153321627995407,scored_dispatch,risk_sensitive,A1:human
+adaptive_risk--42,adaptive_risk,42,2,22650,human,True,16.569398134121812,28.14525214507176,22.357325139596785,0.0,22.357325139596785,scored_dispatch,synthetic_human_proposal,A3:human
+adaptive_risk--42,adaptive_risk,42,2,22650,robot,True,16.569398134121812,28.14525214507176,22.357325139596785,0.5,22.857325139596785,scored_dispatch,risk_sensitive,A3:human
+adaptive_risk--42,adaptive_risk,42,3,31800,human,True,17.681498000844805,29.798484441148318,23.73999122099656,0.0,23.73999122099656,scored_dispatch,synthetic_human_proposal,A4:robot
+adaptive_risk--42,adaptive_risk,42,3,31800,robot,True,17.681498000844805,29.798484441148318,23.73999122099656,0.5,24.23999122099656,scored_dispatch,risk_sensitive,A4:robot
+fixed_robot_risk--42,fixed_robot_risk,42,0,300,human,True,21.01779760101376,34.758181329377976,27.88798946519587,0.0,27.88798946519587,scored_dispatch,synthetic_human_proposal,A2:robot
+fixed_robot_risk--42,fixed_robot_risk,42,0,300,robot,True,21.01779760101376,34.758181329377976,27.88798946519587,0.5,28.38798946519587,scored_dispatch,risk_sensitive,A2:robot
+fixed_robot_risk--42,fixed_robot_risk,42,1,11300,human,True,23.241997334459732,38.06464592153108,30.653321627995407,0.5,31.153321627995407,scored_dispatch,synthetic_human_proposal,A1:human
+fixed_robot_risk--42,fixed_robot_risk,42,1,11300,robot,True,23.241997334459732,38.06464592153108,30.653321627995407,0.0,30.653321627995407,scored_dispatch,risk_sensitive,A1:human
+fixed_robot_risk--42,fixed_robot_risk,42,2,22650,human,True,16.569398134121812,28.14525214507176,22.357325139596785,0.5,22.857325139596785,scored_dispatch,synthetic_human_proposal,A3:human
+fixed_robot_risk--42,fixed_robot_risk,42,2,22650,robot,True,16.569398134121812,28.14525214507176,22.357325139596785,0.0,22.357325139596785,scored_dispatch,risk_sensitive,A3:human
+fixed_robot_risk--42,fixed_robot_risk,42,3,31800,human,True,17.681498000844805,29.798484441148318,23.73999122099656,0.5,24.23999122099656,scored_dispatch,synthetic_human_proposal,A4:robot
+fixed_robot_risk--42,fixed_robot_risk,42,3,31800,robot,True,17.681498000844805,29.798484441148318,23.73999122099656,0.0,23.73999122099656,scored_dispatch,risk_sensitive,A4:robot

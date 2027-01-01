@@ -1,0 +1,795 @@
+{
+  "manifest_sha256": "93f691a15576bae2d680496c2229d0c2e2254f749cfa3206d0c5a963c019e83e",
+  "expected_trials": 8,
+  "retained_trials": 8,
+  "complete": true,
+  "pause_requested": false,
+  "rows": [
+    {
+      "trial": {
+        "id": "adaptive_risk--916703",
+        "condition": "adaptive_risk",
+        "seed": 916703,
+        "config": {
+          "schema_version": 1,
+          "name": "adaptive_risk seed 916703",
+          "seed": 916703,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "adaptive",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_absences": [
+                [
+                  0,
+                  10750
+                ]
+              ],
+              "human_right_block": true,
+              "parallel": false,
+              "robot_grasp_fault": {
+                "attempts": [
+                  1
+                ],
+                "probability": 1.0,
+                "tasks": [
+                  "A2"
+                ]
+              },
+              "sensor_delay_ticks": 113,
+              "sensor_duration_noise_log_sd": 0.16,
+              "sensor_missing_probability": 0.3,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.5
+              }
+            },
+            "human_behaviour": {
+              "id": "empirical_timing_worker",
+              "version": "1",
+              "parameters": {
+                "behaviour": {
+                  "initial_fatigue": 0.46,
+                  "initial_skill": 0.58
+                },
+                "fit": {
+                  "between_log_variance": 0.02039644352203136,
+                  "count": 721,
+                  "mu": 1.936116988236189,
+                  "training_mean_s": 7.302357836338419,
+                  "training_median_s": 7.0,
+                  "training_sd_s": 2.6013046917946943,
+                  "training_workers": [
+                    "CW1",
+                    "CW2",
+                    "CW3"
+                  ],
+                  "within_log_variance": 0.09096161757484689
+                }
+              }
+            }
+          }
+        },
+        "config_sha256": "aea436d52dd9b8ba848a84d5bcf7b8d48bb603df1df8180ebcd4f00cc134e8b4"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 112.704,
+        "attempts": 5,
+        "failed_attempts": 1,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.2414708424102437,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 264.37592850002693
+    },
+    {
+      "trial": {
+        "id": "fixed_mean--916703",
+        "condition": "fixed_mean",
+        "seed": 916703,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_mean seed 916703",
+          "seed": 916703,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_absences": [
+                [
+                  0,
+                  10750
+                ]
+              ],
+              "human_right_block": true,
+              "parallel": false,
+              "robot_grasp_fault": {
+                "attempts": [
+                  1
+                ],
+                "probability": 1.0,
+                "tasks": [
+                  "A2"
+                ]
+              },
+              "sensor_delay_ticks": 113,
+              "sensor_duration_noise_log_sd": 0.16,
+              "sensor_missing_probability": 0.3,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.0
+              }
+            },
+            "human_behaviour": {
+              "id": "empirical_timing_worker",
+              "version": "1",
+              "parameters": {
+                "behaviour": {
+                  "initial_fatigue": 0.46,
+                  "initial_skill": 0.58
+                },
+                "fit": {
+                  "between_log_variance": 0.02039644352203136,
+                  "count": 721,
+                  "mu": 1.936116988236189,
+                  "training_mean_s": 7.302357836338419,
+                  "training_median_s": 7.0,
+                  "training_sd_s": 2.6013046917946943,
+                  "training_workers": [
+                    "CW1",
+                    "CW2",
+                    "CW3"
+                  ],
+                  "within_log_variance": 0.09096161757484689
+                }
+              }
+            }
+          }
+        },
+        "config_sha256": "b838cc650e528d09f1637db162bfce4968556ab2df10a3f2529d605b838bef2e"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 112.704,
+        "attempts": 5,
+        "failed_attempts": 1,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.2414708424102437,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 264.59975650004344
+    },
+    {
+      "trial": {
+        "id": "fixed_priority--916703",
+        "condition": "fixed_priority",
+        "seed": 916703,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_priority seed 916703",
+          "seed": 916703,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_absences": [
+                [
+                  0,
+                  10750
+                ]
+              ],
+              "human_right_block": true,
+              "parallel": false,
+              "robot_grasp_fault": {
+                "attempts": [
+                  1
+                ],
+                "probability": 1.0,
+                "tasks": [
+                  "A2"
+                ]
+              },
+              "sensor_delay_ticks": 113,
+              "sensor_duration_noise_log_sd": 0.16,
+              "sensor_missing_probability": 0.3,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "robot_first",
+              "version": "1",
+              "parameters": {}
+            },
+            "human_behaviour": {
+              "id": "empirical_timing_worker",
+              "version": "1",
+              "parameters": {
+                "behaviour": {
+                  "initial_fatigue": 0.46,
+                  "initial_skill": 0.58
+                },
+                "fit": {
+                  "between_log_variance": 0.02039644352203136,
+                  "count": 721,
+                  "mu": 1.936116988236189,
+                  "training_mean_s": 7.302357836338419,
+                  "training_median_s": 7.0,
+                  "training_sd_s": 2.6013046917946943,
+                  "training_workers": [
+                    "CW1",
+                    "CW2",
+                    "CW3"
+                  ],
+                  "within_log_variance": 0.09096161757484689
+                }
+              }
+            }
+          }
+        },
+        "config_sha256": "a2e9c95f103fb32d645703fabdb8893b813f8f67b6577d0b7225611f58bd3f57"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 109.454,
+        "attempts": 5,
+        "failed_attempts": 1,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.23807398646687172,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 274.6209244999918
+    },
+    {
+      "trial": {
+        "id": "fixed_risk--916703",
+        "condition": "fixed_risk",
+        "seed": 916703,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_risk seed 916703",
+          "seed": 916703,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_absences": [
+                [
+                  0,
+                  10750
+                ]
+              ],
+              "human_right_block": true,
+              "parallel": false,
+              "robot_grasp_fault": {
+                "attempts": [
+                  1
+                ],
+                "probability": 1.0,
+                "tasks": [
+                  "A2"
+                ]
+              },
+              "sensor_delay_ticks": 113,
+              "sensor_duration_noise_log_sd": 0.16,
+              "sensor_missing_probability": 0.3,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.5
+              }
+            },
+            "human_behaviour": {
+              "id": "empirical_timing_worker",
+              "version": "1",
+              "parameters": {
+                "behaviour": {
+                  "initial_fatigue": 0.46,
+                  "initial_skill": 0.58
+                },
+                "fit": {
+                  "between_log_variance": 0.02039644352203136,
+                  "count": 721,
+                  "mu": 1.936116988236189,
+                  "training_mean_s": 7.302357836338419,
+                  "training_median_s": 7.0,
+                  "training_sd_s": 2.6013046917946943,
+                  "training_workers": [
+                    "CW1",
+                    "CW2",
+                    "CW3"
+                  ],
+                  "within_log_variance": 0.09096161757484689
+                }
+              }
+            }
+          }
+        },
+        "config_sha256": "131d707c33e1f22bdbf7efb6f16804111bcbd53a7610e51ff021aa751c99180e"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 112.704,
+        "attempts": 5,
+        "failed_attempts": 1,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.2414708424102437,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 264.8596797999926
+    },
+    {
+      "trial": {
+        "id": "adaptive_risk--916729",
+        "condition": "adaptive_risk",
+        "seed": 916729,
+        "config": {
+          "schema_version": 1,
+          "name": "adaptive_risk seed 916729",
+          "seed": 916729,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "adaptive",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_absences": [
+                [
+                  0,
+                  10750
+                ]
+              ],
+              "human_right_block": true,
+              "parallel": false,
+              "robot_grasp_fault": {
+                "attempts": [
+                  1
+                ],
+                "probability": 1.0,
+                "tasks": [
+                  "A2"
+                ]
+              },
+              "sensor_delay_ticks": 113,
+              "sensor_duration_noise_log_sd": 0.16,
+              "sensor_missing_probability": 0.3,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.5
+              }
+            },
+            "human_behaviour": {
+              "id": "empirical_timing_worker",
+              "version": "1",
+              "parameters": {
+                "behaviour": {
+                  "initial_fatigue": 0.46,
+                  "initial_skill": 0.58
+                },
+                "fit": {
+                  "between_log_variance": 0.02039644352203136,
+                  "count": 721,
+                  "mu": 1.936116988236189,
+                  "training_mean_s": 7.302357836338419,
+                  "training_median_s": 7.0,
+                  "training_sd_s": 2.6013046917946943,
+                  "training_workers": [
+                    "CW1",
+                    "CW2",
+                    "CW3"
+                  ],
+                  "within_log_variance": 0.09096161757484689
+                }
+              }
+            }
+          }
+        },
+        "config_sha256": "96608420a138a5b99fa416549e956a73961a88654fb600e5c8c97ccc2bc06b4a"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 147.154,
+        "attempts": 5,
+        "failed_attempts": 1,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.2414708811429805,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 343.04994050000096
+    },
+    {
+      "trial": {
+        "id": "fixed_mean--916729",
+        "condition": "fixed_mean",
+        "seed": 916729,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_mean seed 916729",
+          "seed": 916729,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_absences": [
+                [
+                  0,
+                  10750
+                ]
+              ],
+              "human_right_block": true,
+              "parallel": false,
+              "robot_grasp_fault": {
+                "attempts": [
+                  1
+                ],
+                "probability": 1.0,
+                "tasks": [
+                  "A2"
+                ]
+              },
+              "sensor_delay_ticks": 113,
+              "sensor_duration_noise_log_sd": 0.16,
+              "sensor_missing_probability": 0.3,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.0
+              }
+            },
+            "human_behaviour": {
+              "id": "empirical_timing_worker",
+              "version": "1",
+              "parameters": {
+                "behaviour": {
+                  "initial_fatigue": 0.46,
+                  "initial_skill": 0.58
+                },
+                "fit": {
+                  "between_log_variance": 0.02039644352203136,
+                  "count": 721,
+                  "mu": 1.936116988236189,
+                  "training_mean_s": 7.302357836338419,
+                  "training_median_s": 7.0,
+                  "training_sd_s": 2.6013046917946943,
+                  "training_workers": [
+                    "CW1",
+                    "CW2",
+                    "CW3"
+                  ],
+                  "within_log_variance": 0.09096161757484689
+                }
+              }
+            }
+          }
+        },
+        "config_sha256": "8f14be1fdb5830910bd01051d288fae923c3a4424565efd5cc8505f92755b682"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 147.154,
+        "attempts": 5,
+        "failed_attempts": 1,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.2414708811429805,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 343.6615728000179
+    },
+    {
+      "trial": {
+        "id": "fixed_priority--916729",
+        "condition": "fixed_priority",
+        "seed": 916729,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_priority seed 916729",
+          "seed": 916729,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_absences": [
+                [
+                  0,
+                  10750
+                ]
+              ],
+              "human_right_block": true,
+              "parallel": false,
+              "robot_grasp_fault": {
+                "attempts": [
+                  1
+                ],
+                "probability": 1.0,
+                "tasks": [
+                  "A2"
+                ]
+              },
+              "sensor_delay_ticks": 113,
+              "sensor_duration_noise_log_sd": 0.16,
+              "sensor_missing_probability": 0.3,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "robot_first",
+              "version": "1",
+              "parameters": {}
+            },
+            "human_behaviour": {
+              "id": "empirical_timing_worker",
+              "version": "1",
+              "parameters": {
+                "behaviour": {
+                  "initial_fatigue": 0.46,
+                  "initial_skill": 0.58
+                },
+                "fit": {
+                  "between_log_variance": 0.02039644352203136,
+                  "count": 721,
+                  "mu": 1.936116988236189,
+                  "training_mean_s": 7.302357836338419,
+                  "training_median_s": 7.0,
+                  "training_sd_s": 2.6013046917946943,
+                  "training_workers": [
+                    "CW1",
+                    "CW2",
+                    "CW3"
+                  ],
+                  "within_log_variance": 0.09096161757484689
+                }
+              }
+            }
+          }
+        },
+        "config_sha256": "55c6f2050592123b68d35b636ca71f7fbb320533ae6c39d431a47ab128fcf1c5"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 109.454,
+        "attempts": 5,
+        "failed_attempts": 1,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.23807401424148517,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 294.8537882999517
+    },
+    {
+      "trial": {
+        "id": "fixed_risk--916729",
+        "condition": "fixed_risk",
+        "seed": 916729,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_risk seed 916729",
+          "seed": 916729,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "duration_observation_mode": "successful_only",
+              "expanded_capabilities": true,
+              "human_absences": [
+                [
+                  0,
+                  10750
+                ]
+              ],
+              "human_right_block": true,
+              "parallel": false,
+              "robot_grasp_fault": {
+                "attempts": [
+                  1
+                ],
+                "probability": 1.0,
+                "tasks": [
+                  "A2"
+                ]
+              },
+              "sensor_delay_ticks": 113,
+              "sensor_duration_noise_log_sd": 0.16,
+              "sensor_missing_probability": 0.3,
+              "worker_pacing": true,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {
+                "failure_penalty_s": 100.0,
+                "risk_weight": 0.5
+              }
+            },
+            "human_behaviour": {
+              "id": "empirical_timing_worker",
+              "version": "1",
+              "parameters": {
+                "behaviour": {
+                  "initial_fatigue": 0.46,
+                  "initial_skill": 0.58
+                },
+                "fit": {
+                  "between_log_variance": 0.02039644352203136,
+                  "count": 721,
+                  "mu": 1.936116988236189,
+                  "training_mean_s": 7.302357836338419,
+                  "training_median_s": 7.0,
+                  "training_sd_s": 2.6013046917946943,
+                  "training_workers": [
+                    "CW1",
+                    "CW2",
+                    "CW3"
+                  ],
+                  "within_log_variance": 0.09096161757484689
+                }
+              }
+            }
+          }
+        },
+        "config_sha256": "4e19e156d307c115ed18356213059a7f8ca572120b2e0e00a668786dc9ce4b7a"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 147.154,
+        "attempts": 5,
+        "failed_attempts": 1,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.2414708811429805,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 338.1825808999711
+    }
+  ]
+}

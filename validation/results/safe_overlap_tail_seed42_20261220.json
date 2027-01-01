@@ -1,0 +1,236 @@
+{
+  "protocol": "a1_release_park_tail_plus_a2",
+  "seed": 42,
+  "layout": "assembly_human_v2.xml",
+  "timestep_ns": 2000000,
+  "start_tick": 372,
+  "terminal_tick": 20275,
+  "failure": null,
+  "accepted": true,
+  "admission": {
+    "tick": 10768,
+    "wrist": [
+      0.08000000000000002,
+      -0.47482142857142856,
+      1.13375
+    ],
+    "admitted": true,
+    "reason": "A1 released in verified retreat corridor; A2 may begin",
+    "clearance_m": 0.25
+  },
+  "admission_transitions": [
+    {
+      "tick": 372,
+      "admitted": false,
+      "reason": "A1 has not entered final park segment",
+      "clearance_m": null
+    },
+    {
+      "tick": 10648,
+      "admitted": false,
+      "reason": "whole-arm retreat envelope not proven",
+      "clearance_m": 0.25
+    },
+    {
+      "tick": 10768,
+      "admitted": true,
+      "reason": "A1 released in verified retreat corridor; A2 may begin",
+      "clearance_m": 0.25
+    }
+  ],
+  "overlap_ticks": 689,
+  "both_actual_motion_ticks": 43,
+  "first_overlap_tick": 10768,
+  "last_overlap_tick": 11456,
+  "first_both_motion_wrist": [
+    0.08000000000000007,
+    -0.4775,
+    1.1324999999999998
+  ],
+  "minimum_clearance_m": 0.25,
+  "minimum_overlap_clearance_m": 0.25,
+  "overlap_envelope_ticks": 689,
+  "stage_events": [
+    {
+      "tick": 372,
+      "agent": "human",
+      "stage": "approach_ready"
+    },
+    {
+      "tick": 3432,
+      "agent": "human",
+      "stage": "approach"
+    },
+    {
+      "tick": 5402,
+      "agent": "human",
+      "stage": "descend"
+    },
+    {
+      "tick": 6352,
+      "agent": "human",
+      "stage": "secure_grasp"
+    },
+    {
+      "tick": 6377,
+      "agent": "human",
+      "stage": "lift"
+    },
+    {
+      "tick": 7257,
+      "agent": "human",
+      "stage": "carry"
+    },
+    {
+      "tick": 8107,
+      "agent": "human",
+      "stage": "lower"
+    },
+    {
+      "tick": 8837,
+      "agent": "human",
+      "stage": "retreat"
+    },
+    {
+      "tick": 10647,
+      "agent": "human",
+      "stage": "park"
+    },
+    {
+      "tick": 10768,
+      "agent": "robot",
+      "stage": "approach"
+    },
+    {
+      "tick": 11207,
+      "agent": "human",
+      "stage": "settle"
+    },
+    {
+      "tick": 12447,
+      "agent": "robot",
+      "stage": "descend"
+    },
+    {
+      "tick": 13956,
+      "agent": "robot",
+      "stage": "close"
+    },
+    {
+      "tick": 14706,
+      "agent": "robot",
+      "stage": "lift"
+    },
+    {
+      "tick": 16092,
+      "agent": "robot",
+      "stage": "transport"
+    },
+    {
+      "tick": 17775,
+      "agent": "robot",
+      "stage": "lower"
+    },
+    {
+      "tick": 18525,
+      "agent": "robot",
+      "stage": "open"
+    },
+    {
+      "tick": 19025,
+      "agent": "robot",
+      "stage": "retreat"
+    },
+    {
+      "tick": 19775,
+      "agent": "robot",
+      "stage": "settle"
+    }
+  ],
+  "task_statuses": {
+    "A1": "succeeded",
+    "A2": "succeeded",
+    "A3": "pending",
+    "A4": "pending",
+    "A5": "pending",
+    "A6": "pending",
+    "A7": "pending",
+    "A8": "pending"
+  },
+  "safety_events": [],
+  "task_events": [
+    {
+      "tick": 372,
+      "attempt_id": "A1:1",
+      "kind": "dispatch",
+      "detail": "human"
+    },
+    {
+      "tick": 10768,
+      "attempt_id": "A2:1",
+      "kind": "dispatch",
+      "detail": "robot"
+    },
+    {
+      "tick": 11458,
+      "attempt_id": "A1:1",
+      "kind": "execution_done",
+      "detail": "controller acknowledged"
+    },
+    {
+      "tick": 11708,
+      "attempt_id": "A1:1",
+      "kind": "verified_success",
+      "detail": "continuous physical postconditions"
+    },
+    {
+      "tick": 20025,
+      "attempt_id": "A2:1",
+      "kind": "execution_done",
+      "detail": "controller acknowledged"
+    },
+    {
+      "tick": 20275,
+      "attempt_id": "A2:1",
+      "kind": "verified_success",
+      "detail": "continuous physical postconditions"
+    }
+  ],
+  "reservations": {},
+  "final_predicates": {
+    "passed": true,
+    "reasons": []
+  },
+  "controller_statuses": {
+    "human": {
+      "state": "completed",
+      "stage": "settle",
+      "reason": "Human command sequence complete; physical verification required",
+      "tick": 20275,
+      "held_parts": []
+    },
+    "robot": {
+      "state": "completed",
+      "stage": "settle",
+      "tick": 20275,
+      "reason": "Lift, bilateral contact, release, target pose and stable support verified",
+      "left_normal_n": 0.0,
+      "right_normal_n": 0.0,
+      "max_lift_m": 0.07894714473319209,
+      "placement_error_m": 0.0004914252827819433,
+      "placement_angle_rad": 0.00029035650165873286,
+      "stable_ticks": 250
+    }
+  },
+  "runtime": {
+    "mujoco": "3.3.7",
+    "numpy": "2.5.5",
+    "wall_s": 112.60999999998603
+  },
+  "source_sha256": {
+    "assets\\workcells\\assembly_human_v2.xml": "65ff0231bf2ff71b2bfbf5103a4a286cda350f1a527d40b3048cfe70c53a3ebf",
+    "assets\\workcells\\assembly_v2.xml": "0262b901cdb31e639cbf7098a7aadaf819c24ec3bfb7bd0896d1e03b2fe0ca5f",
+    "src\\hrc_studio\\task\\overlap.py": "06ef98d93a346b4a2cc0ddf22a4108b2274388d72b0142442126ca66eb974cab",
+    "validation\\verify_safe_overlap.py": "2e7c1cc07f41b4d4b247d48a3d6cb00fbb6d1560a681bb35827874b2207880e9"
+  }
+}

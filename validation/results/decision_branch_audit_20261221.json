@@ -1,0 +1,723 @@
+{
+  "scope": "Explicit CPython 3.12 POP_JUMP_IF_* and FOR_ITER bytecode outcomes in four decision modules, including uncalled functions; excludes exception edges, implicit generator SEND and other modules. Not standard source-level coverage.py branch coverage.",
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "source_sha256": {
+    "authority.py": "d3b7a1d711578d6675dbdba980771286e2180afe8df10a4286d125656fcda533",
+    "baselines.py": "9bc274a639ce1dcf16d9403a4407f8469628189f2c80347c952cce97fc397415",
+    "lookahead.py": "0153db65b278e09745b9b05b9611bbfe25167976a86b35bfe12efa77209b8baa",
+    "risk.py": "f2e4978de2fb4de2383b712f2bebc80287882495838945443ceb7713dde7dfc4"
+  },
+  "source_unchanged": true,
+  "test_exit_code": 0,
+  "tests": [
+    "test_adaptive_authority.py",
+    "test_decision_baselines.py",
+    "test_decision_risk.py",
+    "test_retry_lookahead.py",
+    "test_native_observation_isolation.py"
+  ],
+  "probe_passed": true,
+  "unexpected_destinations": [],
+  "modules": {
+    "authority.py": {
+      "covered_outcomes": 118,
+      "total_outcomes": 150,
+      "percent": 78.66666666666667,
+      "missed": [
+        {
+          "function": "_candidate_tuple",
+          "first_line": 25,
+          "line": 27,
+          "jump_offset": 58,
+          "missing_destinations": [
+            60
+          ]
+        },
+        {
+          "function": "HumanProposalPolicy.__post_init__",
+          "first_line": 45,
+          "line": 48,
+          "jump_offset": 88,
+          "missing_destinations": [
+            120
+          ]
+        },
+        {
+          "function": "HumanProposalPolicy.__post_init__",
+          "first_line": 45,
+          "line": 48,
+          "jump_offset": 118,
+          "missing_destinations": [
+            120
+          ]
+        },
+        {
+          "function": "HumanProposalPolicy.choose",
+          "first_line": 55,
+          "line": 78,
+          "jump_offset": 736,
+          "missing_destinations": [
+            760
+          ]
+        },
+        {
+          "function": "HumanProposalPolicy.choose",
+          "first_line": 55,
+          "line": 79,
+          "jump_offset": 766,
+          "missing_destinations": [
+            772
+          ]
+        },
+        {
+          "function": "_verify_policy_result",
+          "first_line": 107,
+          "line": 109,
+          "jump_offset": 34,
+          "missing_destinations": [
+            96
+          ]
+        },
+        {
+          "function": "_verify_policy_result",
+          "first_line": 107,
+          "line": 109,
+          "jump_offset": 64,
+          "missing_destinations": [
+            96
+          ]
+        },
+        {
+          "function": "_verify_policy_result",
+          "first_line": 107,
+          "line": 109,
+          "jump_offset": 94,
+          "missing_destinations": [
+            96
+          ]
+        },
+        {
+          "function": "_verify_policy_result",
+          "first_line": 107,
+          "line": 115,
+          "jump_offset": 336,
+          "missing_destinations": [
+            458
+          ]
+        },
+        {
+          "function": "_verify_policy_result",
+          "first_line": 107,
+          "line": 117,
+          "jump_offset": 390,
+          "missing_destinations": [
+            436
+          ]
+        },
+        {
+          "function": "_verify_policy_result",
+          "first_line": 107,
+          "line": 117,
+          "jump_offset": 434,
+          "missing_destinations": [
+            436
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.__post_init__",
+          "first_line": 144,
+          "line": 145,
+          "jump_offset": 36,
+          "missing_destinations": [
+            38
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.__post_init__",
+          "first_line": 144,
+          "line": 150,
+          "jump_offset": 190,
+          "missing_destinations": [
+            348
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.__post_init__",
+          "first_line": 144,
+          "line": 150,
+          "jump_offset": 250,
+          "missing_destinations": [
+            348
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.__post_init__",
+          "first_line": 144,
+          "line": 150,
+          "jump_offset": 280,
+          "missing_destinations": [
+            348
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.__post_init__",
+          "first_line": 144,
+          "line": 150,
+          "jump_offset": 314,
+          "missing_destinations": [
+            346
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.__post_init__",
+          "first_line": 144,
+          "line": 150,
+          "jump_offset": 322,
+          "missing_destinations": [
+            324
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.__post_init__",
+          "first_line": 144,
+          "line": 153,
+          "jump_offset": 466,
+          "missing_destinations": [
+            470
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 168,
+          "jump_offset": 130,
+          "missing_destinations": [
+            132
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 187,
+          "jump_offset": 750,
+          "missing_destinations": [
+            776
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 190,
+          "jump_offset": 934,
+          "missing_destinations": [
+            936
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 193,
+          "jump_offset": 998,
+          "missing_destinations": [
+            1024
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 194,
+          "jump_offset": 1028,
+          "missing_destinations": [
+            1054
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 203,
+          "jump_offset": 1522,
+          "missing_destinations": [
+            1552
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 209,
+          "jump_offset": 1646,
+          "missing_destinations": [
+            1648
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 210,
+          "jump_offset": 1680,
+          "missing_destinations": [
+            1686
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 212,
+          "jump_offset": 1732,
+          "missing_destinations": [
+            1734
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 213,
+          "jump_offset": 1750,
+          "missing_destinations": [
+            1978
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 216,
+          "jump_offset": 1844,
+          "missing_destinations": [
+            2018
+          ]
+        },
+        {
+          "function": "AuthorityArbiter.arbitrate",
+          "first_line": 160,
+          "line": 224,
+          "jump_offset": 1982,
+          "missing_destinations": [
+            1984,
+            2012
+          ]
+        },
+        {
+          "function": "register_authority_policies.<locals>.factory",
+          "first_line": 242,
+          "line": 246,
+          "jump_offset": 104,
+          "missing_destinations": [
+            106
+          ]
+        }
+      ]
+    },
+    "baselines.py": {
+      "covered_outcomes": 84,
+      "total_outcomes": 94,
+      "percent": 89.36170212765957,
+      "missed": [
+        {
+          "function": "_policy_inputs",
+          "first_line": 25,
+          "line": 26,
+          "jump_offset": 68,
+          "missing_destinations": [
+            70
+          ]
+        },
+        {
+          "function": "_dispatch",
+          "first_line": 32,
+          "line": 33,
+          "jump_offset": 70,
+          "missing_destinations": [
+            100
+          ]
+        },
+        {
+          "function": "_wait",
+          "first_line": 37,
+          "line": 38,
+          "jump_offset": 64,
+          "missing_destinations": [
+            94
+          ]
+        },
+        {
+          "function": "BaselinePolicy.__post_init__",
+          "first_line": 57,
+          "line": 58,
+          "jump_offset": 36,
+          "missing_destinations": [
+            38
+          ]
+        },
+        {
+          "function": "BaselinePolicy.__post_init__",
+          "first_line": 57,
+          "line": 60,
+          "jump_offset": 138,
+          "missing_destinations": [
+            140
+          ]
+        },
+        {
+          "function": "BaselinePolicy.__post_init__",
+          "first_line": 57,
+          "line": 64,
+          "jump_offset": 278,
+          "missing_destinations": [
+            280
+          ]
+        },
+        {
+          "function": "BaselinePolicy.choose",
+          "first_line": 71,
+          "line": 76,
+          "jump_offset": 106,
+          "missing_destinations": [
+            108
+          ]
+        },
+        {
+          "function": "BaselinePolicy.choose",
+          "first_line": 71,
+          "line": 105,
+          "jump_offset": 900,
+          "missing_destinations": [
+            902
+          ]
+        },
+        {
+          "function": "FixedAuthorityPolicy.__post_init__",
+          "first_line": 165,
+          "line": 166,
+          "jump_offset": 48,
+          "missing_destinations": [
+            50
+          ]
+        },
+        {
+          "function": "register_baselines.<locals>.factory",
+          "first_line": 211,
+          "line": 212,
+          "jump_offset": 4,
+          "missing_destinations": [
+            6
+          ]
+        }
+      ]
+    },
+    "lookahead.py": {
+      "covered_outcomes": 105,
+      "total_outcomes": 120,
+      "percent": 87.5,
+      "missed": [
+        {
+          "function": "retry_loss_distribution",
+          "first_line": 25,
+          "line": 49,
+          "jump_offset": 78,
+          "missing_destinations": [
+            112
+          ]
+        },
+        {
+          "function": "retry_loss_distribution",
+          "first_line": 25,
+          "line": 49,
+          "jump_offset": 110,
+          "missing_destinations": [
+            112
+          ]
+        },
+        {
+          "function": "retry_loss_distribution",
+          "first_line": 25,
+          "line": 51,
+          "jump_offset": 166,
+          "missing_destinations": [
+            206
+          ]
+        },
+        {
+          "function": "retry_loss_distribution",
+          "first_line": 25,
+          "line": 51,
+          "jump_offset": 204,
+          "missing_destinations": [
+            206
+          ]
+        },
+        {
+          "function": "retry_loss_distribution",
+          "first_line": 25,
+          "line": 55,
+          "jump_offset": 336,
+          "missing_destinations": [
+            338
+          ]
+        },
+        {
+          "function": "retry_loss_distribution",
+          "first_line": 25,
+          "line": 72,
+          "jump_offset": 756,
+          "missing_destinations": [
+            758
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.__post_init__",
+          "first_line": 125,
+          "line": 130,
+          "jump_offset": 176,
+          "missing_destinations": [
+            180
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.__post_init__",
+          "first_line": 125,
+          "line": 132,
+          "jump_offset": 292,
+          "missing_destinations": [
+            294
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.trace",
+          "first_line": 139,
+          "line": 143,
+          "jump_offset": 82,
+          "missing_destinations": [
+            84
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.trace",
+          "first_line": 139,
+          "line": 163,
+          "jump_offset": 1706,
+          "missing_destinations": [
+            1726
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.trace",
+          "first_line": 139,
+          "line": 190,
+          "jump_offset": 1760,
+          "missing_destinations": [
+            1780
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.choose",
+          "first_line": 208,
+          "line": 228,
+          "jump_offset": 698,
+          "missing_destinations": [
+            722
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.choose",
+          "first_line": 208,
+          "line": 229,
+          "jump_offset": 772,
+          "missing_destinations": [
+            798
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.choose",
+          "first_line": 208,
+          "line": 229,
+          "jump_offset": 796,
+          "missing_destinations": [
+            802
+          ]
+        },
+        {
+          "function": "RetryLookaheadPolicy.choose",
+          "first_line": 208,
+          "line": 230,
+          "jump_offset": 810,
+          "missing_destinations": [
+            816
+          ]
+        }
+      ]
+    },
+    "risk.py": {
+      "covered_outcomes": 83,
+      "total_outcomes": 102,
+      "percent": 81.37254901960785,
+      "missed": [
+        {
+          "function": "_normalized_distribution",
+          "first_line": 40,
+          "line": 42,
+          "jump_offset": 28,
+          "missing_destinations": [
+            66
+          ]
+        },
+        {
+          "function": "_normalized_distribution",
+          "first_line": 40,
+          "line": 42,
+          "jump_offset": 64,
+          "missing_destinations": [
+            66
+          ]
+        },
+        {
+          "function": "_normalized_distribution.<locals>.<genexpr>",
+          "first_line": 47,
+          "line": 47,
+          "jump_offset": 44,
+          "missing_destinations": [
+            46
+          ]
+        },
+        {
+          "function": "weighted_upper_cvar",
+          "first_line": 50,
+          "line": 57,
+          "jump_offset": 38,
+          "missing_destinations": [
+            70
+          ]
+        },
+        {
+          "function": "weighted_upper_cvar",
+          "first_line": 50,
+          "line": 63,
+          "jump_offset": 160,
+          "missing_destinations": [
+            280
+          ]
+        },
+        {
+          "function": "weighted_upper_cvar",
+          "first_line": 50,
+          "line": 65,
+          "jump_offset": 204,
+          "missing_destinations": [
+            262
+          ]
+        },
+        {
+          "function": "duration_distribution",
+          "first_line": 74,
+          "line": 83,
+          "jump_offset": 68,
+          "missing_destinations": [
+            70
+          ]
+        },
+        {
+          "function": "duration_distribution",
+          "first_line": 74,
+          "line": 93,
+          "jump_offset": 296,
+          "missing_destinations": [
+            298
+          ]
+        },
+        {
+          "function": "predictive_loss_distribution",
+          "first_line": 100,
+          "line": 112,
+          "jump_offset": 34,
+          "missing_destinations": [
+            36
+          ]
+        },
+        {
+          "function": "predictive_loss_distribution",
+          "first_line": 100,
+          "line": 116,
+          "jump_offset": 114,
+          "missing_destinations": [
+            126
+          ]
+        },
+        {
+          "function": "predictive_loss_distribution",
+          "first_line": 100,
+          "line": 116,
+          "jump_offset": 124,
+          "missing_destinations": [
+            126
+          ]
+        },
+        {
+          "function": "RiskSensitivePolicy.__post_init__",
+          "first_line": 146,
+          "line": 148,
+          "jump_offset": 78,
+          "missing_destinations": [
+            110
+          ]
+        },
+        {
+          "function": "RiskSensitivePolicy.__post_init__",
+          "first_line": 146,
+          "line": 153,
+          "jump_offset": 264,
+          "missing_destinations": [
+            296
+          ]
+        },
+        {
+          "function": "RiskSensitivePolicy.__post_init__",
+          "first_line": 146,
+          "line": 153,
+          "jump_offset": 294,
+          "missing_destinations": [
+            296
+          ]
+        },
+        {
+          "function": "RiskSensitivePolicy.choose",
+          "first_line": 160,
+          "line": 165,
+          "jump_offset": 108,
+          "missing_destinations": [
+            110
+          ]
+        },
+        {
+          "function": "RiskSensitivePolicy.choose",
+          "first_line": 160,
+          "line": 211,
+          "jump_offset": 1150,
+          "missing_destinations": [
+            1152
+          ]
+        },
+        {
+          "function": "RiskSensitivePolicy.choose",
+          "first_line": 160,
+          "line": 211,
+          "jump_offset": 1154,
+          "missing_destinations": [
+            1156,
+            1160
+          ]
+        },
+        {
+          "function": "RiskSensitivePolicy.choose",
+          "first_line": 160,
+          "line": 192,
+          "jump_offset": 1348,
+          "missing_destinations": [
+            1420
+          ]
+        }
+      ]
+    }
+  },
+  "covered_outcomes": 390,
+  "total_outcomes": 466,
+  "percent": 83.69098712446352,
+  "wall_s": 6.789568500011228
+}

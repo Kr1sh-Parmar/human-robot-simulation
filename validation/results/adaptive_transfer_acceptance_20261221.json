@@ -1,0 +1,62 @@
+{
+  "acceptance": true,
+  "checks": {
+    "exact_adaptive_policy_and_success_duration_mode": true,
+    "both_leaders_available_before_and_after": true,
+    "both_executors_feasible_before_and_after": true,
+    "same_disagreement_proposals": true,
+    "hysteresis_retains_human_initially": true,
+    "configured_interruption_after_actual_first_dispatch": true,
+    "failure_observed_and_reservation_released_before_second_dispatch": true,
+    "human_common_score_increases_robot_score_unchanged": true,
+    "risk_driven_human_to_robot_authority_switch": true,
+    "actual_robot_retry_verified": true,
+    "four_supported_tasks_successfully_completed": true,
+    "no_outstanding_reservations": true,
+    "one_protective_stop": true,
+    "source_unchanged": true,
+    "leader_and_executor_independent_elsewhere": true
+  },
+  "first_decision_tick": 31800,
+  "retry_decision_tick": 31925,
+  "before_common_scores": {
+    "A4:human": 72.79359786756778,
+    "A4:robot": 71.6814980008448
+  },
+  "after_common_scores": {
+    "A4:human": 80.42646467788205,
+    "A4:robot": 71.6814980008448
+  },
+  "adjusted_robot_improvement_before": 0.6120998667229856,
+  "adjusted_robot_improvement_after": 8.244966677037254,
+  "authority_switches": 1,
+  "failed_outcome": {
+    "agent": "human",
+    "task": "A4",
+    "attempt": 1,
+    "completed_tick": 31802,
+    "duration_s": 0.004,
+    "success": false
+  },
+  "succeeded_outcome": {
+    "agent": "robot",
+    "task": "A4",
+    "attempt": 2,
+    "completed_tick": 39677,
+    "duration_s": 15.504,
+    "success": true
+  },
+  "terminal_tasks": {
+    "A1": "succeeded",
+    "A2": "succeeded",
+    "A3": "succeeded",
+    "A4": "succeeded",
+    "A5": "pending",
+    "A6": "pending",
+    "A7": "pending",
+    "A8": "pending"
+  },
+  "terminal_leader": "robot",
+  "minimum_clearance_m": 0.24147085162561105,
+  "trace_sha256": "c73b2ca89abbc0dc703ca0407f9092de1a744e6c9aaacdc90e7399ed08984a14"
+}

@@ -1,0 +1,112 @@
+{
+  "manifest_sha256": "09e65366a7c556e10be8566a7523b2d919caed443aed11e8d8a0d7db3237fdb6",
+  "expected_trials": 2,
+  "retained_trials": 2,
+  "complete": true,
+  "rows": [
+    {
+      "trial": {
+        "id": "adaptive_risk--42",
+        "condition": "adaptive_risk",
+        "seed": 42,
+        "config": {
+          "schema_version": 1,
+          "name": "adaptive_risk seed 42",
+          "seed": 42,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "adaptive",
+              "expanded_capabilities": true,
+              "human_right_block": true,
+              "parallel": false,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {}
+            }
+          }
+        },
+        "config_sha256": "dda789816c1bdb1afc19affac9c020a80b7ac3325e19d5fda71fd32ab7d9c259"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 80.104,
+        "attempts": 4,
+        "failed_attempts": 0,
+        "authority_transfers": 0,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.24147085162561105,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 172.5178670999594
+    },
+    {
+      "trial": {
+        "id": "fixed_robot_risk--42",
+        "condition": "fixed_robot_risk",
+        "seed": 42,
+        "config": {
+          "schema_version": 1,
+          "name": "fixed_robot_risk seed 42",
+          "seed": 42,
+          "physics": {
+            "backend": "mujoco",
+            "timestep_ns": 2000000,
+            "max_steps": 120000
+          },
+          "scene": {
+            "id": "assembly_collaboration_demo",
+            "parameters": {
+              "authority_mode": "fixed_robot",
+              "expanded_capabilities": true,
+              "human_right_block": true,
+              "parallel": false,
+              "workspace_guarded": true
+            }
+          },
+          "models": {
+            "allocation": {
+              "id": "risk_sensitive",
+              "version": "1",
+              "parameters": {}
+            }
+          }
+        },
+        "config_sha256": "7d4ae4d09d676d66a4cec5bea6f892a6b6c3c072fe14060c709dddc976c5283e"
+      },
+      "status": "executed",
+      "metrics": {
+        "terminal_reason": "partial episode: no remaining validated feasible tasks",
+        "assembly_complete": false,
+        "supported_scope_complete": true,
+        "tasks_completed": 4,
+        "supported_tasks": 4,
+        "simulated_s": 80.104,
+        "attempts": 4,
+        "failed_attempts": 0,
+        "authority_transfers": 1,
+        "protective_stops": 0,
+        "minimum_clearance_m": 0.24147085162561105,
+        "overlap_s": 0.0,
+        "reservations_remaining": 0
+      },
+      "wall_s": 101.9462358999881
+    }
+  ]
+}
